@@ -31,7 +31,12 @@ Later in this class, we will learn that vectors must belong to a set called a *v
 
 # Operations
 
-Part of linear algebra is figuring out the rules of arithmetic for vectors and matrices. Can we add these things? Multiply? Divide? WHen do the traditional rules of operations applky? Do we have laws of commutivity? Associativity? Distributivity? 
+Part of linear algebra is figuring out the rules of arithmetic for vectors and matrices. Can we add these things? Multiply? Divide? When do the traditional rules of operations applky? Do we have laws of commutivity? Associativity? Distributivity? 
+
+## Addition/Substraction
+
+## Multiplication
+
 
 # Geometry and Distance
 
