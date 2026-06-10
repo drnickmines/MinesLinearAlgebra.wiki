@@ -5,6 +5,8 @@
 
 # Vector and Matrix Basics
 
+[Vector Basics](https://github.com/drnickmines/MinesLinearAlgebra/wiki/Vectors:-basics-and-operations)
+
 # Matrices as Systems of Linear Equations
 
 # Vector Spaces
