@@ -13,6 +13,17 @@ $$\large \vec{x} = \begin{bmatrix}
 \end{bmatrix}
 $$
 
+$$
+\large
+\vec{x}=
+\begin{bmatrix}
+2\\
+0\\
+5\\
+-12\\
+\end{bmatrix}
+$$
+
 # Operations
 
 # Geometry and Distance
