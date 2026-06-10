@@ -1,4 +1,4 @@
-There are two major objects in Linear Algebra: vectors and matrices. Here, we will review some important basics with vectors.
+There are two major objects in Linear Algebra: vectors and matrices. Here, we will review some important basics with vectors. Most of this lesson is review from Calculus II.
 
 # Vectors
 
@@ -24,7 +24,13 @@ $$
 \end{bmatrix}
 $$
 
+In this class, we will use the latter two notations from above. 
+
+Later in this class, we will learn that vectors must belong to a set called a *vector space*. The vector space for these vectors is called $\large \mathbb{R}^n$.
+
 # Operations
+
+Part of linear algebra is figuring out the rules of arithmetic for vectors and matrices. Can we add these things? Multiply? Divide? WHen do the traditional rules of operations applky? Do we have laws of commutivity? Associativity? Distributivity? 
 
 # Geometry and Distance
 
