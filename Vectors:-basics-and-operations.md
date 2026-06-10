@@ -9,7 +9,7 @@ $$\large \vec{x}=\left<3,2,-1,5\right>$$
 $$\large \vec{x} = 4\hat{i}-3\hat{j}+\hat{k}$$
 
 $$\large \vec{x} = \begin{bmatrix}
-2 -1 4 4 6 -7\\
+2 & -1 & 4 & 4 & 6 & -7\\
 \end{bmatrix}
 $$
 
