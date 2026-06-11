@@ -74,6 +74,9 @@ $$\large 2\begin{bmatrix}
 \end{bmatrix}
 $$
 
+>[!IMPORTANT]
+>Scalar multiplication results in a *scaled* version (longer or shorter, but still parallel) of the original vector. 
+
 ### Product of Two Vectors
 
 > **Definition**: the *dot product* (also known as the *inner product*) of two vectors is the sum of the products of the corresponding components of the vectors. 
@@ -90,7 +93,20 @@ $$\displaystyle \large \vec{x}\cdot\vec{y} = x_1y_1+x_2y_2+\dots+x_ny_n=\sum_{k=
 
 ## Linear Combinations of Vectors
 
+The following definition will be used quite a bit in this class:
 
+>**Definition**: A sum of scaled versions of a collection of vectors is called a *linear combination* of those vectors. 
+
+The following are all different linear combinations of the vectors $\large \vex{x_1}, $\large \vec{x_2}$, and $\large \vec{x_3}$:
+
+$$\large 3\vec{x_1}-2\vec{x_2}+\vec{x_3}$$
+
+$$\large 10\vec{x_2}-7\vec{x_3}$$
+
+$$\large -\vec{x_1}+\vec{x_2}-2\vec{x_3}$$
+
+>[!Note]
+>If each of $\large \vex{x_1}, $\large \vec{x_2}$, and $\large \vec{x_3}$ are in $\large \mathbb{R}^n$, then each of the linear combinations above is also in $\large \mathbb{R}^n$.
 
 # Geometry and Distance
 
