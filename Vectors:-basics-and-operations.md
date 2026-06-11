@@ -29,13 +29,37 @@ In this class, we will use the latter two notations from above.
 
 > Vectors belong to a set called a *vector space*. The vector space for these vectors is called $\large \mathbb{R}^n$. The $\large n$ here is the dimension of the vector space, and it's just the length of the vector. 
 
-The first vector listed above has four elements, so it belongs to $\large \mathbb{R}^4$. We write $\large \vec{x}\in R^4$, and we say "$\large \vec{x}$" is in $\large \mathbb{R}^4$.
+The first vector listed above has four elements, so it belongs to $\large \mathbb{R}^4$. We write $\large \vec{x}\in R^4$, and we say $\large \vec{x}$ is in $\large \mathbb{R}^4$.
 
 # Operations
 
 Part of linear algebra is figuring out the rules of arithmetic for vectors and matrices. Can we add these things? Multiply? Divide? When do the traditional rules of operations applky? Do we have laws of commutivity? Associativity? Distributivity? 
 
 ## Addition/Substraction
+
+Addition and subtration of vectors is just done component by component:
+
+$$\large \begin{bmatrix}
+2\\
+0\\
+5\\
+-12\\
+1\\
+\end{bmatrix} + \begin{bmatrix}
+2\\
+0\\
+5\\
+-12\\
+1\\
+\end{bmatrix}
+= \begin{bmatrix}
+2\\
+0\\
+5\\
+-12\\
+1\\
+\end{bmatrix}
+$$
 
 ## Multiplication
 
