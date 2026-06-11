@@ -4,3 +4,4 @@ Linear algebra is one of the most fascinating and useful branches of mathematics
 
 We will learn three big things with linear algebra in this class: (1) theory, (2) computation, and (3) application. The theory - definitions and theorems - and the computations are the necessary machinery that allows us to use and understand the applications. 
 
+We will go through 7 modules in this course. The modules are listed in the Table of Contents to the right.
