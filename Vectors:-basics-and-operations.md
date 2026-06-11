@@ -59,6 +59,36 @@ $$
 
 ## Multiplication
 
+### Scalar Multiplication
+
+It is quite simple to multiply a scalar and a vector:
+
+$$\large 2\begin{bmatrix}
+2\\
+-3\\
+7\\
+\end{bmatrix} = \begin{bmatrix}
+14\\
+-6\\
+14\\
+\end{bmatrix}
+$$
+
+### Product of Two Vectors
+
+> **Definition**: the *dot product* (also known as the *inner product*) of two vectors is the sum of the products of the corresponding components of the vectors. That is, $\large \vec{}\cdot\vec{y} = x_1y_1+x_2y_2+\dots+x_ny_n=\Sum_{k=1}^n x_ky_k$
+
+Here'a an example:
+
+
+
+
+>[!NOTE]
+>In Calc II, we also learned about the *cross product*, another product between two vectors. This is a very useful product in Calc III (and therefore, in physics, one of our favorite branches of Calc III), but it is only defined between vectors in $\large R^3$. We are concerned in this class with larger vectors, so the dot product is the only product between vectors we will be using.
+
+## Linear Combinations of Vectors
+
+
 
 # Geometry and Distance
 
