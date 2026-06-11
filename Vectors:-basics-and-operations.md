@@ -111,6 +111,7 @@ $$\large -\vec{x_1}+\vec{x_2}-2\vec{x_3}$$
 
 # Geometry and Distance
 
+In $\large \mathbb{R}^2$ and $\large \mathbb{R}^3$, we can picture vectors as arrows. It's nice to build intuition in these small dimensions before we move into larger vector spaces where much of linear algebra actually happens.
 
 # Outcomes
 
