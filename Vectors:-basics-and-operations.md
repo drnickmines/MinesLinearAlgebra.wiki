@@ -1,6 +1,6 @@
 There are two major objects in Linear Algebra: vectors and matrices. Here, we will review some important basics with vectors. Most of this lesson is review from Calculus II.
 
-# Vectors
+# Vectors and Scalars
 
 Vectors are lists of numbers. Actually, there is a more technical definition we will get to much later in this course. But for now, vectors are lists of numbers. There are numerous notations used for vectors, including the following:
 
@@ -30,6 +30,8 @@ In this class, we will use the latter two notations from above.
 > Vectors belong to a set called a *vector space*. The vector space for these vectors is called $\large \mathbb{R}^n$. The $\large n$ here is the dimension of the vector space, and it's just the length of the vector. 
 
 The first vector listed above has four elements, so it belongs to $\large \mathbb{R}^4$. We write $\large \vec{x}\in R^4$, and we say $\large \vec{x}$ is in $\large \mathbb{R}^4$.
+
+> A *scalar* is just a single real or complex number.
 
 # Operations
 
