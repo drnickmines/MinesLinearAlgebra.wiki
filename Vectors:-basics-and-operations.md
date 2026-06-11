@@ -76,7 +76,7 @@ $$
 
 ### Product of Two Vectors
 
-> **Definition**: the *dot product* (also known as the *inner product*) of two vectors is the sum of the products of the corresponding components of the vectors. That is, $\large \vec{x}\cdot\vec{y} = x_1y_1+x_2y_2+\dots+x_ny_n=\sum_{k=1}^n x_ky_k$
+> **Definition**: the *dot product* (also known as the *inner product*) of two vectors is the sum of the products of the corresponding components of the vectors. That is, $\displaystyle \large \vec{x}\cdot\vec{y} = x_1y_1+x_2y_2+\dots+x_ny_n=\sum_{k=1}^n x_ky_k$
 
 Here'a an example:
 
