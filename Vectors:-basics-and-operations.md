@@ -27,11 +27,11 @@ $$
 
 In this class, we will use the latter two notations from above. 
 
-> Vectors belong to a set called a *vector space*. The vector space for these vectors is called $\large \mathbb{R}^n$. The $\large n$ here is the dimension of the vector space, and it's just the length of the vector. 
+> **Defnition**: Vectors belong to a set called a *vector space*. The vector space for these vectors is called $\large \mathbb{R}^n$. The $\large n$ here is the dimension of the vector space, and it's just the length of the vector. 
 
 The first vector listed above has four elements, so it belongs to $\large \mathbb{R}^4$. We write $\large \vec{x}\in R^4$, and we say $\large \vec{x}$ is in $\large \mathbb{R}^4$.
 
-> A *scalar* is just a single real or complex number.
+> **Defnition**: A *scalar* is just a single real or complex number.
 
 # Operations
 
@@ -42,24 +42,18 @@ Part of linear algebra is figuring out the rules of arithmetic for vectors and m
 Addition and subtration of vectors is just done component by component:
 
 $$\large \begin{bmatrix}
-2\\
-0\\
-5\\
--12\\
-1\\
+3\\
+-4\\
+8\\
 \end{bmatrix} + \begin{bmatrix}
-2\\
-0\\
-5\\
--12\\
 1\\
+0\\
+-1\\
 \end{bmatrix}
 = \begin{bmatrix}
-2\\
-0\\
-5\\
--12\\
-1\\
+4\\
+-4\\
+7\\
 \end{bmatrix}
 $$
 
