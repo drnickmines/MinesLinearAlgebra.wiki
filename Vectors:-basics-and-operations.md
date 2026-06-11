@@ -29,7 +29,7 @@ In this class, we will use the latter two notations from above.
 
 > Vectors belong to a set called a *vector space*. The vector space for these vectors is called $\large \mathbb{R}^n$. The $\large n$ here is the dimension of the vector space, and it's just the length of the vector. 
 
-The first vector listed above has four elements, so it belongs to $\large \mathbb{R}^4$. We say $\large \vec{x}\in\R^4$.
+The first vector listed above has four elements, so it belongs to $\large \mathbb{R}^4$. We write $\large \vec{x}\in R^4$, and we say "$\large \vec{x}$" is in $\large \mathbb{R}^4$.
 
 # Operations
 
