@@ -86,7 +86,8 @@ That is,
 $$\displaystyle \large \vec{x}\cdot\vec{y} = x_1y_1+x_2y_2+\dots+x_ny_n=\sum_{k=1}^n x_ky_k$$
 
 
-
+>[!IMPORTANT]
+>The dot product of two vectors is a scalar!
 
 >[!NOTE]
 >In Calc II, we also learned about the *cross product*, another product between two vectors. This is a very useful product in Calc III (and therefore, in physics, one of our favorite branches of Calc III), but it is only defined between vectors in $\large R^3$. We are concerned in this class with larger vectors, so the dot product is the only product between vectors we will be using.
