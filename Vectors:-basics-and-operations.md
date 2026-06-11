@@ -27,7 +27,9 @@ $$
 
 In this class, we will use the latter two notations from above. 
 
-Later in this class, we will learn that vectors must belong to a set called a *vector space*. The vector space for these vectors is called $\large \mathbb{R}^n$. The $\large n$ here is the dimension of the vector space, and it's just the length of the vector. So the four vectors listed above are in $\large \mathbb{R}^4$, $\large \mathbb{R}^3$, $\large \mathbb{R}^6$, and $\large \mathbb{R}^5$, respectively.
+> Later in this class, we will learn that vectors must belong to a set called a *vector space*. The vector space for these vectors is called $\large \mathbb{R}^n$. The $\large n$ here is the dimension of the vector space, and it's just the length of the vector. 
+
+The four vectors listed above are in $\large \mathbb{R}^4$, $\large \mathbb{R}^3$, $\large \mathbb{R}^6$, and $\large \mathbb{R}^5$, respectively.
 
 # Operations
 
