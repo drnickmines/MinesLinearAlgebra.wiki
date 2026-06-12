@@ -88,8 +88,6 @@ $$
 
 * The <ins>diagonal</ins> of a *square* matrix is the line of elements connecting the upper left element to the bottom right element. 
 
-* The <ins>trace</ins> of a square matrix is the sum of the elements along the diagonal. 
-
 # Determinants
 
 Every *square* matrix is associated with a number called a <ins>determinant</ins>. For larger matrices, computing a determinant can be difficult. But we will only need to compute determinants for $\large 2\times 2$ matrices, and that computation is straightforward:
@@ -129,7 +127,6 @@ Because of this definition, matrix multiplication is not always defined. For $\l
 
 # Special matrices (symmetric, orthogonal, diagonal, triangular, etc)
 
-# 
 
 
 # Section Outcomes
@@ -138,7 +135,5 @@ I can:
 * Use linear algebra terminology and notation.
 * Perform basic matrix computations.
 * Multiply matrices together (or recognize when the matrix product does not exist).
-* Compute determinants for $\large 2\times 2$ matrices.
-* Find eigenvalues and eigenvectors for $\large 2 \times 2$  matrices.
 
 
