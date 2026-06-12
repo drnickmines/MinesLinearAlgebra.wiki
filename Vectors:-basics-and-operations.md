@@ -136,6 +136,7 @@ $$\large\displaystyle \lVert\vec{x}\rVert=\sqrt{x_1^1+x_2^2+\dots+x_n^2}$$
 
 After this this section, I can:
 
+* Recall the definitions: scalar, linear combination, norm, and $\large \mathbb{R}^n$
 * Compute linear combinations of vectors.
 * Determine if vectors are orthogonal.
 * Calculate distance between vectors.
