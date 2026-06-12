@@ -121,6 +121,16 @@ Here we see a graphical representation of the addition of the vectors $\large \l
 <img src="https://github.com/user-attachments/assets/f89d9811-33fe-4dd2-9613-b40350331033" alt="genSol" width="400">
 </div>
 
+Thinking of vectors in this way leads to the idea of the length of a vector:
+
+>**Definition**: The *norm*, or length, of $\large \vec{x} is denoted by $\large ||\vec{x}||$ and is calculated by
+
+$$\large ||\vec{x}||=\sqrt{x_1^1+x_2^2+\dots+x_n^2}$$
+
+>[!NOTE]
+>We can use the norm to measure distance between vectors. The distance between $\large \vec{x}$ and $\large \vec{y}$ is $\large ||\vec{x}=\vec{y}||$.
+
+
 
 # Outcomes
 
