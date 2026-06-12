@@ -113,6 +113,15 @@ $$\large -\vec{x_1}+\vec{x_2}-2\vec{x_3}$$
 
 In $\large \mathbb{R}^2$ and $\large \mathbb{R}^3$, we can picture vectors as arrows. It's nice to build intuition in these small dimensions before we move into larger vector spaces where much of linear algebra actually happens.
 
+Here we see a graphical representation of the addition of the vectors $\large \left<3,4\right>$ and $\large \left<-1,6\right>$:
+
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/834ff943-6881-4f5f-8ffc-bcf5cc94b1fc" alt="genSol" width="400">
+<img src="https://github.com/user-attachments/assets/f89d9811-33fe-4dd2-9613-b40350331033" alt="genSol" width="400">
+</div>
+
+
 # Outcomes
 
 After this this section, I can:
