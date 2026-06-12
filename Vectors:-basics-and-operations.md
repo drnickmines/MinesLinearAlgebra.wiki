@@ -128,7 +128,7 @@ Thinking of vectors in this way leads to the idea of the length of a vector:
 $$\large\displaystyle \lVert\vec{x}\rVert=\sqrt{x_1^1+x_2^2+\dots+x_n^2}$$
 
 >[!NOTE]
->We can use the norm to measure distance between vectors. The distance between $\large \vec{x}$ and $\large \vec{y}$ is $\large ||\vec{x}=\vec{y}||$.
+>We can use the norm to measure distance between vectors. The distance between $\large \vec{x}$ and $\large \vec{y}$ is $\large \lVert\vec{x}-\vec{y}\rVert$.
 
 
 
