@@ -31,7 +31,7 @@ In this class, we will use the latter two notations from above.
 
 The first vector listed above has four elements, so it belongs to $\large \mathbb{R}^4$. We write $\large \vec{x}\in R^4$, and we say $\large \vec{x}$ is in $\large \mathbb{R}^4$.
 
-> **Defnition**: A *scalar* is just a single real or complex number.
+> **Defnition**: A *scalar* is just a real or complex number.
 
 # Operations
 
