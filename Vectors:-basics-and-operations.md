@@ -123,7 +123,7 @@ Here we see a graphical representation of the addition of the vectors $\large \l
 
 Thinking of vectors in this way leads to the idea of the length of a vector:
 
->**Definition**: The *norm*, or length, of $\large \vec{x} is denoted by $\large ||\vec{x}||$ and is calculated by
+>**Definition**: The *norm*, or length, of $\large \vec{x}$ is denoted by $\large \lVert\vec{x}\rVert$ and is calculated by
 
 $$\large ||\vec{x}||=\sqrt{x_1^1+x_2^2+\dots+x_n^2}$$
 
