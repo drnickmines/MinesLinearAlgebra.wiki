@@ -132,7 +132,8 @@ $$\large\displaystyle \lVert\vec{x}\rVert=\sqrt{x_1^1+x_2^2+\dots+x_n^2}$$
 
 Finally, the dot product is our key into a very important property for vectors. 
 
->**Theorem: Two vectors are *orthogonal* (or *perpendicular* or *normal*, all three words mean the same thing) if their dot product equals zero.
+>**Theorem**: Two vectors are *orthogonal* (or *perpendicular* or *normal*, all three words mean the same thing) if their dot product equals zero.
+
 
  
 
