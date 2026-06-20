@@ -143,7 +143,7 @@ Because of this definition, matrix multiplication is not always defined. For $\l
 
 ## Matrix-Vector Multiplication
 
-Since a vector is just a one dimensional matrix, matrix-vector multiplication is just a small case of matrix-matrix multiplication. For example:
+Since a vector is just a one dimensional matrix, matrix-vector multiplication is just a small case of matrix-matrix multiplication. In the following example, we have a $\large 2\times  3$ matrix times a $\large 3 \times 1$ column vector. The inner dimensions agree, so the product is defined. The outer dimensions tell us that the product will be a $\large 2\times 1$ vector. Here it is:
 
 $$\large \begin{bmatrix}
 3 & 8 & 0\\
