@@ -106,7 +106,16 @@ The product of two matrices has a trickier definition than addition or subtracti
 
 $$\large C_{i,j}=\text{ the dot product of the ith row of A with the jth column of B}=\sum_{k=1}^nA_{i,k}B_{k,j}$$
 
-Here's a video example of how this works:
+The image below illustrates the definition:
+
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/1f4f61e1-29a6-461d-bc90-27082c554821" alt="matMult" width="400">
+
+<sup><sup>Image from: https://www.mathsisfun.com/algebra/matrix-multiplying.html</sub></sub>
+</div>
+
+Here's a video example of how it works:
 
 <div align="center">
       <a href="https://youtu.be/cXi0OSak530">
