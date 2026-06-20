@@ -163,7 +163,7 @@ $$\large \begin{bmatrix}
 \end{bmatrix}
 $$
 
-## Multiplication as Linear Combinations (another way to see it...)
+<!-- ## Multiplication as Linear Combinations (another way to see it...) -->
 
 # Special matrices (symmetric, orthogonal, diagonal, triangular, etc)
 
