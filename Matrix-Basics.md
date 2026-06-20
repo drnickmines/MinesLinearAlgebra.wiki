@@ -117,10 +117,20 @@ Here's a video example of how this works:
       </a>
     </div>
 
-Because of this definition, matrix multiplication is not always defined. For $\large C=AB$ to exist, the number of columns of $\large A$ must equal the number of rows of $\large B$. 
+Because of this definition, matrix multiplication is not always defined. For $\large C=AB$ to exist, the number of columns of $\large A$ must equal the number of rows of $\large B$. The following image shows the common way to see if $\large AB$ is defined, which also gives us a way to determine the size of $\large AB$.
+
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/a4286e7b-6cc5-4dbb-b2f8-a0ea75c06151" alt="matMult" width="400">
+</div>
+
+
 
 >[!WARNING]
 >Matrix multiplication is not commutative! That is, even if they both exist (which they often don't), $\large AB$ is not necessarily equal to $\large BA$.
+
+>[!NOTE]
+>We will see soon why matrix multiplication has this funny definition. It's related to the way we represent systems of equations in linear algebra.
 
 ## Matrix-Vector Multiplication
 
