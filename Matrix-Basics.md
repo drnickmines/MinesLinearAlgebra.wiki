@@ -104,7 +104,7 @@ The determinant is the difference of the product of the diagonal elements times 
 
 The product of two matrices has a trickier definition than addition or subtraction. The product $\large C=AB$ is defined as follows:
 
-$$\large C_{i,j}=\text{ the dot product of the ith row of A with the jth column of B}$$
+$$\large C_{i,j}=\text{ the dot product of the ith row of A with the jth column of B}=\sum_{k=1}^nA_{i,k}B_{k,j}$$
 
 Here's a video example of how this works:
 
