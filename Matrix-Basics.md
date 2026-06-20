@@ -117,7 +117,7 @@ Here's a video example of how this works:
       </a>
     </div>
 
-Because of this definition, matrix multiplication is not always defined. For $\large C=AB$ to exist, the number of columns of $\large A$ must equal the number of rows of $\large B$. The following image shows the common way to see if $\large AB$ is defined, which also gives us a way to determine the size of $\large AB$.
+Because of this definition, matrix multiplication is not always defined. For $\large C=AB$ to exist, the number of columns of $\large A$ must equal the number of rows of $\large B$. The following image shows the common way to see if $\large AB$ is defined, which also gives us a way to determine the size of $\large AB$. We line up the sizes of $\large A$ and $\large B$, and the inner dimensions must be equal for the the product to be defined. If the product is defined, the outer dimensions give us the size of the product.
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
