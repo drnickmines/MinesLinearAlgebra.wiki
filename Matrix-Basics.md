@@ -119,9 +119,30 @@ Here's a video example of how this works:
 
 Because of this definition, matrix multiplication is not always defined. For $\large C=AB$ to exist, the number of columns of $\large A$ must equal the number of rows of $\large B$. 
 
-Because of this definition, matrix multiplication is not always defined. For $\large C=AB$ to exist, the number of columns of $\large A$ must equal the number of rows of $\large B$. 
+>[!WARNING]
+>Matrix multiplication is not commutative! That is, even if they both exist (which they often don't), $\large AB$ is not necessarily equal to $\large BA$.
 
 ## Matrix-Vector Multiplication
+
+Since a vector is just a one dimensional matrix, matrix-vector multiplication is just a small case of matrix-matrix multiplication. For example:
+
+$$\large \begin{bmatrix}
+3 & 8 & 0\\
+-1 & 6 & -2\\
+\end{bmatrix} \begin{bmatrix}
+4 \\
+-3 \\
+1 \\ 
+\end{bmatrix}
+= \begin{bmatrix}
+(3)(4)+(8)(-3)+(0)(1) \\
+(-1)(4)+(6)(-3)+(-2)(1) \\ 
+\end{bmatrix}
+= \begin{bmatrix}
+-12 \\
+-24 \\ 
+\end{bmatrix}
+$$
 
 ## Multiplication as Linear Combinations (another way to see it...)
 
