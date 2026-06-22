@@ -167,6 +167,52 @@ $$
 
 # Special matrices (symmetric, orthogonal, diagonal, triangular, etc)
 
+Some matrices come up often enough to get names. The following definitions will appear from time to time in this class:
+
+> A square matrix $\large A$ is *symmetric* if $\large A^T=A$. Here's an example:
+
+$$\large \begin{bmatrix}
+4 & -1 & 0 $ 5\\
+-1 & 0 & 3 & -3\\
+0 & 3 & -2 & 12\\
+5 & -3 & 12 & 2 \\
+\end{bmatrix}
+$$
+
+> A square matrix $\large A$ is *diagonal* if $\large a_{i,j}=0$ for all $\large i\ne j$ (every element not on the diagonal is zero). Here's an example:
+
+$$\large \begin{bmatrix}
+-2 & 0 & 0 $ 0 & 0 \\
+0 & 1 & 0 & 0 & 0\\
+0 & 0 & 6 & 0 & 0\\
+0 & 0 & 0 & -7  & 0\\
+0 & 0 & 0 & 0  & 10\\
+\end{bmatrix}
+$$
+
+> A square matrix $\large A$ is *upper (lower) triangular* if every element below (above) the diagonal is zero. Here's an example:
+
+$$\large \begin{bmatrix}
+-2 & 3 & 7 $ 0 & -1 \\
+0 & 1 & 2 & -5 & 14\\
+0 & 0 & 6 & 4 & -4\\
+0 & 0 & 0 & -7  & 1\\
+0 & 0 & 0 & 0  & 10\\
+\end{bmatrix}
+$$
+
+>  A square matrix $\large A$ is *orthogonal* if $\large A^TA=AA^T=I$. This means every row (or column) of $\large A$ has length 1, and the dot product of any row/column with any other row/column is 0. . Here's an example:
+
+$$\large \begin{bmatrix}
+1/3 & 2/3 & -2/3 \\
+-2/3 & 2/3 & 1/3 \\
+2/3 & 1/3 & 2/3 \\
+\end{bmatrix}
+$$
+
+Go ahead and check the dot product of any row or column with another. 
+
+There are many more special, named types of matrices, but these four will do for now.
 
 
 # Section Outcomes
