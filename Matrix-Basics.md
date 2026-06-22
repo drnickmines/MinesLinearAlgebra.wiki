@@ -201,7 +201,7 @@ $$\large \begin{bmatrix}
 \end{bmatrix}
 $$
 
->  A square matrix $\large A$ is *orthogonal* if $\large A^TA=AA^T=I$, the identity matrix. This means every row (or column) of $\large A$ has length 1, and the dot product of any row/column with any other row/column is 0. . Here's an example:
+>  A square matrix $\large A$ is *orthogonal* if $\large A^TA=AA^T=I$, the identity matrix. This means every row (or column) of $\large A$ has length 1, and the dot product of any row (or column) with any other row (or column) is 0. Here's an example:
 
 $$\large \begin{bmatrix}
 1/3 & 2/3 & -2/3 \\
@@ -210,7 +210,7 @@ $$\large \begin{bmatrix}
 \end{bmatrix}
 $$
 
-Go ahead and check the dot product of any row or column with another. 
+Every row and column in this matrix has length 1. Go ahead and check the dot product of any row with another. They are all zero.
 
 There are many more special, named types of matrices, but these four will do for now.
 
