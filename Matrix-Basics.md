@@ -173,16 +173,16 @@ Some matrices come up often enough to get names. The following definitions will 
 
 $$\large \begin{bmatrix}
 4 & -1 & 0 & 5\\
--1 & 0 & 3 & -3\\
+-1 & 10 & 3 & -3\\
 0 & 3 & -2 & 12\\
-5 & -3 & 12 & 2 \\
+5 & -3 & 12 & 8 \\
 \end{bmatrix}
 $$
 
 > A square matrix $\large A$ is *diagonal* if $\large a_{i,j}=0$ for all $\large i\ne j$ (every element not on the diagonal is zero). Here's an example:
 
 $$\large \begin{bmatrix}
--2 & 0 & 0 $ 0 & 0 \\
+-2 & 0 & 0 & 0 & 0 \\
 0 & 1 & 0 & 0 & 0\\
 0 & 0 & 6 & 0 & 0\\
 0 & 0 & 0 & -7  & 0\\
@@ -193,7 +193,7 @@ $$
 > A square matrix $\large A$ is *upper (lower) triangular* if every element below (above) the diagonal is zero. Here's an example:
 
 $$\large \begin{bmatrix}
--2 & 3 & 7 $ 0 & -1 \\
+-2 & 3 & 7 & 0 & -1 \\
 0 & 1 & 2 & -5 & 14\\
 0 & 0 & 6 & 4 & -4\\
 0 & 0 & 0 & -7  & 1\\
