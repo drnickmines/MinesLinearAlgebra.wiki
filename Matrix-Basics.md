@@ -201,7 +201,7 @@ $$\large \begin{bmatrix}
 \end{bmatrix}
 $$
 
->  A square matrix $\large A$ is *orthogonal* if $\large A^TA=AA^T=I$. This means every row (or column) of $\large A$ has length 1, and the dot product of any row/column with any other row/column is 0. . Here's an example:
+>  A square matrix $\large A$ is *orthogonal* if $\large A^TA=AA^T=I$, the identity matrix. This means every row (or column) of $\large A$ has length 1, and the dot product of any row/column with any other row/column is 0. . Here's an example:
 
 $$\large \begin{bmatrix}
 1/3 & 2/3 & -2/3 \\
