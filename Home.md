@@ -5,7 +5,7 @@ Linear algebra is one of the most fascinating and useful branches of mathematics
 <table align="center">
   <tr>
     <td align="center">
-      <img src="https://github.com/user-attachments/assets/b26cdc5c-c772-4ad0-8d8e-66c8d900bbf0"
+      <img src="https://github.com/user-attachments/assets/3d51b42f-65c7-4625-b74d-45458dbc22ec"
            alt="Lin Alg Meme 1"
            width="300">
     </td>
