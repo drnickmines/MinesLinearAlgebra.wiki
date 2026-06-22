@@ -5,12 +5,12 @@ Linear algebra is one of the most fascinating and useful branches of mathematics
 <table align="center">
   <tr>
     <td align="center">
-      <img src="https://github.com/user-attachments/assets/ef017af7-7233-41fd-9545-3a6343356a23"
+      <img src="https://github.com/user-attachments/assets/b26cdc5c-c772-4ad0-8d8e-66c8d900bbf0"
            alt="Lin Alg Meme 1"
            width="300">
     </td>
     <td align="center">
-      <img src="https://github.com/user-attachments/assets/27570a00-2fbe-4840-aa92-db0dac4eec88"
+      <img src="https://github.com/user-attachments/assets/eefe8cf4-c668-4e5d-8ca3-38b3021b3939"
            alt="Lin Alg Meme 2"
            width="300">
     </td>
