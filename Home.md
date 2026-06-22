@@ -5,30 +5,17 @@ Linear algebra is one of the most fascinating and useful branches of mathematics
 <table align="center">
   <tr>
     <td align="center">
-      <img src="https://github.com/user-attachments/assets/1ce34967-1985-4e79-bf5f-bf5708fe18c3"
-           alt="Phase portrait animation"
+      <img src="https://github.com/user-attachments/assets/ef017af7-7233-41fd-9545-3a6343356a23"
+           alt="Lin Alg Meme 1"
            width="300">
     </td>
     <td align="center">
-      <img src="https://github.com/user-attachments/assets/2e0d7bdd-615d-4410-a951-7b8dfb6110a7"
-           alt="Euler–Cauchy equations"
+      <img src="https://github.com/user-attachments/assets/27570a00-2fbe-4840-aa92-db0dac4eec88"
+           alt="Lin Alg Meme 2"
            width="300">
     </td>
   </tr>
 </table>
-
-<sub>
-<strong>Figure.</strong>
-Animation from Wikipedia Commons:
-<a href="https://commons.wikimedia.org/wiki/File:Mass_Spring_Damper_System_Phase_plane_Spiral_sink.gif#file">
-Mass–spring–damper phase portrait
-</a>
-(left) and
-<a href="https://commons.wikimedia.org/wiki/File:Euler-Cauchy_equation_solution_curves_complex_roots.svg">
-Euler–Cauchy solution curves
-</a>
-(right).
-</sub>
 
 <br>
 <br>
