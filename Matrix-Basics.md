@@ -172,7 +172,7 @@ Some matrices come up often enough to get names. The following definitions will 
 > A square matrix $\large A$ is *symmetric* if $\large A^T=A$. Here's an example:
 
 $$\large \begin{bmatrix}
-4 & -1 & 0 $ 5\\
+4 & -1 & 0 & 5\\
 -1 & 0 & 3 & -3\\
 0 & 3 & -2 & 12\\
 5 & -3 & 12 & 2 \\
