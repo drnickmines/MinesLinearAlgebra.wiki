@@ -7,6 +7,8 @@
 
 [Vector Basics](https://github.com/drnickmines/MinesLinearAlgebra/wiki/Vectors:-basics-and-operations)
 
+[Matrix Basics](https://github.com/drnickmines/MinesLinearAlgebra/wiki/Matrix-Basics)
+
 # Matrices as Systems of Linear Equations
 
 # Vector Spaces
