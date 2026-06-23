@@ -138,16 +138,15 @@ $$\large \begin{bmatrix}
 $$
 
 <details>
-  <summary>Click to see the answer</summary>
+<summary>Click to see the answer</summary>
 
-  This system is 
+This system is
 
-  $$\begin{split}
-  2x+3y&=3\\
-  -x+4y&=0\\
-  \end{split}$$
-
-</details>
+```math
+\begin{split}
+2x+3y&=3\\
+-x+4y&=0\\
+\end{split}
 
 Whenever we see $\large A\vec{x}=\vec{b}$, we should recognize that we are dealing with a system of linear equations. This representation is great for two reasons:
 
