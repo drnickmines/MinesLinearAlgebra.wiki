@@ -140,13 +140,18 @@ $$
 <details>
 <summary>Click to see the answer</summary>
 
+<div>
+
 This system is
 
-```math
+$$
 \begin{split}
 2x+3y&=3\\
 -x+4y&=0\\
 \end{split}
+$$
+
+</div>
 
 </details>
 
