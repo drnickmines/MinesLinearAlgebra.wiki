@@ -75,6 +75,9 @@ These are now equations of planes. We are now looking for points of intersection
 <img src="https://github.com/user-attachments/assets/2c56452d-a633-44ec-8c65-46c566b76a0e" alt="Plane Intersect" width="400">
 </div>
 
+>[!NOTE]
+>With planes, there are two ways to end up with infinite solutions: (1) all three equations are the same plane; in this case, any point on that plane is a solution, or (2) the three planes intersect along a line, so any point on the line is a solution.
+
 ## Larger Systems
 
 Most systems of linear equations in STEM applications are *much* larger than $\large 2\times 2$ or $\large 3 \times 3$. It is common to have millions of equations and unknowns in big problems in data science or differential equations. But we can no longer visualize things once we get past planes! 
@@ -83,4 +86,46 @@ The good news is that our result still holds:
 
 >[!IMPORTANT]
 > Any linear system of *any size* can have either one solution, no solution, or infinitely many solutions.
+
+As we say with planes, there can be different ways for a system to have infinitely many solutions.
+
+>[!WARNING]
+>Infinitely many solutions doesn't mean any point is a solution! It means there is some infinite set of points that all satisfy the system of equations.
+
+Finally, a definition:
+
+> A system is *consistent* if it has 1 or more solution and *inconsistent* if it has no solution.
+
+#Representing Systems
+
+Linear algebra provides a slick way of representing systems of linear equations. Take the system from above:
+
+$$\large \begin{split}
+2x_1+x_2+x_3&=-2\\
+-x_1+4x_2-3x_3&=8\\
+x_1+x_2-x_3&=1\\
+\end{split}
+$$
+
+Now, let's define three matrices/vectors as follows:
+
+$$\large A = \begin{bmatrix}
+2 & 1 & 1 \\
+-1 & 4 & -3 \\
+1 & 1 & -1 \\
+\end{bmatrix}, \vec{x} = \begin{bmatrix}
+x_1\\
+x_2\\
+x_3\\
+\end{bmatrix}, \vec{b} = \begin{bmatrix}
+-2\\
+8\\
+1\\
+\end{bmatrix}
+$$
+
+Then we see that the matrix-vector product equation $\large A\vec{x}=\vec{b}$ is equivalent to the system of equations we started with! This is the justification for the funny definition of matrix multiplication we promised in lecture 2. The matrix $\large A$ is called the *coefficient matrix* (since it contains the coefficients of the variables in our system), and the vector $\large \vec{b}$ is called the *right hand side vector*.
+
+#Finding Solutions
+
 
