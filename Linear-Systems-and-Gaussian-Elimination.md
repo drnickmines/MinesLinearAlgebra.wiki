@@ -152,6 +152,34 @@ Whenever we see $\large A\vec{x}=\vec{b}$, we should recognize that we are deali
 1. It is compact, so we can still write a large system of many equations and unknowns on a single line.
 2. It will lead to a systematic approach (an algorithm) to find the solution. 
 
-# Finding Solutions
+# Finding Solutions: Gaussian Elimination
 
+Now, the meat of this lesson is in how to actually solve these systems of equations. How do we solve $\large A\vec{x}=\vec{b}$? We solved these things in high school through processes of elimination and substitution. This short video will illustrate some of things we can do to solve systems:
+
+VIDEO HERE
+
+The video shows that there are essentially 3 things we can do to a system of equations without changing the solution set:
+
+1. Multiply an equation by a nonzero constant.
+2. Interchange equations.
+3. Add a multiple of one equation to another.
+
+To solve a system of equations, we repeatedly and strategically apply the three steps above. This can be very systematic, and the result is the algorithm known as *Gaussian Elimination*. 
+
+The video below shows Gaussian Elimination on the following system:
+
+
+$$\large \begin{split}
+x+y+2z&=9\\
+2x+4y-3z&=1\\
+3x+6y-5z&=0\\
+\end{split}
+$$
+
+VIDEO HERE
+
+# Section Outcomes
+
+I can:
+* Solve a system of equations using Gaussian Elimination.
 
