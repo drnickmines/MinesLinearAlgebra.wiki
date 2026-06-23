@@ -138,21 +138,14 @@ $$\large \begin{bmatrix}
 $$
 
 <details>
-<summary>Click to see the answer</summary>
+  <summary>Click to see the answer</summary>
 
-<div>
+The system consists of the equations $\large 2x+3y=3$ and $\large -x+4y=0$.
 
-This system is
+<p>&nbsp;</p>
 
-$$
-\begin{split}
-2x+3y&=3\\
--x+4y&=0\\
-\end{split}
-$$
 
-</div>
-
+<p>&nbsp;</p>
 </details>
 
 Whenever we see $\large A\vec{x}=\vec{b}$, we should recognize that we are dealing with a system of linear equations. This representation is great for two reasons:
