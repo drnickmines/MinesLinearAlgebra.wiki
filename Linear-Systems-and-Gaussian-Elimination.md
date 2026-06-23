@@ -128,23 +128,18 @@ Then we see that the matrix-vector product equation $\large A\vec{x}=\vec{b}$ is
 
 **Check your understanding:** What system of equations is represented by the following matrix equation?
 
-$$\large \begin{bmatrix} 2 & 3 \\-1 & 4 \end{bmatrix} \vec{x}=\begin{bamtrix} 3\\0\end{bmatrix}$$
+$$\large \begin{bmatrix} 2 & 3 \\-1 & 4 \end{bmatrix} \vec{x}=\begin{bmatrix} 3\\0\end{bmatrix}$$
 
 <details>
   <summary>Click to see the answer</summary>
 
+  This system is 
 
-<p>&nbsp;</p>
+  $$\begin{split}
+  2x+3y&=3\\
+  -x+4y&=0\\
+  \end{split}$$
 
-This system is 
-
-$$\large \begin{split}
-2x+3y&=-1\\
--x+4y&=0\\
-\end{split}
-$$
-
-<p>&nbsp;</p>
 </details>
 
 Whenever we see $\large A\vec{x}=\vec{b}$, we should recognize that we are dealing with a system of linear equations. This representation is great for two reasons:
