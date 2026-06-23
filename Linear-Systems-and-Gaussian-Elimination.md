@@ -128,7 +128,14 @@ Then we see that the matrix-vector product equation $\large A\vec{x}=\vec{b}$ is
 
 **Check your understanding:** What system of equations is represented by the following matrix equation?
 
-$$\large \begin{bmatrix} 2 & 3 \\-1 & 4 \end{bmatrix} \vec{x}=\begin{bmatrix} 3\\0\end{bmatrix}$$
+$$\large \begin{bmatrix} 
+2 & 3 \\
+-1 & 4 \\
+\end{bmatrix} \vec{x}=\begin{bmatrix}
+ 3\\
+0\\
+\end{bmatrix}
+$$
 
 <details>
   <summary>Click to see the answer</summary>
