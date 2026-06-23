@@ -148,6 +148,8 @@ This system is
 -x+4y&=0\\
 \end{split}
 
+</details>
+
 Whenever we see $\large A\vec{x}=\vec{b}$, we should recognize that we are dealing with a system of linear equations. This representation is great for two reasons:
 
 1. It is compact, so we can still write a large system of many equations and unknowns on a single line.
