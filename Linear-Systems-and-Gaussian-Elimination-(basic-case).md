@@ -36,12 +36,12 @@ These are equations of lines. A solution is the intersection of the two lines. T
            width="300">
     </td>
     <td align="center">
-      <img src="https://github.com/user-attachments/assets/900bef9b-1fc6-423f-b281-9e77c74e824d"
+      <img src="https://github.com/user-attachments/assets/bb1faae6-88d6-410d-af75-5c8e8892e229"
            alt="No Solution"
            width="300">
     </td>
     <td align="center">
-      <img src="https://github.com/user-attachments/assets/90c4a69f-c438-4692-95c6-4e8b315d94b1"
+      <img src="https://github.com/user-attachments/assets/500297a0-69d6-425c-9433-037061b13392"
            alt="Infinite Solutions"
            width="300">
     </td>
@@ -49,4 +49,7 @@ These are equations of lines. A solution is the intersection of the two lines. T
 </table>
 
 <br>
+<img width="800" height="800" alt="infSols" src="" />
+<img width="800" height="800" alt="noSol" src="" />
+
 <br>
