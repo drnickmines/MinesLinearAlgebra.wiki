@@ -96,7 +96,7 @@ Finally, a definition:
 
 > A system is *consistent* if it has 1 or more solution and *inconsistent* if it has no solution.
 
-#Representing Systems
+# Representing Systems as $\large A\vec{x}=\vec{b}$
 
 Linear algebra provides a slick way of representing systems of linear equations. Take the system from above:
 
@@ -126,6 +126,30 @@ $$
 
 Then we see that the matrix-vector product equation $\large A\vec{x}=\vec{b}$ is equivalent to the system of equations we started with! This is the justification for the funny definition of matrix multiplication we promised in lecture 2. The matrix $\large A$ is called the *coefficient matrix* (since it contains the coefficients of the variables in our system), and the vector $\large \vec{b}$ is called the *right hand side vector*.
 
-#Finding Solutions
+**Check your understanding:** What system of equations is represented by $\large \begin{bmatrix} 2 & 3 \\-1 & 4 \end{bmatrix} \vec{x}=\begin{bamtrix} 3\\0\end{bmatrix}$?
+
+<details>
+  <summary>Click to see the answer</summary>
+
+
+<p>&nbsp;</p>
+
+This system is 
+
+$$\large \begin{split}
+2x+3y&=-1\\
+-x+4y&=0\\
+\end{split}
+$$
+
+<p>&nbsp;</p>
+</details>
+
+Whenever we see $\large A\vec{x}=\vec{b}$, we should recognize that we are dealing with a system of linear equations. This representation is great for two reasons:
+
+1. It is compact, so we can still write a large system of many equations and unknowns on a single line.
+2. It will lead to a systematic approach (an algorithm) to find the solution. 
+
+# Finding Solutions
 
 
