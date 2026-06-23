@@ -140,10 +140,7 @@ $$
 <details>
   <summary>Click to see the answer</summary>
 
-The system consists of the equations $\large 2x+3y=3$ and $\large -x+4y=0$.
-
-<p>&nbsp;</p>
-
+>The system consists of the equations $\large 2x+3y=3$ and $\large -x+4y=0$.
 
 <p>&nbsp;</p>
 </details>
