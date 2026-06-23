@@ -126,7 +126,9 @@ $$
 
 Then we see that the matrix-vector product equation $\large A\vec{x}=\vec{b}$ is equivalent to the system of equations we started with! This is the justification for the funny definition of matrix multiplication we promised in lecture 2. The matrix $\large A$ is called the *coefficient matrix* (since it contains the coefficients of the variables in our system), and the vector $\large \vec{b}$ is called the *right hand side vector*.
 
-**Check your understanding:** What system of equations is represented by $\large \begin{bmatrix} 2 & 3 \\-1 & 4 \end{bmatrix} \vec{x}=\begin{bamtrix} 3\\0\end{bmatrix}$?
+**Check your understanding:** What system of equations is represented by the following matrix equation?
+
+$$\large \begin{bmatrix} 2 & 3 \\-1 & 4 \end{bmatrix} \vec{x}=\begin{bamtrix} 3\\0\end{bmatrix}$$
 
 <details>
   <summary>Click to see the answer</summary>
