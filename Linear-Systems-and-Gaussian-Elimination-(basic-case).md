@@ -15,3 +15,38 @@ a_{21}x_1+a_{22}x_2+\dots+a_{2m}x_m&=b_2\\
 a_{n1}x_1+a_{n2}x_2+\dots+a_{nm}x_m&=b_n\\
 \end{split}
 $$
+
+# Solutions
+
+Let's return to the system of two equations and two unknowns:
+
+$$\large \begin{split}
+x-y&=1\\
+2x+y&=6\\
+\end{split}
+$$
+
+These are equations of lines. A solution is the intersection of the two lines. There are three possibilities; we either have a single solution, no solution, or infinitely many solutions, as illustrated below:
+
+<table align="center">
+  <tr>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/cc86d744-f025-4630-ab1e-07a5ab9ac635"
+           alt="One Solution"
+           width="300">
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/900bef9b-1fc6-423f-b281-9e77c74e824d"
+           alt="No Solution"
+           width="300">
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/90c4a69f-c438-4692-95c6-4e8b315d94b1"
+           alt="Infinite Solutions"
+           width="300">
+    </td>
+  </tr>
+</table>
+
+<br>
+<br>
