@@ -183,7 +183,7 @@ As you can see, this is a time consuming algorithm that requires us to be carefu
 Because this algorithm is labor intensive, Gaussian Elimination should primarily done by computers! We will see built in algorithms for Gaussian Elimination in Lab #2. 
 
 >[!NOTE]
->Gaussian elimination is sometimes referred to as *row reduction* instead.
+>Gaussian elimination is sometimes referred to as *row reduction*.
 
 >[!NOTE]
 >Our video showed the most straightforward case: a system with $\large n$ equations and $\large n$ unknowns that has a single solution. We still need to see how to deal with systems with no solutions or infinitely many solutions. We still need to see how to deal with systems where there are more/fewer equations than unknowns. This will all be part of tomorrow's lecture.
@@ -191,5 +191,8 @@ Because this algorithm is labor intensive, Gaussian Elimination should primarily
 # Section Outcomes
 
 I can:
+* Recall definitions of coefficient matrix, right hand side vector, consistent, and inconsistent.
+* Represent a system of equations as $\large A\vec{x}=\vec{b}$.
+* Write an $\large A\vec{x}=\vec{b}$ system out as individual equations.
 * Solve a system of equations using Gaussian Elimination.
 
