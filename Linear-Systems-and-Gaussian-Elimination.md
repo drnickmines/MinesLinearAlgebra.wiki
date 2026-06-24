@@ -184,9 +184,9 @@ x+y+2z&=9\\
 $$
 
 <div align="center">
-      <a href="https://youtu.be/zfRTTwDRd_4">
+      <a href="https://youtu.be/VWUGBt9_0t8">
      <img 
-      src="https://img.youtube.com/vi/zfRTTwDRd_4/0.jpg" 
+      src="https://img.youtube.com/vi/VWUGBt9_0t8/0.jpg" 
       alt="Directional Derivative" 
       style="width:100%;">
       </a>
