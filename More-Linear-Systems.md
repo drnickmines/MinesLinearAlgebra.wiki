@@ -2,7 +2,7 @@ We've seen how to solve linear systems using Gaussian Elimination, but we've onl
 
 Let's start with a new term. 
 
-# Reduced Row Echelon Form
+# Reduced Row Echelon Form (rref)
 
 In the previous lecture, we solved the system:
 
