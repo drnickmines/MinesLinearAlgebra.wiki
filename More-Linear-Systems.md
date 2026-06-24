@@ -81,4 +81,10 @@ what we can tell from rref form of a matrix
 
 thm: rref is identity, then ax=b has a unique sol
 
+# Section Outcomes
 
+I can:
+* Recognize if a matrix is in rref.
+* Put any matrix into rref using Gaussian elimination.
+* Solve any system of equations using Gaussian elimination.
+* Parametrically describe the solution set when there are infinitely many solutions.
