@@ -50,18 +50,18 @@ $$\large \begin{bmatrix}
 0 & 1 & 0 & 0 \\
 0 & 0 & 1 & 0 \\
 0 & 0 & 0 & 1 \\
-\end{bmatrix}, \begin{bmatrix}
-1 & 0 & 4 & -1 \\
-0 & 1 & 5 & 5 \\
+\end{bmatrix}, \hspace{.2in} \begin{bmatrix}
+1 & 0 & 4 & 0 \\
+0 & 1 & 5 & 0 \\
 0 & 0 & 0 & 1 \\
 0 & 0 & 0 & 0 \\
 0 & 0 & 0 & 0 \\
-\end{bmatrix}, \begin{bmatrix}
-1 & 2 & 4 & -1 & 2  & 4 \\
-0 & 0 & 1 & 1  & 5  & 7 \\
-0 & 0 & 0 & 1  & -3 & 3 \\
-0 & 0 & 0 & 0  & 0  & 0 \\
-\end{bmatrix}, \begin{bmatrix}
+\end{bmatrix}, \hspace{.2in} \begin{bmatrix}
+1 & 2 & 0 & 0  & 2  & 0 \\
+0 & 0 & 1 & 0  & 5  & 0 \\
+0 & 0 & 0 & 1  & -3 & 0 \\
+0 & 0 & 0 & 0  & 0  & 1 \\
+\end{bmatrix}, \hspace{.2in} \begin{bmatrix}
 0 & 1 \\
 0 & 0 \\
 \end{bmatrix}
