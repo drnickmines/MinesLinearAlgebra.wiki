@@ -133,7 +133,14 @@ $$
 
 That last equation now represents $\large 0x+0y+0z=0$, which is trivially true! What does this mean? Let's see a short video on how to interpret this scenario:
 
-VIDEO HERE
+<div align="center">
+      <a href="https://youtu.be/VGkJHDm0DXk">
+     <img 
+      src="https://img.youtube.com/vi/VGkJHDm0DXk/0.jpg" 
+      alt="Directional Derivative" 
+      style="width:100%;">
+      </a>
+    </div>
 
 We that when we have infinitely many solutions, we still want to describe the *solution set*. Is it every point on a line? A plane? How many free variables are there in the solution set? The answer to all these questions comes from the rref form and the process outlined in the video.
 
@@ -203,7 +210,14 @@ $$
 
 How do we characterize the solutions in this case? The video will show how we do it:
 
-VIDEO
+<div align="center">
+      <a href="https://youtu.be/VGkJHDm0DXk">
+     <img 
+      src="https://img.youtube.com/vi/VGkJHDm0DXk/0.jpg" 
+      alt="Directional Derivative" 
+      style="width:100%;">
+      </a>
+    </div>
 
 We see that if we have 5 variables and 3 leading ones in rref, we will have a solution set characterized by two free variables. This is true in general: leading ones + free variables = total number of variables.
 
