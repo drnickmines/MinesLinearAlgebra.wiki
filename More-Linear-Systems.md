@@ -50,21 +50,21 @@ $$\large \begin{bmatrix}
 0 & 1 & 0 & 0 \\
 0 & 0 & 1 & 0 \\
 0 & 0 & 0 & 1 \\
-\end{bamtrix}, \begin{bmatrix}
+\end{bmatrix}, \begin{bmatrix}
 1 & 0 & 4 & -1 \\
 0 & 1 & 5 & 5 \\
 0 & 0 & 0 & 1 \\
 0 & 0 & 0 & 0 \\
 0 & 0 & 0 & 0 \\
-\end{bamtrix}, \begin{bmatrix}
+\end{bmatrix}, \begin{bmatrix}
 1 & 2 & 4 & -1 & 2  & 4 \\
 0 & 0 & 1 & 1  & 5  & 7 \\
 0 & 0 & 0 & 1  & -3 & 3 \\
 0 & 0 & 0 & 0  & 0  & 0 \\
-\end{bamtrix}, \begin{bmatrix}
+\end{bmatrix}, \begin{bmatrix}
 0 & 1 \\
 0 & 0 \\
-\end{bamtrix}
+\end{bmatrix}
 $$
 
 Every matrix is row equivalent to a matrix in rref, and the process of Gaussian Elimination always ends with a matrix in rref.
