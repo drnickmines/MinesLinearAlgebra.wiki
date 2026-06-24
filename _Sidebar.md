@@ -13,6 +13,8 @@
 
 [Linear Systems and Gaussian Elimination](https://github.com/drnickmines/MinesLinearAlgebra/wiki/Linear-Systems-and-Gaussian-Elimination)
 
+[More on Linear Systems](https://github.com/drnickmines/MinesLinearAlgebra/wiki/More-Linear-Systems)
+
 # Vector Spaces
 
 # When there is no solution
