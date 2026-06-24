@@ -90,6 +90,7 @@ $$\large \begin{bmatrix}
 2 & -1 & 3 & : &9\\
 -1 & 2 & -1 & : & 0\\
 \end{bmatrix}
+$$
 
 ## Square Matrix with no solution
 
