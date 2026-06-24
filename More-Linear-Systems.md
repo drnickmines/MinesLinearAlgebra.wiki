@@ -13,7 +13,7 @@ x+y+2z&=9\\
 \end{split}
 $$
 
-We started with an *augmented matrix*, and we used row operations until we reached the desired form where we could read off the solution:
+From the coefficient matrix, we made an *augmented matrix*, and we used row operations until we reached the form where we could read off the solution:
 
 $$
 \large
@@ -22,9 +22,10 @@ $$
 2 & 4 & -3 & : & 1 \\
 3 & 6 & -5 & : & 0
 \end{bmatrix} \sim \begin{bmatrix}
-1 & 1 & 2 & : & 9 \\
-2 & 4 & -3 & : & 1 \\
-3 & 6 & -5 & : & 0
+1 & 0 & 0 & : & 9 \\
+0 & 1 & 0 & : & 1 \\
+0 & 0 & 1 & : & 0
 \end{bmatrix}
 $$
 
+The coefficient matrix is said to be *row equivalent* to $\large \begin{bmatrix} 1 & 0 & 0 \\ 0 & 1 & 0 \\ \end{bmatrix}$
