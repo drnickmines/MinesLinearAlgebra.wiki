@@ -81,18 +81,40 @@ Armed with this new terminology, we can now discuss different scenarios.
 
 # Solution Scenarios for $\large A \vec{x}=\vec{b}$
 
-## Square Matrix ($\large n$ equations and $\large n$ unknowns) with one solution
+## $\large A$ is Square ($\large n$ equations and $\large n$ unknowns), $\large Avec{x}=\vec{b}$ has one solution
 
 This is the scenario we've already seen. If $\large A$ is row equivalent to the identity matrix, then $\large A \vec{x}=\vec{b}$ is consistent and has one solution. As an example:
 
 $$\large \begin{bmatrix}
-1 & 1 & 1 & : &6\\
-2 & -1 & 3 & : &9\\
--1 & 2 & -1 & : & 0\\
+2 & 1 & -1 & : &-1\\
+-1 & 2 & 1 & : &-1\\
+3& -1 & 2 & : & 15\\
+\end{bmatrix}\sim \begin{bmatrix}
+1 & 0 & 0 & : &2\\
+0 & 1 & 0 & : &-1\\
+0& 0 & 1 & : & 4\\
 \end{bmatrix}
 $$
 
-## Square Matrix with no solution
+In this case, we see easily that $\large x=2$, $\large y=-1$, and $\large z=4$. 
+
+
+## $\large A$ is Square, $\large Avec{x}=\vec{b}$ has no solution
+
+If $\large A$ is row equivalent to a matrix with a row of zeros, we could end up in the following scenario:
+
+$$\large \begin{bmatrix}
+1 & 2 & -1 & : &4\\
+2 & 4 & 1 & : &5\\
+3& 6 & -2 & : & 10\\
+\end{bmatrix}\sim \begin{bmatrix}
+1 & 2 & -1 & : &4\\
+0 & 0 & 1 & : &-1\\
+0& 0 & 0 & : & -1\\
+\end{bmatrix}
+$$
+
+In this case, that last row represents the equation $\large 0x+0y+0z=-1$, which is nonsense! Arriving at an equation like this is an indication that the system has no solution.
 
 ## Square Matrix with infinitely many solutions
 
