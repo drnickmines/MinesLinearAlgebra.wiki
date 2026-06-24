@@ -15,6 +15,8 @@ We typically use capital letters to denote matrices. The matrix $\large A$ in th
 >[!NOTE]
 >Most matrices we encounter in STEM applications are very large, with hundreds or thousands of rows and/or columns. In this class, we'll do all our hand calculations using small matrices with up to 5-6 rows/columns. We'll work with larger matrices in our Python labs.
 
+Now, why do we worry about boxes of numbers? Aside from just the interesting math that arises, these boxes of numbers are usually storing information. The study of matrices gives us power to manipulate and analyze that data.
+
 # Basic Definitions and Calculations
 
 This is a list of some basic matrix operations with examples:
