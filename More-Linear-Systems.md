@@ -134,9 +134,9 @@ $$
 That last equation now represents $\large 0x+0y+0z=0$, which is trivially true! What does this mean? Let's see a short video on how to interpret this scenario:
 
 <div align="center">
-      <a href="https://youtu.be/VGkJHDm0DXk">
+      <a href="https://youtu.be/zUfql8K_PHA">
      <img 
-      src="https://img.youtube.com/vi/VGkJHDm0DXk/0.jpg" 
+      src="https://img.youtube.com/vi/zUfql8K_PHA/0.jpg" 
       alt="Directional Derivative" 
       style="width:100%;">
       </a>
@@ -211,9 +211,9 @@ $$
 How do we characterize the solutions in this case? The video will show how we do it:
 
 <div align="center">
-      <a href="https://youtu.be/VGkJHDm0DXk">
+      <a href="https://youtu.be/b2_hCl3n0Sk">
      <img 
-      src="https://img.youtube.com/vi/VGkJHDm0DXk/0.jpg" 
+      src="https://img.youtube.com/vi/b2_hCl3n0Sk/0.jpg" 
       alt="Directional Derivative" 
       style="width:100%;">
       </a>
