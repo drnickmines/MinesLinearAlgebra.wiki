@@ -4,4 +4,24 @@ Let's start with a new term.
 
 # Reduced Row Echelon Form
 
-In the previous lecture, we 
+In the previous lecture, we solved the system:
+
+$$\large \begin{split}
+x+y+2z&=9\\
+2x+4y-3z&=1\\
+3x+6y-5z&=0\\
+\end{split}
+$$
+
+We started with an *augmented matrix*
+
+$$
+\large
+\left[
+\begin{array}{ccc|c}
+1 & 1 & 2 & 9 \\
+2 & 4 & -3 & 1 \\
+3 & 6 & -5 & 0
+\end{array}
+\right]
+$$
