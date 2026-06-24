@@ -87,7 +87,7 @@ This is the scenario we've already seen. If $\large A$ is row equivalent to the 
 
 $$\large \begin{bmatrix}
 2 & 1 & -1 & : &-1\\
--1 & 2 & 1 & : &-1\\
+-1 & 3 & 1 & : &-1\\
 3& -1 & 2 & : & 15\\
 \end{bmatrix}\sim \begin{bmatrix}
 1 & 0 & 0 & : &2\\
@@ -118,7 +118,7 @@ In this case, that last row represents the equation $\large 0x+0y+0z=-1$, which 
 
 ## $\large A$ is square, $\large A\vec{x}=\vec{b}$ has infinitely many solutions
 
-There's another possibilitey if $\large A$ is row equivalent to a matrix with a row of zeros. The following can happen:
+There's another possibility if $\large A$ is row equivalent to a matrix with a row of zeros. The following can happen:
 
 $$\large \begin{bmatrix}
 1 & 2 & -1 & : &3\\
@@ -140,7 +140,7 @@ We that when we have infinitely many solutions, we still want to describe the *s
 
 ## Overdetermined System (more equations than unknowns)
 
-If we have more equations that uknowns, the system is known as *overdetermined* or *overconstrained*. We are attempting to place too many constraints on too few variables. In this case, the matrix $\large A$ is tall and skinny. This scenario *usually*, but not always, leads to an inconsistent system.
+If we have more equations than unknowns, the system is known as *overdetermined* or *overconstrained*. We are attempting to place too many constraints on too few variables. In this case, the matrix $\large A$ is tall and skinny. This scenario *usually*, but not always, leads to an inconsistent system.
 
 Let's take the following system as an example:
 
@@ -155,20 +155,20 @@ $$
 
 This turns into an augmented matrix, which we put into rref. We have:
 
-$$\large \begin{bmatrix}
-1 & 1 & 1 & : &3\\
-1 & -1 & 1 & : &1\\
+$$\large \begin{bmatrix} 
+1 & 1 & 1 & : &3\\ 
+1 & -1 & 1 & : &1\\ 
 1& 1 & -1 & : & 1\\
-2& 1 & 1 & : & 4\\
-1& 2 & 2 & : & 9\\
+ 2& 1 & 1 & : & 4\\ 
+1& 2 & 2 & : & 9\\ 
 \end{bmatrix}\sim \begin{bmatrix}
-1 & 0 & 0 & : &-1 \\
-0 & 1 & 0 & : & 1 \\
-0& 0 & 1 & : &  0 \\
-0 & 0 & 0 & : & 1 \\
-0 & 0 & 0 & : & 0 \\
-\end{bmatrix}
-$$
+ 1 & 0 & 0 & : & 0 \\ 
+0 & 1 & 0 & : & 0 \\
+ 0 & 0 & 1 & : & 0 \\
+ 0 & 0 & 0 & : & 1 \\
+ 0 & 0 & 0 & : & 0 \\ 
+\end{bmatrix} $$
+
 
 The fourth row of the augmented system in rref gives us the contradiction to know this system is inconsistent (Why is the third row *not* a problem?).
 
@@ -177,7 +177,7 @@ The fourth row of the augmented system in rref gives us the contradiction to kno
 
 ## Underdetermined System (more unknowns than equations)
 
-Our last scenario is the case when the system is *underdetermined*, meaning we have more variables than constraints. An undertermined system usually (but not always) leads to infinitely many solutions since there aren't enough equations to tie us down to a single solution.
+Our last scenario is the case when the system is *underdetermined*, meaning we have more variables than constraints. An underdetermined system usually (but not always) leads to infinitely many solutions since there aren't enough equations to tie us down to a single solution.
 
 Let's take the following system as an example (we have too many variable to use $\large x, y, z$, so we use subscripts on the uknowns now):
 
@@ -193,7 +193,7 @@ This turns into an augmented matrix, which we put into rref. We have:
 $$\large \begin{bmatrix}
 1 & 2 & -1 & 3 & 2 & : &5\\
 2 & 4 & -1 & 8 & 1 & : &7\\
-1 & 2 & 2 & 6 & 5 & : &2\\
+1 & 2 & 2 & 6 & -5 & : &2\\
 \end{bmatrix}\sim \begin{bmatrix}
 1 & 2 & 0 & 0 & \frac{7}{3} & : &12 \\
 0 & 0 & 1 & 0 & -\frac{5}{3} & : &1 \\
@@ -232,4 +232,4 @@ I can:
 * Put any matrix into rref using Gaussian elimination.
 * Solve any system of equations using Gaussian elimination.
 * Parametrically describe the solution set when there are infinitely many solutions.
-* Idenfity the rank of a matrix by looking its equivalent matrix in rref.
+* Identify the rank of a matrix by looking its equivalent matrix in rref.
