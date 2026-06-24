@@ -221,7 +221,7 @@ In terms of $\large A\vec{x}=\vec{b}$, if $\large A$ is $\large 5\times 5$ but h
 
 We've now seen examples covering all the possibilities. Let's summarize what we know about $\large A\vec{x}=\vec{b}$ based on Gaussian elimination:
 
-* If there is a line $\large \left[ 0 0 0 \dots 0 : c\right]$ for a nonzero $\large c$ in the rref of the *augmented* matrix, the system is inconsistent. Otherwise, it is consistent.
+* If there is a line $\large \left[ 0 \quad 0 \quad 0 \quad \dots \quad 0 \quad : \quad c \right]$ for a nonzero $\large c$ in the rref of the *augmented* matrix, the system is inconsistent. Otherwise, it is consistent.
 * If the number of leading ones in the rref of $\large A$ (not the augmented part) is equal to the number of columns in $\large A$, the solution is unique. Otherwise, there are infinitely many solutions.
 * If there are infinitely many solutions, the number of free variables is the number of columns of $\large A$ minus the number of leading ones in the rref of $\large A$.
 
