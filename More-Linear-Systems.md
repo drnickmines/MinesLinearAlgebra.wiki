@@ -22,9 +22,9 @@ $$
 2 & 4 & -3 & : & 1 \\
 3 & 6 & -5 & : & 0
 \end{bmatrix} \sim \begin{bmatrix}
-1 & 0 & 0 & : & 9 \\
-0 & 1 & 0 & : & 1 \\
-0 & 0 & 1 & : & 0
+1 & 0 & 0 & : & 1 \\
+0 & 1 & 0 & : & 2 \\
+0 & 0 & 1 & : & 3
 \end{bmatrix}
 $$
 
@@ -45,7 +45,27 @@ This matrix is in *reduced row echelon form* or *rref*. This form is characteriz
 
 Here are a few examples of matrices in rref:
 
-EXAMPLES
+$$\large \begin{bmatrix}
+1 & 0 & 0 & 0 \\
+0 & 1 & 0 & 0 \\
+0 & 0 & 1 & 0 \\
+0 & 0 & 0 & 1 \\
+\end{bamtrix}, \begin{bmatrix}
+1 & 0 & 4 & -1 \\
+0 & 1 & 5 & 5 \\
+0 & 0 & 0 & 1 \\
+0 & 0 & 0 & 0 \\
+0 & 0 & 0 & 0 \\
+\end{bamtrix}, \begin{bmatrix}
+1 & 2 & 4 & -1 & 2  & 4 \\
+0 & 0 & 1 & 1  & 5  & 7 \\
+0 & 0 & 0 & 1  & -3 & 3 \\
+0 & 0 & 0 & 0  & 0  & 0 \\
+\end{bamtrix}, \begin{bmatrix}
+0 & 1 \\
+0 & 0 \\
+\end{bamtrix}
+$$
 
 Every matrix is row equivalent to a matrix in rref, and the process of Gaussian Elimination always ends with a matrix in rref.
 
