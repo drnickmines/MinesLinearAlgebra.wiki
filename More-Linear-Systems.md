@@ -69,9 +69,16 @@ Armed with this new terminology, we can now discuss different scenarios.
 
 ## Overdetermined System (more equations than unknowns)
 
+
+
 ## Underdetermined System (more unknowns than equations)
 
 # More on Solution Sets
 
+conclusions on what rref forms mean and how to get solution sets
+
+what we can tell from rref form of a matrix
+
+thm: rref is identity, then ax=b has a unique sol
 
 
