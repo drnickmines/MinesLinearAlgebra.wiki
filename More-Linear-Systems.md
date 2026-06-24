@@ -18,8 +18,8 @@ We started with an *augmented matrix*
 $$
 \large
 \begin{bmatrix}
-1 & 1 & 2 & \vline & 9 \\
-2 & 4 & -3 & \vline & 1 \\
-3 & 6 & -5 & \vline & 0
+1 & 1 & 2 & : & 9 \\
+2 & 4 & -3 & : & 1 \\
+3 & 6 & -5 & : & 0
 \end{bmatrix}
 $$
