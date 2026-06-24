@@ -158,7 +158,7 @@ Now, the meat of this lesson is in how to actually solve these systems of equati
 
 VIDEO HERE
 
-The video shows that there are essentially 3 things we can do to a system of equations without changing the solution set:
+The video shows that there are essentially 3 things we can do to a system of equations without changing the solution set. We call these *row operations*:
 
 1. Multiply an equation by a nonzero constant.
 2. Interchange equations.
