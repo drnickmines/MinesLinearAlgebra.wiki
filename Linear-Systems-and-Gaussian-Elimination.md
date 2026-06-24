@@ -156,7 +156,14 @@ Whenever we see $\large A\vec{x}=\vec{b}$, we should recognize that we are deali
 
 Now, the meat of this lesson is in how to actually solve these systems of equations. How do we solve $\large A\vec{x}=\vec{b}$? We solved these things in high school through processes of elimination and substitution. This short video will illustrate some of things we can do to solve systems:
 
-VIDEO HERE
+<div align="center">
+      <a href="https://youtu.be/VGkJHDm0DXk">
+     <img 
+      src="https://img.youtube.com/vi/VGkJHDm0DXk/0.jpg" 
+      alt="Directional Derivative" 
+      style="width:100%;">
+      </a>
+    </div>
 
 The video shows that there are essentially 3 things we can do to a system of equations without changing the solution set. We call these *row operations*:
 
@@ -176,7 +183,14 @@ x+y+2z&=9\\
 \end{split}
 $$
 
-VIDEO HERE
+<div align="center">
+      <a href="https://youtu.be/zfRTTwDRd_4">
+     <img 
+      src="https://img.youtube.com/vi/zfRTTwDRd_4/0.jpg" 
+      alt="Directional Derivative" 
+      style="width:100%;">
+      </a>
+    </div>
 
 As you can see, this is a time consuming algorithm that requires us to be careful with arithmetic. We will do it a bit on HW in this lecture and the next. We will do it once on an exam. 
 
