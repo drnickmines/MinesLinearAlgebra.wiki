@@ -162,32 +162,68 @@ $$\large \begin{bmatrix}
 2& 1 & 1 & : & 4\\
 1& 2 & 2 & : & 9\\
 \end{bmatrix}\sim \begin{bmatrix}
-1 & 1 & 1 & : &3 \\
-0 & 1 & 0 & : & 1\\
-0& 0 & 1 & : & 1\\
+1 & 0 & 0 & : &-1 \\
+0 & 1 & 0 & : & 1 \\
+0& 0 & 1 & : &  0 \\
+0 & 0 & 0 & : & 1 \\
 0 & 0 & 0 & : & 0 \\
-0 & 0 & 0 & : & 4 \\
 \end{bmatrix}
 $$
 
-The last row of the augmented system in rref gives us the contradiction to know this system is inconsistent.
+The fourth row of the augmented system in rref gives us the contradiction to know this system is inconsistent (Why is the third row *not* a problem?).
 
 >[!NOTE]
 >It is possible for an overdetermined system to be consistent if some of the equations are redundant. If this happens, there will be a row (or rows) of zeros at the bottom of the augmented matrix in rref.
 
 ## Underdetermined System (more unknowns than equations)
 
-# More on Solution Sets
+Our last scenario is the case when the system is *underdetermined*, meaning we have more variables than constraints. An undertermined system usually (but not always) leads to infinitely many solutions since there aren't enough equations to tie us down to a single solution.
 
-conclusions on what rref forms mean and how to get solution sets
+Let's take the following system as an example (we have too many variable to use $\large x, y, z$, so we use subscripts on the uknowns now):
 
-what we can tell from rref form of a matrix
+$$\large \begin{split}
+x_1+2x_2-x_3+3x_4+2x_5&=5\\
+2x_1+4x_2-x_3+8x_4+x_5&=7\\
+x_1+2x_2+2x_3+6x_4-5x_5&=2\\
+\end{split}
+$$
 
-thm: rref is identity, then ax=b has a unique sol
+This turns into an augmented matrix, which we put into rref. We have:
 
-# Rank
+$$\large \begin{bmatrix}
+1 & 2 & -1 & 3 & 2 & : &5\\
+2 & 4 & -1 & 8 & 1 & : &7\\
+1 & 2 & 2 & 6 & 5 & : &2\\
+\end{bmatrix}\sim \begin{bmatrix}
+1 & 2 & 0 & 0 & \frac{7}{3} & : &12 \\
+0 & 0 & 1 & 0 & -\frac{5}{3} & : &1 \\
+0 & 0 & 0 & 1 & -\frac{2}{3} & : &-2 \\
+\end{bmatrix}
+$$
 
-relates to solutions but also to data
+How do we characterize the solutions in this case? The video will show how we do it:
+
+VIDEO
+
+We see that if we have 5 variables and 3 leading ones in rref, we will have a solution set characterized by two free variables. This is true in general: leading ones + free variables = total number of variables.
+
+# Rank of $\large A$
+
+The examples we've seen lead naturally to a definition:
+
+> **Definition:** The *rank* of a matrix is the number of leading ones in the rref of the matrix.
+
+The rank of $\large A$ relates to solutions of $\large A\vec{x}=\vec{b}$, as we've seen, but it is also an important concept when dealing with data. Essentially, the rank of a matrix is an indicator of how much of the information in the matrix is unique and how much is redundant. If a $\large 5\tiems 5$ matrix has rank 3, then only 3 of its 5 rows are truly unique. The other 2 are redundant in some way.
+
+In terms of $\large A\vec{x}=\vec{b}$, if $\large A$ is $\large 5\times 5$ but has rank 3, two of the equations are redundant, and we actually only have 3 equations for 5 unknowns. We'll have infinitely many solutions with two free variables.
+
+# Conclusions
+
+We've now seen examples covering all the possibilities. Let's summarize what we know about $\large A\vec{x}=\vec{b}$ based on Gaussian elimination:
+
+* If there is a line $\large \left[ 0 0 0 \dots 0 : c\right]$ for a nonzero $\large c$ in the rref of the *augmented* matrix, the system is inconsistent. Otherwise, it is consistent.
+* If the number of leading ones in the rref of $\large A$ (not the augmented part) is equal to the number of columns in $\large A$, the solution is unique. Otherwise, there are infinitely many solutions.
+* If there are infinitely many solutions, the number of free variables is the number of columns of $\large A$ minus the number of leading ones in the rref of $\large A$.
 
 # Section Outcomes
 
@@ -196,3 +232,4 @@ I can:
 * Put any matrix into rref using Gaussian elimination.
 * Solve any system of equations using Gaussian elimination.
 * Parametrically describe the solution set when there are infinitely many solutions.
+* Idenfity the rank of a matrix by looking its equivalent matrix in rref.
