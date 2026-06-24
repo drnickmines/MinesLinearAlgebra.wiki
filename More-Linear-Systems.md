@@ -133,11 +133,47 @@ $$
 
 That last equation now represents $\large 0x+0y+0z=0$, which is trivially true! What does this mean? Let's see a short video on how to interpret this scenario:
 
+VIDEO HERE
+
+We that when we have infinitely many solutions, we still want to describe the *solution set*. Is it every point on a line? A plane? How many free variables are there in the solution set? The answer to all these questions comes from the rref form and the process outlined in the video.
 
 
 ## Overdetermined System (more equations than unknowns)
 
+If we have more equations that uknowns, the system is known as *overdetermined* or *overconstrained*. We are attempting to place too many constraints on too few variables. In this case, the matrix $\large A$ is tall and skinny. This scenario *usually*, but not always, leads to an inconsistent system.
 
+Let's take the following system as an example:
+
+$$\large \begin{split}
+x+y+z &= 3\\
+x-y+z&=1\\
+x+y-z&=1\\
+2x+y+z&=4\\
+x+2y+2z&=9\\
+\end{split}
+$$
+
+This turns into an augmented matrix, which we put into rref. We have:
+
+$$\large \begin{bmatrix}
+1 & 1 & 1 & : &3\\
+1 & -1 & 1 & : &1\\
+1& 1 & -1 & : & 1\\
+2& 1 & 1 & : & 4\\
+1& 2 & 2 & : & 9\\
+\end{bmatrix}\sim \begin{bmatrix}
+1 & 1 & 1 & : &3 \\
+0 & 1 & 0 & : & 1\\
+0& 0 & 1 & : & 1\\
+0 & 0 & 0 & : & 0 \\
+0 & 0 & 0 & : & 4 \\
+\end{bmatrix}
+$$
+
+The last row of the augmented system in rref gives us the contradiction to know this system is inconsistent.
+
+>[!NOTE]
+>It is possible for an overdetermined system to be consistent if some of the equations are redundant. If this happens, there will be a row (or rows) of zeros at the bottom of the augmented matrix in rref.
 
 ## Underdetermined System (more unknowns than equations)
 
@@ -148,6 +184,10 @@ conclusions on what rref forms mean and how to get solution sets
 what we can tell from rref form of a matrix
 
 thm: rref is identity, then ax=b has a unique sol
+
+# Rank
+
+relates to solutions but also to data
 
 # Section Outcomes
 
