@@ -28,4 +28,50 @@ $$
 \end{bmatrix}
 $$
 
-The coefficient matrix is said to be *row equivalent* to $\large \begin{bmatrix} 1 & 0 & 0 \\ 0 & 1 & 0 \\ \end{bmatrix}$
+The coefficient matrix is said to be *row equivalent* to 
+
+$$\large \begin{bmatrix}
+1 & 0 & 0 \\ 
+0 & 1 & 0 \\ 
+0 & 0 & 1 \\
+\end{bmatrix}$$
+
+This matrix is in *reduced row echelon form* or *rref*. This form is characterized by four requirements:
+
+1. If there are any rows of all zeros, they occur at the bottom of the matrix.
+2. The first non-zero entry in any row is a 1 (called a *leading one* or a *pivot*).
+3. Each leading one is to the right of the leading one in the row above it.
+4. Every other entry in the column of a leading one is a zero.
+
+Here are a few examples of matrices in rref:
+
+EXAMPLES
+
+Every matrix is row equivalent to a matrix in rref, and the process of Gaussian Elimination always ends with a matrix in rref.
+
+## Solutions of $\large A\vec{x}=\vec{b}$
+
+We can now describe the solution process as:
+
+* Get the augmented matrix.
+* Use Gaussian Elimination to put the matrix in rref.
+* Read off the solution.
+
+Armed with this new terminology, we can now discuss different scenarios.
+
+# Solution Scenarios
+
+## Square Matrix ($\large n$ equations and $\large n$ unknowns) with one solution
+
+## Square Matrix with no solution
+
+## Square Matrix with infinitely many solutions
+
+## Overdetermined System (more equations than unknowns)
+
+## Underdetermined System (more unknowns than equations)
+
+# More on Solution Sets
+
+
+
