@@ -79,9 +79,17 @@ We can now describe the solution process as:
 
 Armed with this new terminology, we can now discuss different scenarios.
 
-# Solution Scenarios
+# Solution Scenarios for $\large A \vec{x}=\vec{b}$
 
 ## Square Matrix ($\large n$ equations and $\large n$ unknowns) with one solution
+
+This is the scenario we've already seen. If $\large A$ is row equivalent to the identity matrix, then $\large A \vec{x}=\vec{b}$ is consistent and has one solution. As an example:
+
+$$\large \begin{bmatrix}
+1 & 1 & 1 & : &6\\
+2 & -1 & 3 & : &9\\
+-1 & 2 & -1 & : & 0\\
+\end{bmatrix}
 
 ## Square Matrix with no solution
 
