@@ -11,6 +11,8 @@
 
 # Matrices as Systems of Linear Equations
 
+[Linear Systems and Gaussian Elimination](https://github.com/drnickmines/MinesLinearAlgebra/wiki/Linear-Systems-and-Gaussian-Elimination)
+
 # Vector Spaces
 
 # When there is no solution
