@@ -17,11 +17,9 @@ We started with an *augmented matrix*
 
 $$
 \large
-\left[
-\begin{array}{ccc|c}
-1 & 1 & 2 & 9 \\
-2 & 4 & -3 & 1 \\
-3 & 6 & -5 & 0
-\end{array}
-\right]
+\begin{bmatrix}
+1 & 1 & 2 & \vline & 9 \\
+2 & 4 & -3 & \vline & 1 \\
+3 & 6 & -5 & \vline & 0
+\end{bmatrix}
 $$
