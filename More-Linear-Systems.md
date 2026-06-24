@@ -213,7 +213,7 @@ The examples we've seen lead naturally to a definition:
 
 > **Definition:** The *rank* of a matrix is the number of leading ones in the rref of the matrix.
 
-The rank of $\large A$ relates to solutions of $\large A\vec{x}=\vec{b}$, as we've seen, but it is also an important concept when dealing with data. Essentially, the rank of a matrix is an indicator of how much of the information in the matrix is unique and how much is redundant. If a $\large 5\times 5$ matrix has rank 3, then only 3 of its 5 rows are truly unique. The other 2 are redundant in some way.
+The rank of $\large A$ relates to solutions of $\large A\vec{x}=\vec{b}$, as we've seen, but it is also an important concept when dealing with data. Essentially, the rank of a matrix is an indicator of how much of the information in the matrix is unique and how much is redundant. If a $\large 5\times 5$ matrix has rank 3, then 2 of the rows are redundant in some way.
 
 In terms of $\large A\vec{x}=\vec{b}$, if $\large A$ is $\large 5\times 5$ but has rank 3, two of the equations are redundant, and we actually only have 3 equations for 5 unknowns. We'll have infinitely many solutions with two free variables.
 
