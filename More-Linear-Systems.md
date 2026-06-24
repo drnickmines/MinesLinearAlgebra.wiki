@@ -81,7 +81,7 @@ Armed with this new terminology, we can now discuss different scenarios.
 
 # Solution Scenarios for $\large A \vec{x}=\vec{b}$
 
-## $\large A$ is Square ($\large n$ equations and $\large n$ unknowns), $\large Avec{x}=\vec{b}$ has one solution
+## $\large A$ is square ($\large n$ equations and $\large n$ unknowns), $\large A\vec{x}=\vec{b}$ has one solution
 
 This is the scenario we've already seen. If $\large A$ is row equivalent to the identity matrix, then $\large A \vec{x}=\vec{b}$ is consistent and has one solution. As an example:
 
@@ -99,7 +99,7 @@ $$
 In this case, we see easily that $\large x=2$, $\large y=-1$, and $\large z=4$. 
 
 
-## $\large A$ is Square, $\large Avec{x}=\vec{b}$ has no solution
+## $\large A$ is square, $\large A\vec{x}=\vec{b}$ has no solution
 
 If $\large A$ is row equivalent to a matrix with a row of zeros, we could end up in the following scenario:
 
@@ -116,7 +116,24 @@ $$
 
 In this case, that last row represents the equation $\large 0x+0y+0z=-1$, which is nonsense! Arriving at an equation like this is an indication that the system has no solution.
 
-## Square Matrix with infinitely many solutions
+## $\large A$ is square, $\large A\vec{x}=\vec{b}$ has infinitely many solutions
+
+There's another possibilitey if $\large A$ is row equivalent to a matrix with a row of zeros. The following can happen:
+
+$$\large \begin{bmatrix}
+1 & 2 & -1 & : &3\\
+2 & 5 & 1 & : &10\\
+3& 7 & 0 & : & 13\\
+\end{bmatrix}\sim \begin{bmatrix}
+1 & 0 & -7 & : &-5 \\
+0 & 1 & 3 & : & 4\\
+0& 0 & 0 & : & 0\\
+\end{bmatrix}
+$$
+
+That last equation now represents $\large 0x+0y+0z=0$, which is trivially true! What does this mean? Let's see a short video on how to interpret this scenario:
+
+
 
 ## Overdetermined System (more equations than unknowns)
 
