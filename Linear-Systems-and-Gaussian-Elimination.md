@@ -192,9 +192,7 @@ $$
       </a>
     </div>
 
-As you can see, this is a time consuming algorithm that requires us to be careful with arithmetic. We will do it a bit on HW in this lecture and the next. We will do it once on an exam. 
-
-Because this algorithm is labor intensive, Gaussian Elimination should primarily done by computers! We will see built in algorithms for Gaussian Elimination in Lab #2. 
+At 14 minutes, this is the longest video of the class. Gaussian Elmination is a time consuming algorithm that requires us to be careful with arithmetic. We will do it a bit on HW in this lecture and the next. We will do it once on an exam. But really, Gaussian Elimination should primarily done by computers! We will see built in algorithms for Gaussian Elimination in Lab #2. 
 
 >[!NOTE]
 >Gaussian elimination is sometimes referred to as *row reduction*.
