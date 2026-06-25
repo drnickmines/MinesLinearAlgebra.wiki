@@ -7,7 +7,7 @@ We know vectors as lists of numbers or objects with magnitude and direction. If 
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
-<img src="https://github.com/user-attachments/assets/898d1080-4b3e-4d19-9e1b-956a2fa60092" alt="mindBlown" width="300">
+<img src="https://github.com/user-attachments/assets/898d1080-4b3e-4d19-9e1b-956a2fa60092" alt="mindBlown" width="400">
 </div>
 
 Let's get to that list of properties with the major definition of this section. So, what makes a vector a vector? Here are some of the things we have when we talk about vectors:
