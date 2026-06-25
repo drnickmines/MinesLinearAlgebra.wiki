@@ -51,7 +51,14 @@ What have we done so far? We've listed the properties of vectors in $\large \mat
 
 ## Functions as Vectors
 
-In a coming lecture, we will look at a few other vector spaces. The most useful application of the idea of a vector space is the fact that a set of functions can be a vector space. By treating functions as vectors, we can define things like orthogonality and distance for functions. This leads to big results in approximation of functions.
+In a coming lecture, we will look at a few other vector spaces. The most useful application of the idea of a vector space is the fact that a set of functions can be a vector space. The idea of treating functions like vectors is mind blowing:
+
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/922f543d-a56f-4949-b671-1663484f4d0f" alt="mindBlown" width="400">
+</div>
+
+By treating functions as vectors, we can define things like orthogonality and distance for functions. This leads to big results in approximation of functions.
 
 The theory of Fourier Series, which Mines students can learn about in classes such as MATH310, MATH455, and EENG411, is based on the ability to treat functions as vectors in a vector space!
 
