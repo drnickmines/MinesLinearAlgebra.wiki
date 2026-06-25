@@ -17,6 +17,8 @@
 
 # Vector Spaces
 
+[Vector Spaces and Subspaces](https://github.com/drnickmines/MinesLinearAlgebra/wiki/Vector-Spaces-and-Subspaces)
+
 # When there is no solution
 
 # Geometry of Matrices
