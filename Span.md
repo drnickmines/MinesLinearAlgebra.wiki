@@ -8,5 +8,5 @@ Recall, a weighted sum of vectors  $\large c_1\vec{v_1}+c_2\vec{v_2}+\dots+c_n\v
 
 Here's the big definition for today:
 
->**Defition:** The *span* of $\large \vec{v_1}, \vec{v_2},\dots \vec{v_n}$ is the set of *all* linear combination of $\large \vec{v_1}, \vec{v_2},\dots \vec{v_n}$.
+>**Defition:** The *span* of $\large \vec{v_1}, \vec{v_2},\dots \vec{v_n}$ is the set of *all* linear combinations of $\large \vec{v_1}, \vec{v_2},\dots \vec{v_n}$.
 
