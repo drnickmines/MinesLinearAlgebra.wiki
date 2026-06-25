@@ -1,4 +1,4 @@
-Now that we have some basics with vectors, matrices, and linear systems, we need to build up the theoretical machinery of linear algebra that will allow us to do the cool stuff. We have about a week of theory ahead of us. It's good stuff: logical, useful, and interesting. It's also full of new defintions we need to remember and use, starting with a big generalization of what it means to be a vector.
+Now that we have some basics with vectors, matrices, and linear systems, we need to build up the theoretical machinery of linear algebra that will allow us to do the cool stuff. We have about a week of theory ahead of us. It's good stuff: logical, useful, and interesting. It's also full of new definitions we need to remember and use, starting with a big generalization of what it means to be a vector.
 
 # Vector Spaces
 
@@ -24,16 +24,16 @@ And with these things, we have the following 10 properties (the first 5 deal wit
 4. $\large \mathbb{R}^n$ has an *additive identity*, a vector $\large \vec{0}$ such that $\large \vec{v}+\vec{0}=\vec{v}$.
 5. Every vector $\large \vec{v}$ in $\large \mathbb{R}^n$ has an *additive inverse*, a vector $\large -\vec{v}$ such that $\large \vec{v}+(-\vec{v})=\vec{0}$.
 6. $\large \mathbb{R}^n$ is *closed* under scalar multiplication. In other words, $\large c\vec{v}$ is in $\large \mathbb{R}^n$ for any $\large c$ and any $\large \vec{v}$.
-7. Scalar multiplication is distributive: $\large c\left(\vec{u}+\vec{v}\right)=c\vec{u}+c\vec{v}$.
-8. Scalar multiplication is distributive in the other possible meaning of the word: $\large \left(c+d\right)\vec{v}=c\vec{v}+d\vec{v}$.
+7. Scalar multiplication is distributive over vector addition: $\large c\left(\vec{u}+\vec{v}\right)=c\vec{u}+c\vec{v}$.
+8. Scalar multiplication is distributive over scalar addition: $\large \left(c+d\right)\vec{v}=c\vec{v}+d\vec{v}$.
 9. Scalar multiplication is associative: $\large c\left(d\vec{v}\right)=(cd)\vec{v}$.
 10. There is a scalar identity 1 such that $\large 1(\vec{v})=\vec{v}$.
 
-There it is. Ten things that are properties of $\large \mathbb{R}^n$ and the vectors of length $\large n$. None of them are suprising or new. It seems silly to list them all out. But by carefully listing out what makes a vector a vector, we can see if other things work like vectors. If other things work like vectors, we can use all we know about linear algebra - distance, orthogonality, systems of equations, optimization, geometry, etc. - on those things! 
+There it is. Ten things that are properties of $\large \mathbb{R}^n$ and the vectors of length $\large n$. None of them are surprising or new. It seems silly to list them all out. But by carefully listing out what makes a vector a vector, we can see if other things work like vectors. If other things work like vectors, we can use all we know about linear algebra - distance, orthogonality, systems of equations, optimization, geometry, etc. - on those things! 
 
 We listed the properties we knew for $\large \mathbb{R}^n$ and vectors. We can now generalize to any set:
 
->**Definition:** Let $\large V$ be a set on which addition and scalar multiplication are defined. If the 10 properties listed above hold for all elements in $\large V$, then $\large V$ is called a *vector space*. 
+>**Definition:** Let $\large V$ be a set on which addition and scalar multiplication are defined. If the 10 properties listed above (with $\large \mathbb{R}^n$ replaced with $\large V$) hold for all elements in $\large V$, then $\large V$ is called a *vector space*. 
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
@@ -55,7 +55,7 @@ We won't show all 10 properties (none of them are particularly interesting). But
 
 ### Example of *not* a Vector Space
 
-The set $\large \mathbb{Z}$ of all integers is *not* a vector space. Why not? The sum of two integers is an integer. Integers are commutative. To not be a vector space, it must fail at least one of the 10 properties. Which one(s) does it fail? It's #6. The set of integers is not closed under scalar multiplication. In other words, a scalar times an integer is not necessarily going to be an integer.
+The set $\large \mathbb{Z}$ of all integers is *not* a vector space. Why not? The sum of two integers is an integer. Integers are commutative. To not be a vector space, it must fail at least one of the 10 properties. Which one(s) does it fail? It's #6. The set of integers is not closed under scalar multiplication. In other words, a scalar times an integer is not necessarily going to be an integer. For example, $\large \frac{2}{3}\cdot 4$ is not an integer.
 
 #  Why Vector Spaces?
 
@@ -106,7 +106,7 @@ Let $\large H$ be the set of all points on the line $\large x+3y=0$. Is this a s
 VIDEO
 
 >[!NOTE]
-> Note that it is techinically true that $\large \mathbb{R}^n$ is a subspace of $\large \mathbb{R}^n$ (go ahead and think about the definition). The set consisting only of the zero vector $\large \vec{0}$ is also a subspace of $\large \mathbb{R}^n$.
+> Note that it is technically true that $\large \mathbb{R}^n$ is a subspace of $\large \mathbb{R}^n$ (go ahead and think about the definition). The set consisting only of the zero vector $\large \vec{0}$ is also a subspace of $\large \mathbb{R}^n$.
 
 # Section Outcomes
 
