@@ -97,13 +97,27 @@ The primary application of vector spaces in *this* class is in the following def
 
 Let $\large H$ be the $\large xz$ plane. Is this a subspace of $\large \mathbb{R}^3$? Let's see in the video below:
 
-VIDEO
+<div align="center">
+      <a href="https://youtu.be/gswHD5xwnzY">
+     <img 
+      src="https://img.youtube.com/vi/gswHD5xwnzY/0.jpg" 
+      alt="Directional Derivative" 
+      style="width:100%;">
+      </a>
+    </div>
 
 ### Example 2 
 
 Let $\large H$ be the set of all points on the line $\large x+3y=0$. Is this a subspace of $\large \mathbb{R}^2$? Let's see in the video:
 
-VIDEO
+<div align="center">
+      <a href="https://youtu.be/9czzPICLkAk">
+     <img 
+      src="https://img.youtube.com/vi/9czzPICLkAk/0.jpg" 
+      alt="Directional Derivative" 
+      style="width:100%;">
+      </a>
+    </div>
 
 >[!NOTE]
 > Note that it is technically true that $\large \mathbb{R}^n$ is a subspace of $\large \mathbb{R}^n$ (go ahead and think about the definition). The set consisting only of the zero vector $\large \vec{0}$ is also a subspace of $\large \mathbb{R}^n$.
