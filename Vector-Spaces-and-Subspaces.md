@@ -37,6 +37,14 @@ We listed the properties we knew for $\large \mathbb{R}^n$ and vectors. We can n
 
 >**Definition:** Let $\large V$ be a set on which addition and scalar multiplication are defined. If the 10 properties listed above hold for all elements in $\large V$, then $\large V$ is called a *vector space*. 
 
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/cd4547ce-4a1d-4660-ad7a-f26191f4cc22" alt="mindBlown" width="200">
+<img src="https://github.com/user-attachments/assets/898d1080-4b3e-4d19-9e1b-956a2fa60092" alt="mindBlown" width="200">
+<img src="https://github.com/user-attachments/assets/de74fb1f-8742-4d15-bc64-44768fb75370" alt="mindBlown" width="200">
+</div>
+
+
 ## Two Quick Examples
 
 ### Example of a Vector Space
@@ -67,6 +75,12 @@ In a coming lecture, we will look at a few other vector spaces. The most useful 
 </div>
 
 By treating functions as vectors, we can define things like orthogonality and distance for functions. This leads to big results in approximation of functions.
+
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/cd4547ce-4a1d-4660-ad7a-f26191f4cc22" alt="mindBlown" width="400">
+</div>
+
 
 The theory of Fourier Series, which Mines students can learn about in classes such as MATH310, MATH455, and EENG411, is based on the ability to treat functions as vectors in a vector space!
 
