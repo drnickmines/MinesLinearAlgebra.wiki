@@ -27,7 +27,23 @@ There it is. Ten things that are properties of $\large \mathbb{R}^n$ and the vec
 
 We listed the properties we knew for $\large \mathbb{R}^n$ and vectors. We can now generalize to any set:
 
->**Definition:** Let $\large V$ be a set on which two operations are defined. If the 10 properties listed above hold for all elements in $\large V$, then $\large V$ is called a *vector space*. 
+>**Definition:** Let $\large V$ be a set on which addition and scalar multiplication are defined. If the 10 properties listed above hold for all elements in $\large V$, then $\large V$ is called a *vector space*. 
+
+## Two Quick Examples
+
+### Example of a Vector Space
+
+Consider the set of all $\large 2\times 3$ matrices. Let's call it $\large M_{23}$. Is this set a vector space? Yes, all 10 properties above are satisfied. Here are a few of the properties:
+
+1. The sum of two $\large 2\times 3$ matrices is definitely another $\large 2\times 3$ matrix, so $\large M_{23}$ is closed under addition.
+2. Is $\large A+B=B+A$? Yup.
+6. $\large cA$ is still a $\large 2\times 3$ matrix, so $\large M_{23}$ is closed under scalar multiplication. 
+
+We won't show all 10 properties (none of them are particularly interesting). But $\large M_{23}$ is a vector space, and that means we can treat $\large 2\times 3$ matrices as vectors.
+
+### Example of *NOT* a Vector Space
+
+The set $\large \mathbb{Z}$ of all integers is *not* a vector space. Why not? The sum of two integers is an integer. Integers are commutative. To not be a vector space, it must fail at least one of the 10 properties. Which one(s) does it fail? It's #6. The set of integers is not closed under scalar multiplication. In other words, a scalar times an integer is not necessarily going to be an integer.
 
 ##  Why make this definition?
 
