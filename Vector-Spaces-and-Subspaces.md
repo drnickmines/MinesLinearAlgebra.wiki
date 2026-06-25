@@ -106,7 +106,7 @@ Let $\large H$ be the set of all points on the line $\large x+3y=0$. Is this a s
 VIDEO
 
 >[!NOTE]
-> Note that it is techinically true that $\large \mathbb{R}^n$ is a subspace of $\large \mathbb{R}^n$ (go ahead and think about the definition) and that the set consisting only of the zero vector $\large \vec{0}$ is also a subspace of $\large \mathbb{R}^n$.
+> Note that it is techinically true that $\large \mathbb{R}^n$ is a subspace of $\large \mathbb{R}^n$ (go ahead and think about the definition). The set consisting only of the zero vector $\large \vec{0}$ is also a subspace of $\large \mathbb{R}^n$.
 
 # Section Outcomes
 
