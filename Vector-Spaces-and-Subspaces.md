@@ -7,7 +7,7 @@ We know vectors as lists of numbers or objects with magnitude and direction. If 
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
-<img src="https://github.com/user-attachments/assets/898d1080-4b3e-4d19-9e1b-956a2fa60092" alt="mindBlown" width="400">
+<img src="https://github.com/user-attachments/assets/898d1080-4b3e-4d19-9e1b-956a2fa60092" alt="mindBlown" width="500">
 </div>
 
 Let's get to that list of properties with the major definition of this section. So, what makes a vector a vector? Here are some of the things we have when we talk about vectors:
@@ -37,7 +37,7 @@ We listed the properties we knew for $\large \mathbb{R}^n$ and vectors. We can n
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
-<img src="https://github.com/user-attachments/assets/de74fb1f-8742-4d15-bc64-44768fb75370" alt="mindBlown" width="300">
+<img src="https://github.com/user-attachments/assets/de74fb1f-8742-4d15-bc64-44768fb75370" alt="mindBlown" width="400">
 </div>
 
 
@@ -74,7 +74,7 @@ By treating functions as vectors, we can define things like orthogonality and di
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
-<img src="https://github.com/user-attachments/assets/cd4547ce-4a1d-4660-ad7a-f26191f4cc22" alt="mindBlown" width="200">
+<img src="https://github.com/user-attachments/assets/cd4547ce-4a1d-4660-ad7a-f26191f4cc22" alt="mindBlown" width="300">
 </div>
 
 
