@@ -75,4 +75,23 @@ The primary application of vector spaces in *this* class is in the following def
 >Many (most?) of the applications we'll see in the second half of this class are based on working with various subspaces of $\large \mathbb{R}^n$.
 
 
+### Example 1
 
+Let $\large H$ be the $\large xz-$plane. Is this a subspace of $\large \mathbb{R}^3$? Let's see in the video below:
+
+VIDEO
+
+### Example 2 
+
+Let $\large H$ be the set of all points on the line $\large x+3y=0$. Is this a subspace of $\large \mathbb{R}^2$? Let's see in the video:
+
+VIDEO
+
+>[!NOTE]
+> Note that it is techinically true that $\large \mathbb{R}^n$ is a subspace of $\large \mathbb{R}^n$ (go ahead and think about the definition) and that the set consisting only of the zero vector $\large \left{\vec{0}\right}$ is also a subspace of $\large \mathbb{R}^n$.
+
+# Section Outcomes
+
+I can:
+* Determine if a set is a vector space.
+* Determine if a subset of a vector space is a subspace.
