@@ -68,7 +68,7 @@ $$\large 2\begin{bmatrix}
 -3\\
 7\\
 \end{bmatrix} = \begin{bmatrix}
-14\\
+4\\
 -6\\
 14\\
 \end{bmatrix}
