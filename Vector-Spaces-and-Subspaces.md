@@ -45,8 +45,27 @@ We won't show all 10 properties (none of them are particularly interesting). But
 
 The set $\large \mathbb{Z}$ of all integers is *not* a vector space. Why not? The sum of two integers is an integer. Integers are commutative. To not be a vector space, it must fail at least one of the 10 properties. Which one(s) does it fail? It's #6. The set of integers is not closed under scalar multiplication. In other words, a scalar times an integer is not necessarily going to be an integer.
 
-##  Why make this definition?
+#  Why Vector Spaces?
 
-* Subspaces are useful
-* Functions as vectors is useful
+What have we done so far? We've listed the properties of vectors in $\large \mathbb{R}^n$ and given that list of properties the name *vector space*. Why would we do this? There are two big reasons this exercise ends up being useful. 
+
+## Functions as Vectors
+
+In a coming lecture, we will look at a few other vector spaces. The most useful application of the idea of a vector space is the fact that a set of functions can be a vector space. By treating functions as vectors, we can define things like orthogonality and distance for functions. This leads to big results in approximation of functions.
+
+The theory of Fourier Series, which Mines students can learn about in classes such as MATH310, MATH455, and EENG411, is based on the ability to treat functions as vectors in a vector space!
+
+## Subspaces are useful
+
+The primary application of vector spaces in *this* class is in the following definition:
+
+>**Definition:** A *subspace* of $\large \mathbb{R}^n$ is a subset $\large H$ with three properties:
+> 1. $\large H$ contains the zero vector.
+> 2. $\large H$ is closed under addition (the sum of any two vectors in $\large H$ is still in $\large H$).
+> 3. $\large H$ is closed under scalar multiplication (if $\large \vec{v}\in H$, then $\large c\vec{v}\in H$).
+
+>[!NOTE]
+>Many (most?) of the applications we'll see in the second half of this class are based on working with various subspaces of $\large \mathbb{R}^n$.
+
+
 
