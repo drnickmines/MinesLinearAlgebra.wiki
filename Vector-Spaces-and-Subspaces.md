@@ -95,7 +95,7 @@ The primary application of vector spaces in *this* class is in the following def
 
 ### Example 1
 
-Let $\large H$ be the $\large xz-$plane. Is this a subspace of $\large \mathbb{R}^3$? Let's see in the video below:
+Let $\large H$ be the $\large xz$ plane. Is this a subspace of $\large \mathbb{R}^3$? Let's see in the video below:
 
 VIDEO
 
