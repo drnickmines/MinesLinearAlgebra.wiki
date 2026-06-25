@@ -55,7 +55,7 @@ In a coming lecture, we will look at a few other vector spaces. The most useful 
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
-<img src="https://github.com/user-attachments/assets/922f543d-a56f-4949-b671-1663484f4d0f" alt="mindBlown" width="400">
+<img src="https://github.com/user-attachments/assets/922f543d-a56f-4949-b671-1663484f4d0f" alt="mindBlown" width="100">
 </div>
 
 By treating functions as vectors, we can define things like orthogonality and distance for functions. This leads to big results in approximation of functions.
