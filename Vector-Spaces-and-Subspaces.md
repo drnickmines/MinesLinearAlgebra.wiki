@@ -2,7 +2,15 @@ Now that we have some basics with vectors, matrices, and linear systems, we need
 
 # Vector Spaces
 
-We know vectors as lists of numbers or objects with magnitude and direction. If we look more closely, we see a long list of properties satisfied by vectors. We will list these properties. Once we do, any object that also satisfies the same properties can be treated as a vector. Then everything we know about vectors can apply to this new object. It ends up being a hugely useful abstraction!
+We know vectors as lists of numbers or objects with magnitude and direction. If we look more closely, we see a long list of properties satisfied by vectors. We will list these properties. Once we do, any object that also satisfies the same properties can be treated as a vector. Then everything we know about vectors can apply to this new object. It ends up being a hugely useful abstraction! It also leads to many wonderful memes:
+
+
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/cd4547ce-4a1d-4660-ad7a-f26191f4cc22" alt="mindBlown" width="200">
+<img src="https://github.com/user-attachments/assets/898d1080-4b3e-4d19-9e1b-956a2fa60092" alt="mindBlown" width="200">
+<img src="https://github.com/user-attachments/assets/de74fb1f-8742-4d15-bc64-44768fb75370" alt="mindBlown" width="200">
+</div>
 
 Let's get to that list of properties with the major definition of this section. So, what makes a vector a vector? Here are some of the things we have when we talk about vectors:
 
