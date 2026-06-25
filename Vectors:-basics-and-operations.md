@@ -144,4 +144,4 @@ After this this section, I can:
 * Recall the definitions: scalar, linear combination, norm, and $\large \mathbb{R}^n$
 * Compute linear combinations of vectors.
 * Determine if vectors are orthogonal.
-* Calculate distance between vectors.
+* Calculate the length of a vector or the distance between vectors.
