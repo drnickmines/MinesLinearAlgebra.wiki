@@ -20,7 +20,20 @@ VIDEO
 
 # Is $\large  \vec{v}$ in $\large \text{Span}\lbrace \vec{v_1},\vec{v_2},\dots, \vec{v_n}\rbrace$?
 
-One question of interest is whether a certain vector is included in the span of a given set of vectors. This question comes down to solving a linear system of equations, as we'll see in the following example.
+One question of interest is whether a certain vector is included in the span of a given set of vectors. This question comes down to solving a linear system of equations, as we'll see in the following examples.
+
+* Can $\large \vec{u} = \left< 7, 4, -3\right>$ be written as a linear combination of $\large \vec{v_1}=\left< -1, -2, -5\right>$ and $\large \vec{v_2}=\left<2, 5, 6\right>$? In other words, is $\large \vec{u}\in \text{Span}\lbrace \vec{v_1},\vec{v_2} \rbrace$?
+
+VIDEO
+
+We see in the video that the augmented matrix we build to answer a question like this is (putting the vectors in as columns):
+
+$$\large \begin{bmatrix}
+\vec{v_1} &  \vec{v_2} & \vec{u} \\
+\end{bmatrix}
+$$
+
+* Is $\large \left<-3, 8, 1\right>$ in the span of $\large \left< 1, -2, 3\right> $ and $\large \left<5,-13,-3\right>$?
 
 VIDEO
 
