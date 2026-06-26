@@ -33,7 +33,7 @@ $$\large \begin{bmatrix}
 \end{bmatrix}
 $$
 
-* Is $\large \left<-3, 8, 1\right>$ in the span of $\large \left< 1, -2, 3\right> $ and $\large \left<5,-13,-3\right>$?
+* Is $\large \left<-3, 8, 1\right>$ in the span of $\large \left< 1, -2, 3\right>$ and $\large \left<5,-13,-3\right>$?
 
 VIDEO
 
