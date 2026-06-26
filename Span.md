@@ -23,9 +23,9 @@ Next, what is $\large \text{Span}\lbrace\vec{v_1},\vec{v_2}\rbrace$ if $\large \
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
-<img src="https://github.com/user-attachments/assets/880836c2-b08f-4887-984e-3e011507e1e2" alt="span2" width="300">
-<img src="https://github.com/user-attachments/assets/612956fa-a26d-4fdb-bb88-351959f381e7" alt="span3" width="300">
-<img src="https://github.com/user-attachments/assets/f4cf21bd-626a-499b-aad8-0615c0ecf522" alt="span4" width="300">
+<img src="https://github.com/user-attachments/assets/880836c2-b08f-4887-984e-3e011507e1e2" alt="span2" width="275">
+<img src="https://github.com/user-attachments/assets/612956fa-a26d-4fdb-bb88-351959f381e7" alt="span3" width="275">
+<img src="https://github.com/user-attachments/assets/f4cf21bd-626a-499b-aad8-0615c0ecf522" alt="span4" width="275">
 </div>
 
 We see that the linear combination of the two vectors is the plane containing them.
