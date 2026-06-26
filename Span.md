@@ -12,7 +12,7 @@ Here's our word of the day:
 
 ## Examples in $\large \mathbb{R}^2$
 
-Let's look at the simplest examples possible. First, let $\large \vec{v_1}=\begin{bmatrix} 1 & 3 \end{bmatrix}$. What is $\large \text{Span}\{v_1\}$, the span of a single vector?
+Let's look at the simplest examples possible. First, let $\large \vec{v_1}=\begin{bmatrix} 1 & 3 \end{bmatrix}$. What is $\large \text{Span}\[v_1\]$, the span of a single vector?
 
 ## Example in $\large \mathbb{R}^3$
 
