@@ -34,9 +34,14 @@ We'll finish with a key fact.
 
 To see that this is true, we just need to look at three things. For brevity, let's use $\large H$ for the span.
 
-* Is $\vec{0}\in H$? Yes, the span of a set of vectors include all possible linear combinations $\large c_1\vec{v_1}+c2\vec{v_2}+\dots+c_m\vec{v_m}$ of the vectors. If all the constants in the linear combination are zeros, the linear combination will be the zero vector. So, yes, $\large \vec{0}\in H$.
+* Is $\large \vec{0}\in H$? Yes, the span of a set of vectors include all possible linear combinations $\large c_1\vec{v_1}+c2\vec{v_2}+\dots+c_m\vec{v_m}$ of the vectors. If all the constants in the linear combination are zeros, the linear combination will be the zero vector. So, yes, $\large \vec{0}\in H$.
 * Is $\large H$ closed under addition? In other words, if $\large \vec{u}\in H$ and $\large \vec{v} \in H$, is $\large \vec{u}+\vec{v}$ also in $\large H$? Yes, and we'll see this in the video below.
 * Is $\large H$ closed under scalar multiplication? In other words, if $\large \vec{u}\in H$, is $\large c\vec{u}$ also in $\large H$ for any scalar $\large c$? Yes, and we'll see this in the video below.
 
 VIDEO
 
+# Section Outcomes
+
+I can:
+* Recall and use the definition of the span of a set of vectors.
+* Determine whether a given vector is part of the span of a set of vectors.
