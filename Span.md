@@ -10,13 +10,23 @@ Here's our word of the day:
 
 ## Examples
 
-Let's look at a few examples. First, let $\large \vec{v_1}=\left< 1 , 3 \right>$. What is $\large \text{Span}\lbrace v_1\rbrace$, the span of a single vector? See the short video:
+Let's look at a few examples. First, let $\large \vec{v_1}=\left< 2 , 5 \right>$. What is $\large \text{Span}\lbrace v_1\rbrace$, the span of a single vector? This is the collection of all the vectors $\large c\vec{v_1}$ for all the possible values of $\large c$. This is just all the possible scalings of the original vector, which is just a line. See the image:
 
-VIDEO
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/b287f1b0-7ca9-46aa-a002-af083b80698d" alt="span 1" width="400">
+</div>
 
-Next, what is $\large \text{Span}\lbrace\vec{v_1},\vec{v_2}\rbrace$ if $\large \vec{v_1}=\left< 2,-1,1\right>$ and $\large  \vec{v_2}=\left< 1,0,3\right>$? See the video:
+Next, what is $\large \text{Span}\lbrace\vec{v_1},\vec{v_2}\rbrace$ if $\large \vec{v_1}=\left< 2,-1,1\right>$ and $\large  \vec{v_2}=\left< 1,0,3\right>$? The images below show, from left to right, (1) the two vectors, (2) the two vectors and a linear combination of them, (3) the two vectors, five linear combinations of them, and the plane containing the two vectors.
 
-VIDEO
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/f4cf21bd-626a-499b-aad8-0615c0ecf522" alt="span2" width="400">
+<img src="https://github.com/user-attachments/assets/612956fa-a26d-4fdb-bb88-351959f381e7" alt="span3" width="400">
+<img src="https://github.com/user-attachments/assets/880836c2-b08f-4887-984e-3e011507e1e2" alt="span4" width="400">
+</div>
+
+We see that the linear combination of the two vectors is the plane containing them.
 
 # Is $\large  \vec{v}$ in $\large \text{Span}\lbrace \vec{v_1},\vec{v_2},\dots, \vec{v_n}\rbrace$?
 
