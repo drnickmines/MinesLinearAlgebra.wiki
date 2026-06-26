@@ -16,11 +16,27 @@ Let's look at a few examples. First, let $\large \vec{v_1}=\left< 1 , 3 \right>$
 
 VIDEO
 
-Next, what is $\large \text{Span}\lbrace\vec{v_1},\vec{v_2}\rbrace$ if $\large \vec{v_1}=\lbrace< 2,-1,1\rbrace>$ and $\large  \vec{v_2}=\lbrace< 1,0,3\rbrace>$? See the video:
+Next, what is $\large \text{Span}\lbrace\vec{v_1},\vec{v_2}\rbrace$ if $\large \vec{v_1}=\left< 2,-1,1\right>$ and $\large  \vec{v_2}=\left< 1,0,3\right>$? See the video:
 
 VIDEO
 
+# Is $\large  \vec{v}$ in $\large \text{Span}\lbrace \vec{v_1},\vec{v_2},\dots\vec{v_n}\rbrace$?
+
+One question of interest is whether a certain vector is included in the span of a given set of vectors. This question comes down to solving a linear system of equations, as we'll see in the following example.
+
+VIDEO
 
 # Span is a Subspace
 
+We'll finish with a key fact.
+
+>**Theorem:** If $\large \vec{v_1}, \vec{v_2}, \dots \vec{v_m}$ are all vectors in $\large \mathbb{R}^n$, then $\large \text{Span}\lbrace \vec{v_1},\vec{v_2}\dots \vec{v_m} \rbrace$ is a supspace of $\large \mathbb{R}^n$.
+
+To see that this is true, we just need to look at three things. For brevity, let's use $\large H$ for the span.
+
+* Is $\vec{0}\in H$? Yes, the span of a set of vectors include all possible linear combinations $\large c_1\vec{v_1}+c2\vec{v_2}+\dots+c_m\vec{v_m}$ of the vectors. If all the constants in the linear combination are zeros, the linear combination will be the zero vector. So, yes, $\large \vec{0}\in H$.
+* Is $\large H$ closed under addition? In other words, if $\large \vec{u}\in H$ and $\large \vec{v} \in H$, is $\large \vec{u}+\vec{v}$ also in $\large H$? Yes, and we'll see this in the video below.
+* Is $\large H$ closed under scalar multiplication? In other words, if $\large \vec{u}\in H$, is $\large c\vec{u}$ also in $\large H$ for any scalar $\large c$? Yes, and we'll see this in the video below.
+
+VIDEO
 
