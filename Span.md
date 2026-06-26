@@ -8,11 +8,11 @@ Recall, a weighted sum of vectors  $\large c_1\vec{v_1}+c_2\vec{v_2}+\dots+c_n\v
 
 Here's our word of the day:
 
->**Defition:** The *span* of $\large \vec{v_1}, \vec{v_2},\dots \vec{v_n}$ is the set of *all* linear combinations of $\large \vec{v_1}, \vec{v_2},\dots \vec{v_n}$. We write $\large\text{Span}\left[ \vec{v_1}, \vec{v_2},\dots \vec{v_n}\right]$.
+>**Defition:** The *span* of $\large \vec{v_1}, \vec{v_2},\dots \vec{v_n}$ is the set of *all* linear combinations of $\large \vec{v_1}, \vec{v_2},\dots \vec{v_n}$. We write $\large\text{Span}\lbrace \vec{v_1}, \vec{v_2},\dots \vec{v_n}\rbrace$.
 
 ## Examples
 
-Let's look at a few examples. First, let $\large \vec{v_1}=\begin{bmatrix} 1 & 3 \end{bmatrix}$. What is $\large \text{Span}\[v_1\]$, the span of a single vector? See the short video:
+Let's look at a few examples. First, let $\large \vec{v_1}=\left< 1 , 3 \right>$. What is $\large \text{Span}\lbrace v_1\rbrace$, the span of a single vector? See the short video:
 
 VIDEO
 
