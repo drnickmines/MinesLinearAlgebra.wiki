@@ -16,7 +16,9 @@ Let's look at a few examples. First, let $\large \vec{v_1}=\left< 1 , 3 \right>$
 
 VIDEO
 
-Next, what is the span of $\large \vec{v_1}=$
+Next, what is $\large \text{Span}\lbrace\vec{v_1},\vec{v_2}\rbrace$ if $\large \vec{v_1}=\lbrace< 2,-1,1\rbrace>$ and $\large  \vec{v_2}=\lbrace< 1,0,3\rbrace>$? See the video:
+
+VIDEO
 
 
 # Span is a Subspace
