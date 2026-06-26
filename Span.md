@@ -2,13 +2,13 @@ In our previous lecture, we said that subspaces of $\large \mathbb{R}^n$ play a 
 
 Recall, a weighted sum of vectors  $\large c_1\vec{v_1}+c_2\vec{v_2}+\dots+c_n\vec{v_n}$ is called a *linear combination*. This definition leads to an interesting question:
 
-> Is a given vector $\large \vec{u}$ equal to some linear combination of $\large \vec{v_1}, \vec{v_2},\dots \vec{v_n}$? In other words, can we "reach" $\large \vec{u}$ by adding the right amounts of $\large \vec{v_1}, \vec{v_2},\dots \vec{v_n}$? This is the question that motivates the big definition of this section.
+> Is a given vector $\large \vec{u}$ equal to some linear combination of $\large \vec{v_1}, \vec{v_2},\dots, \vec{v_n}$? In other words, can we "reach" $\large \vec{u}$ by adding the right amounts of $\large \vec{v_1}, \vec{v_2},\dots, \vec{v_n}$? This is the question that motivates the big definition of this section.
 
-# $\large\text{Span}\lbrace \vec{v_1}, \vec{v_2},\dots \vec{v_n}\rbrace$
+# $\large\text{Span}\lbrace \vec{v_1}, \vec{v_2},\dots, \vec{v_n}\rbrace$
 
 Here's our word of the day:
 
->**Defition:** The *span* of $\large \vec{v_1}, \vec{v_2},\dots \vec{v_n}$ is the set of *all* linear combinations of $\large \vec{v_1}, \vec{v_2},\dots \vec{v_n}$. We write $\large\text{Span}\lbrace \vec{v_1}, \vec{v_2},\dots \vec{v_n}\rbrace$.
+>**Defition:** The *span* of $\large \vec{v_1}, \vec{v_2},\dots, \vec{v_n}$ is the set of *all* linear combinations of $\large \vec{v_1}, \vec{v_2},\dots,\vec{v_n}$. We write $\large\text{Span}\lbrace \vec{v_1}, \vec{v_2},\dots, \vec{v_n}\rbrace$.
 
 ## Examples
 
@@ -20,7 +20,7 @@ Next, what is $\large \text{Span}\lbrace\vec{v_1},\vec{v_2}\rbrace$ if $\large \
 
 VIDEO
 
-# Is $\large  \vec{v}$ in $\large \text{Span}\lbrace \vec{v_1},\vec{v_2},\dots\vec{v_n}\rbrace$?
+# Is $\large  \vec{v}$ in $\large \text{Span}\lbrace \vec{v_1},\vec{v_2},\dots, \vec{v_n}\rbrace$?
 
 One question of interest is whether a certain vector is included in the span of a given set of vectors. This question comes down to solving a linear system of equations, as we'll see in the following example.
 
@@ -30,7 +30,7 @@ VIDEO
 
 We'll finish with a key fact.
 
->**Theorem:** If $\large \vec{v_1}, \vec{v_2}, \dots \vec{v_m}$ are all vectors in $\large \mathbb{R}^n$, then $\large \text{Span}\lbrace \vec{v_1},\vec{v_2}\dots \vec{v_m} \rbrace$ is a supspace of $\large \mathbb{R}^n$.
+>**Theorem:** If $\large \vec{v_1}, \vec{v_2}, \dots, \vec{v_m}$ are all vectors in $\large \mathbb{R}^n$, then $\large \text{Span}\lbrace \vec{v_1},\vec{v_2}\dots, \vec{v_m} \rbrace$ is a supspace of $\large \mathbb{R}^n$.
 
 To see that this is true, we just need to look at three things. For brevity, let's use $\large H$ for the span.
 
