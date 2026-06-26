@@ -4,18 +4,19 @@ Recall, a weighted sum of vectors  $\large c_1\vec{v_1}+c_2\vec{v_2}+\dots+c_n\v
 
 > Is a given vector $\large \vec{u}$ equal to some linear combination of $\large \vec{v_1}, \vec{v_2},\dots \vec{v_n}$? In other words, can we "reach" $\large \vec{u}$ by adding the right amounts of $\large \vec{v_1}, \vec{v_2},\dots \vec{v_n}$? This is the question that motivates the big definition of this section.
 
-# Span of $\large \vec{v_1}, \vec{v_2},\dots \vec{v_n}$
+# $\large\text{Span}\left[ \vec{v_1}, \vec{v_2},\dots \vec{v_n}\right]$
 
 Here's our word of the day:
 
->**Defition:** The *span* of $\large \vec{v_1}, \vec{v_2},\dots \vec{v_n}$ is the set of *all* linear combinations of $\large \vec{v_1}, \vec{v_2},\dots \vec{v_n}$.
+>**Defition:** The *span* of $\large \vec{v_1}, \vec{v_2},\dots \vec{v_n}$ is the set of *all* linear combinations of $\large \vec{v_1}, \vec{v_2},\dots \vec{v_n}$. We write $\large\text{Span}\left[ \vec{v_1}, \vec{v_2},\dots \vec{v_n}\right]$.
 
-## Examples in $\large \mathbb{R}^2$
+## Examples
 
-Let's look at the simplest examples possible. First, let $\large \vec{v_1}=\begin{bmatrix} 1 & 3 \end{bmatrix}$. What is $\large \text{Span}\[v_1\]$, the span of a single vector?
+Let's look at a few examples. First, let $\large \vec{v_1}=\begin{bmatrix} 1 & 3 \end{bmatrix}$. What is $\large \text{Span}\[v_1\]$, the span of a single vector? See the short video:
 
-## Example in $\large \mathbb{R}^3$
+VIDEO
 
+Next, what is the span of $\large \vec{v_1}=$
 
 
 # Span is a Subspace
