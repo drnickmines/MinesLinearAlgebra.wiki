@@ -29,7 +29,7 @@ VIDEO
 We see in the video that the augmented matrix we build to answer a question like this is (putting the vectors in as columns):
 
 $$\large \begin{bmatrix}
-\vec{v_1} &  \vec{v_2} & \vec{u} \\
+\vec{v_1} &  \vec{v_2} & : & \vec{u} \\
 \end{bmatrix}
 $$
 
