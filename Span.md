@@ -4,7 +4,7 @@ Recall, a weighted sum of vectors  $\large c_1\vec{v_1}+c_2\vec{v_2}+\dots+c_n\v
 
 > Is a given vector $\large \vec{u}$ equal to some linear combination of $\large \vec{v_1}, \vec{v_2},\dots \vec{v_n}$? In other words, can we "reach" $\large \vec{u}$ by adding the right amounts of $\large \vec{v_1}, \vec{v_2},\dots \vec{v_n}$? This is the question that motivates the big definition of this section.
 
-# $\large\text{Span}\left[ \vec{v_1}, \vec{v_2},\dots \vec{v_n}\right]$
+# $\large\text{Span}\lbrace \vec{v_1}, \vec{v_2},\dots \vec{v_n}\rbrace$
 
 Here's our word of the day:
 
