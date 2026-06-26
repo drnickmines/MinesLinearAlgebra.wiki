@@ -28,7 +28,7 @@ Next, what is $\large \text{Span}\lbrace\vec{v_1},\vec{v_2}\rbrace$ if $\large \
 <img src="https://github.com/user-attachments/assets/f4cf21bd-626a-499b-aad8-0615c0ecf522" alt="span4" width="275">
 </div>
 
-We see that the linear combination of the two vectors is the plane containing them.
+We see that the span of the two vectors is the plane containing them.
 
 # Is $\large  \vec{v}$ in $\large \text{Span}\lbrace \vec{v_1},\vec{v_2},\dots, \vec{v_n}\rbrace$?
 
