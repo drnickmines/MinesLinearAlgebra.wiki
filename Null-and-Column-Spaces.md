@@ -18,5 +18,51 @@ $$
 
 Is $\large \vec{v}\in\text{Null}(A)$? Simple matrix-vector multiplication shows that $\large A\vec{x}$ does equal $\large \vec{0}$, so yes, $\large \vec{v}\in\text{Null}(A)$.
 
->[!FACT]
->
+>**Theorem:** If $\large A$ is an $\large m\times n$ matrix, then $\large \text{Null}(A)$ is a subspace of $\large \mathbb{R}^n$.
+
+>[!NOTE]
+>You will prove this theorem as part of HW#2. But note that if $\large A$ is $\large m\times n$, then $\large \vec{x}$ must be $\large n\times 1$, so vectors in $\large \text{Null}(A)$ are in $\large \mathbb{R}^n$.
+
+Let's ask a few questions to check our understanding of this subspace:
+
+* True or False: $\large \vec{0}$ is always in $\large \text{Null}(A)$?
+
+<details>
+  <summary>Click to see the answer</summary>
+
+<p>&nbsp;</p>
+
+>True! Two reasons: we can see directly that $\large A\vec{0}-\vec{0}$, but we also know that $\large \text{Null}(A)$ is a subspace of $\large \mathbb{R}^n$, and every subspace of $\large \mathbb{R}^n$ contains $\large \vec{0}$.
+
+<p>&nbsp;</p>
+</details>
+
+* If we know $\large \vec{0}$ is the *only* vector in $\large \text{Null}(A)$, what do we know about solutions of the linear system $\large A\vec{x}=\vec{0}$? 
+
+<details>
+  <summary>Click to see the answer</summary>
+
+<p>&nbsp;</p>
+
+> Then $\large A\vec{x}=\vec{0}$ has only one solution, $\large \vec{x}=\vec{0}$.
+
+<p>&nbsp;</p>
+</details>
+
+How do we describe $\large \text{Null}(A)$? Let's see an example. Define $\large A$ as:
+
+$$\large A = \begin{bmatrix}
+-3 & 6 & -1 & 1 & -7 \\
+1 & -2 & 2 & 3 7 -1\\
+2 & -4 5 & 8 & 4 \\
+\end{bmatrix}
+$$
+
+Find a set of vectors that spans $\large \text{Null}(A)$. The video shows how we approach this type of problem:
+
+VIDEO
+
+# Column Space
+
+>**Definition:** Let $\large A$ be an $\large m\times n$ matrix. The *column space* of $\large A$, or $\large \text{Col}(A)$ is the set of all possible linear combinations of the columns of $\large A$. In other words, if the columns of $\large A$ are $\large \vec{a_1), \vec{a_2}, dots, \vec{a_n}$, then $\large \text{Col}(A) = \text{Span}\lbrace \vec{a_1), \vec{a_2}, dots, \vec{a_n}\rbrace$. 
+
