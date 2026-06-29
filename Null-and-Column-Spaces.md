@@ -53,8 +53,8 @@ How do we describe $\large \text{Null}(A)$? Let's see an example. Define $\large
 
 $$\large A = \begin{bmatrix}
 -3 & 6 & -1 & 1 & -7 \\
-1 & -2 & 2 & 3 7 -1\\
-2 & -4 5 & 8 & 4 \\
+1 & -2 & 2 & 3 & -1\\
+2 & -4 & 5 & 8 & 4 \\
 \end{bmatrix}
 $$
 
