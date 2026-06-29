@@ -76,9 +76,9 @@ To see that this is true, we just need to look at three things. For brevity, let
 * Is $\large H$ closed under scalar multiplication? In other words, if $\large \vec{u}\in H$, is $\large c\vec{u}$ also in $\large H$ for any scalar $\large c$? Yes, and we'll see this in the video below.
 
 <div align="center">
-      <a href="https://youtu.be/cXi0OSak530">
+      <a href="https://youtu.be/QyH8-SkUs7A">
      <img 
-      src="https://img.youtube.com/vi/cXi0OSak530/0.jpg" 
+      src="https://img.youtube.com/vi/QyH8-SkUs7A/0.jpg" 
       alt="Span is Subspace" 
       style="width:100%;">
       </a>
