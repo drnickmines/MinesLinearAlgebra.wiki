@@ -68,3 +68,47 @@ VIDEO
 
 Here's a helpful way to view $\large \text{Col}(A)$: it is the set of every $\large \vec{b}$ such that $\large A\vec{x}=\vec{b}$ for some $\large \vec{x}$. It's every vector that can be reached through an $\large A\vec{x}$ product.
 
+>**Theorem:** If $\large A$ is an $\large m\times n$ matrix, then $\large \text{Col}(A)$ is a subspace of $\large \mathbb{R}^m$.
+
+>[!NOTE]
+>You will prove this theorem as part of HW#2.
+
+Think through this...why is $\large \text{Col}(A)$ a subspace of $\large \mathbb{R}^m$ instead of $\large \mathbb{R}^n$?
+
+<details>
+  <summary>Click to see the answer</summary>
+
+<p>&nbsp;</p>
+
+> The column space is the span of the column vectors, and if $\large A$ is $\large m\times n$, then the columns of $\large A$ are vectors of length $\large m$. 
+
+<p>&nbsp;</p>
+</details>
+
+Here's an example of the type of question you can expect from this section: Define $\large A$ and $\large \vec{b}$ as follows:
+
+$$\large A = \begin{bmatrix}
+2 & 1 & 0 \\
+-1 & 3 & 5 \\
+\end{bmatrix}, \vec{b} = \begin{bmatrix}
+ 1\\
+-6\\
+\end{bmatrix}
+$$
+
+Is $\large \vec{b}$ in the column space of $\large A$? The video works out the solution to this problem:
+
+VIDEO
+
+>[!NOTE]
+>We can define the *row space* of $\large A$ as the set of all linear combinations of the rows of $\large A$. The defition works fine, but this is a less useful space than the column space, and we won't do much with it.
+
+# Section Outcomes
+
+I can:
+* Recall and use the definitions of the Null Space and Column Space of a matrix.
+* Determine if a given vector is in $\large \text{Null}(A)$ or $\large \text{Col}(A)$.
+* Find a set of vectors that spans $\large \text{Null}(A)$. 
+
+* Perform basic matrix computations.
+* Multiply matrices together (or recognize when the matrix product does not exist).
