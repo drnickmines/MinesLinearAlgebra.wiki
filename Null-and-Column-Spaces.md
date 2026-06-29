@@ -61,9 +61,9 @@ $$
 Find a set of vectors that spans $\large \text{Null}(A)$. The video shows how we approach this type of problem:
 
 <div align="center">
-      <a href="https://youtu.be/cXi0OSak530">
+      <a href="https://youtu.be/cWChoD2unow">
      <img 
-      src="https://img.youtube.com/vi/cXi0OSak530/0.jpg" 
+      src="https://img.youtube.com/vi/cWChoD2unow/0.jpg" 
       alt="Directional Derivative" 
       style="width:100%;">
       </a>
@@ -106,9 +106,9 @@ $$
 Is $\large \vec{b}$ in the column space of $\large A$? The video works out the solution to this problem:
 
 <div align="center">
-      <a href="https://youtu.be/cXi0OSak530">
+      <a href="https://youtu.be/n0NCLTGzqc8">
      <img 
-      src="https://img.youtube.com/vi/cXi0OSak530/0.jpg" 
+      src="https://img.youtube.com/vi/n0NCLTGzqc8/0.jpg" 
       alt="Directional Derivative" 
       style="width:100%;">
       </a>
