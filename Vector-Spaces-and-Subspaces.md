@@ -126,7 +126,7 @@ Consider the example above. What if the line were $x+3y=2$ instead. Why do we no
 
 <p>&nbsp;</p>
 
-> In that case, the zero vector $\large <0,0>$ is not in the set, so it cannot be a subspace.
+> In that case, the zero vector $\large \left<0,0\right>$ is not in the set, so it cannot be a subspace.
 
 <p>&nbsp;</p>
 </details>
