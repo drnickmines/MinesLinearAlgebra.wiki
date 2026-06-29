@@ -17,10 +17,14 @@ Linear independence is how we measure the amount of redundancy in a dataset or a
 
 # Alternate Definition
 
-The definition above are the most intuitive definitions for linear independence/dependence, but there is an alternate, equivalent definition that is often useful in proving things:
+The definitions above are the most intuitive definitions for linear independence/dependence, but there is an alternate, equivalent definition that is often useful in proving things:
 
 >**Definition:** A set of vectors $\large \vec{v_1},\vec{v_2},\dots,\vec{v_m}$ is *linearly independent* if the system of linear equations:
 
 $$\large c_1\vec{v_1}+c_2\vec{v_2}+\dots+c_m\vec{v_m}=0$$
 
 > has only one solution, $\large c_1=c_2=\dots=c_m=0$, known as the *trivial solution*. Otherwise, it is *linearly dependent*.  
+
+Let's see how this is an equivalent definition: 
+
+>Consider the system of equations in this definition: $\large c_1\vec{v_1}+c_2\vec{v_2}+\dots+c_m\vec{v_m}=0$. Let's say there's a solution with $\large c_1\ne 0$. Then we can write $\large c_1\vec{v_1}=-c_2\vec{v_2}-\dots-c_m\vec{v_m}$, so we can write $\vec{v_1}$ as a linear comingation of the others, and the set of vectors is linearly dependent.
