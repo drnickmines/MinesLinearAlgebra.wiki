@@ -119,6 +119,18 @@ Let $\large H$ be the set of all points on the line $\large x+3y=0$. Is this a s
       </a>
     </div>
 
+Consider the example above. What if the line were $x+3y=2$ instead. Why do we no longer have a subspace?
+
+<details>
+  <summary>Click to see the answer</summary>
+
+<p>&nbsp;</p>
+
+> In that case, the zero vector $\large <0,0>$ is not in the set, so it cannot be a subspace.
+
+<p>&nbsp;</p>
+</details>
+
 >[!NOTE]
 > Note that it is technically true that $\large \mathbb{R}^n$ is a subspace of $\large \mathbb{R}^n$ (go ahead and think about the definition). The set consisting only of the zero vector $\large \vec{0}$ is also a subspace of $\large \mathbb{R}^n$.
 
