@@ -46,7 +46,14 @@ To see if a given set of vectors is linearly independent, we set up the linear s
 
 As an example: are the vectors $\large \vec{v_1}=\left< 1,2,3\right>$, $\large \vec{v_2}=\left<4,5,6\right>$, and $\large \vec{v_3}=\left<2,1,0\right>$ linearly independent? Let's see how to do this in the video:
 
-VIDEO
+<div align="center">
+      <a href="https://youtu.be/xcvJ6qK8KDo">
+     <img 
+      src="https://img.youtube.com/vi/xcvJ6qK8KDo/0.jpg" 
+      alt="Directional Derivative" 
+      style="width:100%;">
+      </a>
+    </div>
 
 # Why Bother?
 
