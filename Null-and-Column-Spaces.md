@@ -66,7 +66,7 @@ VIDEO
 
 >**Definition:** Let $\large A$ be an $\large m\times n$ matrix. The *column space* of $\large A$, or $\large \text{Col}(A)$, is the set of all possible linear combinations of the columns of $\large A$. In other words, if the columns of $\large A$ are $\large \vec{a_1}, \vec{a_2}, \dots, \vec{a_n}$, then $\large \text{Col}(A) = \text{Span}\lbrace \vec{a_1}, \vec{a_2}, \dots, \vec{a_n}\rbrace$. 
 
-Here's a helpful way to view $\large \text{Col}(A)$: it is the set of every $\large \vec{b}$ such that $\large A\vec{x}=\vec{b}$ for some $\large \vec{x}$. It's every vector that can be reached through an $\large A\vec{x}$ product. One more way to say it...$\vec{b}\in\text{Col}(A)$ if $\large A\vec{x}=\vec{b}$ is consistent.
+Here's a helpful way to view $\large \text{Col}(A)$: it is the set of every $\large \vec{b}$ such that $\large A\vec{x}=\vec{b}$ for some $\large \vec{x}$. It's every vector that can be reached through an $\large A\vec{x}$ product. One more way to say it...$\large \vec{b}\in\text{Col}(A)$ if $\large A\vec{x}=\vec{b}$ is consistent.
 
 >**Theorem:** If $\large A$ is an $\large m\times n$ matrix, then $\large \text{Col}(A)$ is a subspace of $\large \mathbb{R}^m$.
 
