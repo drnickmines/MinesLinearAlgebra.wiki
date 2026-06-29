@@ -16,7 +16,7 @@ $$\large A = \begin{bmatrix}
 \end{bmatrix}
 $$
 
-Is $\large \vec{v}\in\text{Null}(A)$? Simple matrix-vector multiplication shows that $\large A\vec{x}$ does equal $\large \vec{0}$, so yes, $\large \vec{v}\in\text{Null}(A)$.
+Is $\large \vec{v}\in\text{Null}(A)$? Simple matrix-vector multiplication shows that $\large A\vec{v}$ does equal $\large \vec{0}$, so yes, $\large \vec{v}\in\text{Null}(A)$.
 
 >**Theorem:** If $\large A$ is an $\large m\times n$ matrix, then $\large \text{Null}(A)$ is a subspace of $\large \mathbb{R}^n$.
 
@@ -32,7 +32,7 @@ Let's ask a few questions to check our understanding of this subspace:
 
 <p>&nbsp;</p>
 
->True! Two reasons: we can see directly that $\large A\vec{0}-\vec{0}$, but we also know that $\large \text{Null}(A)$ is a subspace of $\large \mathbb{R}^n$, and every subspace of $\large \mathbb{R}^n$ contains $\large \vec{0}$.
+>True! Two reasons: we can see directly that $\large A\vec{0}=\vec{0}$, but we also know that $\large \text{Null}(A)$ is a subspace of $\large \mathbb{R}^n$, and every subspace of $\large \mathbb{R}^n$ contains $\large \vec{0}$.
 
 <p>&nbsp;</p>
 </details>
@@ -101,7 +101,7 @@ Is $\large \vec{b}$ in the column space of $\large A$? The video works out the s
 VIDEO
 
 >[!NOTE]
->We can define the *row space* of $\large A$ as the set of all linear combinations of the rows of $\large A$. The defition works fine, but this is a less useful space than the column space, and we won't do much with it.
+>We can define the *row space* of $\large A$ as the set of all linear combinations of the rows of $\large A$. The definition works fine, but this is a less useful space than the column space, and we won't do much with it.
 
 # Section Outcomes
 
