@@ -2,21 +2,20 @@ In an earlier section, we read "Essentially, the rank of a matrix is an indicato
 
 A set of vectors is called *linearly independent* if the set contains no redundant information. Mathematically, this leads to the following equivalent definitions:
 
->**Definition:** A set of vectors $\large \vec{v_1},\vec{v_2},\dots,\vec{v_m}$ is *linearly independent* if none of the vectors can be written as a linear comination of the others.
+>**Definition:** A set of vectors $\large \vec{v_1},\vec{v_2},\dots,\vec{v_m}$ is *linearly independent* if none of the vectors can be written as a linear comination of the others. The set is *linearly dependent* if at least one of the vectors can be written as a linear combination of the others. 
 
-This, of course, leads to another definition:
-
->**Definition:** A set of vectors $\large \vec{v_1},\vec{v_2},\dots,\vec{v_m}$ is *linearly dependent* if at least one of the vectors can be written as a linear combination of the others. 
-
-Linear independence is how we measure the amount of redundancy in a dataset or a system of equations. It's how we quantify the amount of "unique" information in a matrix. With this idea, we can update our definition of the rank of a matrix. 
+Linear independence is how we measure the amount of redundancy in a dataset or a system of equations. It's how we quantify the amount of "unique" information in a matrix. 
 
 >[!WARNING]
 >The terms linearly independent and linearly dependent refer to the *sets* of vectors. We can't say a vector of a matrix or a system of equations is linearly independent. We say the set of vectors is linearly independent.
 
+# Rank Again
+
+With our new definition of linearly independent, we can update our definition of the rank of a matrix. 
+
 >**Old definition:** The *rank* of a matrix $\large A$ is the number of leading ones in rref of $\large A$.
 
 >**New definition:** The *rank* of a matrix $\large A$ is the number of linearly independent rows (or columns, it turns out this number is always the same for all matrices) of $\large A$.
-
 
 # Alternate Definition
 
@@ -57,10 +56,17 @@ Each image shows two vectors in $\large \mathbb{R}^2$:
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
-<img src="https://github.com/user-attachments/assets/f89ddc19-8e71-4e37-9c57-65782d1f0f87" alt="linDep" width="400">
-<img src="https://github.com/user-attachments/assets/7fa864fb-3f3c-472b-b543-78b0b0341da1" alt="linIndep" width="400">
+<img src="https://github.com/user-attachments/assets/f89ddc19-8e71-4e37-9c57-65782d1f0f87" alt="linDep" width="200">
+<img src="https://github.com/user-attachments/assets/7fa864fb-3f3c-472b-b543-78b0b0341da1" alt="linIndep" width="200">
 </div>
 
 * In the image on the left, the two vectors are linearly dependent (one is just 2 times the other), and the span of the two vectors is not all of $\large \mathbb{R}^2$.
 * In the image on the right, the two vectors are linearly independent, and the span of the two vectors is all of $\large \mathbb{R}^2$, meaning we can write any vector in $\large \mathbb{R}^2$ as a linear combination of these two vectors.
 
+
+# Outcomes
+
+After this this section, I can:
+
+* Recall and use the definitions of linear independence and linear dependence.
+* Determing if a set of vectors is linearly independent.
