@@ -2,12 +2,12 @@ In an earlier section, we read "Essentially, the rank of a matrix is an indicato
 
 A set of vectors is called *linearly independent* if the set contains no redundant information. Mathematically, this leads to the following equivalent definitions:
 
->**Definition:** A set of vectors $\large \vec{v_1},\vec{v_2},\dots,\vec{v_m}$ is *linearly independent* if none of the vectors can be written as a linear comination of the others. The set is *linearly dependent* if at least one of the vectors can be written as a linear combination of the others. 
+>**Definition:** A set of vectors $\large \vec{v_1},\vec{v_2},\dots,\vec{v_m}$ is *linearly independent* if none of the vectors can be written as a linear combination of the others. The set is *linearly dependent* if at least one of the vectors can be written as a linear combination of the others. 
 
 Linear independence is how we measure the amount of redundancy in a dataset or a system of equations. It's how we quantify the amount of "unique" information in a matrix. 
 
 >[!WARNING]
->The terms linearly independent and linearly dependent refer to the *sets* of vectors. We can't say a vector of a matrix or a system of equations is linearly independent. We say the set of vectors is linearly independent.
+>The terms linearly independent and linearly dependent refer to the *sets* of vectors. We can't say a vector, a matrix, or a system of equations is linearly independent. We say the *set* of vectors is linearly independent.
 
 # Rank Again
 
@@ -35,9 +35,9 @@ Let's see how this is an equivalent definition:
 
 Just some facts about linear independence:
 
-1. Columns of a matrix $\large A$ are linearly independent if $\large A\vec{x}=\vec{0}$ has only the trivial solution ($\large x_1=x_2=\dots=x_n=0$).
-2. Two vectors are linearly independent if one is a constant, nozero multiple of the other.
-3. A set of vectors $\large \lbrace\vec{v_1}, \vec{v_2}, \dots, \vec{v_p}\rbrace$ in $\large \mathbb{R}^n$ is linearly dependent if $\large p>n$. So, four vectors in $\large \mathbb{R}^3$ necessarilty make up a linearly dependent set.
+1. The columns of a matrix $\large A$ are linearly independent if $\large A\vec{x}=\vec{0}$ has only the trivial solution ($\large x_1=x_2=\dots=x_n=0$).
+2. Two vectors are linearly dependent if one is a constant, nonzero multiple of the other.
+3. A set of vectors $\large \lbrace\vec{v_1}, \vec{v_2}, \dots, \vec{v_p}\rbrace$ in $\large \mathbb{R}^n$ is linearly dependent if $\large p>n$. So, four vectors in $\large \mathbb{R}^3$ necessarily make up a linearly dependent set.
 4. If $\large \vec{0}$ is in the set, the set is linearly dependent.
 
 # Is a Set Linearly Independent
@@ -68,4 +68,4 @@ Each image shows two vectors in $\large \mathbb{R}^2$:
 After this this section, I can:
 
 * Recall and use the definitions of linear independence and linear dependence.
-* Determing if a set of vectors is linearly independent.
+* Determine if a set of vectors is linearly independent.
