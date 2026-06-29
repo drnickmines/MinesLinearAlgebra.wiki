@@ -2,7 +2,7 @@ We've seen one important subspace of $\large \mathbb{R}^n$, the span of a set of
 
 # Null Space
 
-**Definition:** Let $\large A$ be an $\large m\times n$ matrix. The *null space* of $\large A$ (or $\large \text{Nul}A$) is the set of all the solutions of $\large A\vec{x}=\vec{0}$. 
+**Definition:** Let $\large A$ be an $\large m\times n$ matrix. The *null space* of $\large A$ (or $\large \text{Null}(A)$) is the set of all the solutions of $\large A\vec{x}=\vec{0}$. 
 
 Example: Define the matrix $\large A$ and vector $\large \vec{v}$:
 
@@ -16,4 +16,7 @@ $$\large A = \begin{bmatrix}
 \end{bmatrix}
 $$
 
-Simple matrix-vector multiplication shows that $\large A\vec{x}$ does equal $\large \vec{0}$, so yes, $\large \vec{v}\in\text{Nul}A$.
+Is $\large \vec{v}\in\text{Null}(A)$? Simple matrix-vector multiplication shows that $\large A\vec{x}$ does equal $\large \vec{0}$, so yes, $\large \vec{v}\in\text{Null}(A)$.
+
+>[!FACT]
+>
