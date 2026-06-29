@@ -60,9 +60,8 @@ Each image shows two vectors in $\large \mathbb{R}^2$:
 <img src="https://github.com/user-attachments/assets/7fa864fb-3f3c-472b-b543-78b0b0341da1" alt="linIndep" width="200">
 </div>
 
-* In the image on the left, the two vectors are linearly dependent (one is just 2 times the other), and the span of the two vectors is not all of $\large \mathbb{R}^2$.
+* In the image on the left, the two vectors are linearly dependent (one is just 2 times the other), and the span of the two vectors is just a line.
 * In the image on the right, the two vectors are linearly independent, and the span of the two vectors is all of $\large \mathbb{R}^2$, meaning we can write any vector in $\large \mathbb{R}^2$ as a linear combination of these two vectors.
-
 
 # Outcomes
 
