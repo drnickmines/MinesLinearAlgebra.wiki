@@ -108,4 +108,4 @@ VIDEO
 I can:
 * Recall and use the definitions of the Null Space and Column Space of a matrix.
 * Determine if a given vector is in $\large \text{Null}(A)$ or $\large \text{Col}(A)$.
-* Find a set of vectors that spans $\large \text{Null}(A)$. 
+* Find a set of vectors in $\large \text{Null}(A)$. 
