@@ -60,7 +60,14 @@ $$
 
 Find a set of vectors that spans $\large \text{Null}(A)$. The video shows how we approach this type of problem:
 
-VIDEO
+<div align="center">
+      <a href="https://youtu.be/cXi0OSak530">
+     <img 
+      src="https://img.youtube.com/vi/cXi0OSak530/0.jpg" 
+      alt="Directional Derivative" 
+      style="width:100%;">
+      </a>
+    </div>
 
 # Column Space
 
@@ -98,7 +105,16 @@ $$
 
 Is $\large \vec{b}$ in the column space of $\large A$? The video works out the solution to this problem:
 
-VIDEO
+<div align="center">
+      <a href="https://youtu.be/cXi0OSak530">
+     <img 
+      src="https://img.youtube.com/vi/cXi0OSak530/0.jpg" 
+      alt="Directional Derivative" 
+      style="width:100%;">
+      </a>
+    </div>
+
+
 
 >[!NOTE]
 >We can define the *row space* of $\large A$ as the set of all linear combinations of the rows of $\large A$. The definition works fine, but this is a less useful space than the column space, and we won't do much with it.
