@@ -64,5 +64,5 @@ VIDEO
 
 # Column Space
 
->**Definition:** Let $\large A$ be an $\large m\times n$ matrix. The *column space* of $\large A$, or $\large \text{Col}(A)$ is the set of all possible linear combinations of the columns of $\large A$. In other words, if the columns of $\large A$ are $\large \vec{a_1), \vec{a_2}, dots, \vec{a_n}$, then $\large \text{Col}(A) = \text{Span}\lbrace \vec{a_1), \vec{a_2}, dots, \vec{a_n}\rbrace$. 
+>**Definition:** Let $\large A$ be an $\large m\times n$ matrix. The *column space* of $\large A$, or $\large \text{Col}(A)$, is the set of all possible linear combinations of the columns of $\large A$. In other words, if the columns of $\large A$ are $\large \vec{a_1}, \vec{a_2}, dots, \vec{a_n}$, then $\large \text{Col}(A) = \text{Span}\lbrace \vec{a_1}, \vec{a_2}, dots, \vec{a_n}\rbrace$. 
 
