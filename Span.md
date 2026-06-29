@@ -34,9 +34,16 @@ We see that the span of the two vectors is the plane containing them.
 
 One question of interest is whether a certain vector is included in the span of a given set of vectors. This question comes down to solving a linear system of equations, as we'll see in the following examples.
 
-* Can $\large \vec{u} = \left< 7, 4, -3\right>$ be written as a linear combination of $\large \vec{v_1}=\left< -1, -2, -5\right>$ and $\large \vec{v_2}=\left<2, 5, 6\right>$? In other words, is $\large \vec{u}\in \text{Span}\lbrace \vec{v_1},\vec{v_2} \rbrace$?
+* Can $\large \vec{u} = \left< 7, 4, -3\right>$ be written as a linear combination of $\large \vec{v_1}=\left< 1, -2, -5\right>$ and $\large \vec{v_2}=\left<2, 5, 6\right>$? In other words, is $\large \vec{u}\in \text{Span}\lbrace \vec{v_1},\vec{v_2} \rbrace$?
 
-VIDEO
+<div align="center">
+      <a href="https://youtu.be/V-cHJ3xCwOw">
+     <img 
+      src="https://img.youtube.com/vi/V-cHJ3xCwOw/0.jpg" 
+      alt="Span 1 " 
+      style="width:100%;">
+      </a>
+    </div>
 
 We see in the video that the augmented matrix we build to answer a question like this is (putting the vectors in as columns):
 
@@ -47,7 +54,14 @@ $$
 
 * Is $\large \left<-3, 8, 1\right>$ in the span of $\large \left< 1, -2, 3\right>$ and $\large \left<5,-13,-3\right>$?
 
-VIDEO
+<div align="center">
+      <a href="https://youtu.be/Ol3fLhP6QUo">
+     <img 
+      src="https://img.youtube.com/vi/Ol3fLhP6QUo/0.jpg" 
+      alt="Span 2" 
+      style="width:100%;">
+      </a>
+    </div>
 
 # Span is a Subspace
 
@@ -61,8 +75,14 @@ To see that this is true, we just need to look at three things. For brevity, let
 * Is $\large H$ closed under addition? In other words, if $\large \vec{u}\in H$ and $\large \vec{v} \in H$, is $\large \vec{u}+\vec{v}$ also in $\large H$? Yes, and we'll see this in the video below.
 * Is $\large H$ closed under scalar multiplication? In other words, if $\large \vec{u}\in H$, is $\large c\vec{u}$ also in $\large H$ for any scalar $\large c$? Yes, and we'll see this in the video below.
 
-VIDEO
-
+<div align="center">
+      <a href="https://youtu.be/cXi0OSak530">
+     <img 
+      src="https://img.youtube.com/vi/cXi0OSak530/0.jpg" 
+      alt="Span is Subspace" 
+      style="width:100%;">
+      </a>
+    </div>
 # Section Outcomes
 
 I can:
