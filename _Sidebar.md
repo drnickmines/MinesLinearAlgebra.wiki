@@ -21,6 +21,8 @@
 
 [Span](https://github.com/drnickmines/MinesLinearAlgebra/wiki/Span)
 
+[Linear Independence](https://github.com/drnickmines/MinesLinearAlgebra/wiki/Linear-Independence)
+
 # When there is no solution
 
 # Geometry of Matrices
