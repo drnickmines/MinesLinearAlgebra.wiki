@@ -19,6 +19,8 @@
 
 [Vector Spaces and Subspaces](https://github.com/drnickmines/MinesLinearAlgebra/wiki/Vector-Spaces-and-Subspaces)
 
+[Span](https://github.com/drnickmines/MinesLinearAlgebra/wiki/Span)
+
 # When there is no solution
 
 # Geometry of Matrices
