@@ -10,6 +10,9 @@ This, of course, leads to another definition:
 
 Linear independence is how we measure the amount of redundancy in a dataset or a system of equations. It's how we quantify the amount of "unique" information in a matrix. With this idea, we can update our definition of the rank of a matrix. 
 
+>[!WARNING]
+>The terms linearly independent and linearly dependent refer to the *sets* of vectors. We can't say a vector of a matrix or a system of equations is linearly independent. We say the set of vectors is linearly independent.
+
 >**Old definition:** The *rank* of a matrix $\large A$ is the number of leading ones in rref of $\large A$.
 
 >**New definition:** The *rank* of a matrix $\large A$ is the number of linearly independent rows (or columns, it turns out this number is always the same for all matrices) of $\large A$.
@@ -27,4 +30,37 @@ $$\large c_1\vec{v_1}+c_2\vec{v_2}+\dots+c_m\vec{v_m}=0$$
 
 Let's see how this is an equivalent definition: 
 
->Consider the system of equations in this definition: $\large c_1\vec{v_1}+c_2\vec{v_2}+\dots+c_m\vec{v_m}=0$. Let's say there's a solution with $\large c_1\ne 0$. Then we can write $\large c_1\vec{v_1}=-c_2\vec{v_2}-\dots-c_m\vec{v_m}$, so we can write $\vec{v_1}$ as a linear comingation of the others, and the set of vectors is linearly dependent.
+>Consider the system of equations in this definition: $\large c_1\vec{v_1}+c_2\vec{v_2}+\dots+c_m\vec{v_m}=0$. Let's say there's a solution with $\large c_1\ne 0$. Then we can write $\large c_1\vec{v_1}=-c_2\vec{v_2}-\dots-c_m\vec{v_m}$, so we can write $\vec{v_1}$ as a linear combination of the others, and the set of vectors is linearly dependent.
+
+# Facts
+
+Just some facts about linear independence:
+
+1. Columns of a matrix $\large A$ are linearly independent if $\large A\vec{x}=\vec{0}$ has only the trivial solution ($\large x_1=x_2=\dots=\x_n=0$).
+2. Two vectors are linearly independent if one is a constant, nozero multiple of the other.
+3. A set of vectors $\large \lbrace\vec{v_1}, \vec{v_2}, dots, \vec{v_p}\rbrace$ in $\large \mathbb{R}^n$ is linearly dependent if $\large p>n$. So, four vectors in $\large \mathbb{R}^3$ is necessarilty a linearly dependent set.
+4. If $\large \vec{0}$ is in the set, the set is linearly dependent.
+
+# Is a Set Linearly Independent
+
+To see if a given set of vectors is linearly independent, we set up the linear system from the definition, and we solve with Gaussian elimination.
+
+As an example: are the vectors $\large \vec{v_1}=\left< 1,2,3\right>$, $\large \vec{v_2}=\left<4,5,6\right>$, and $\large \vec{v_3}=\left<2,1,0\right>$ linearly independent? Let's see how to do this in the video:
+
+VIDEO
+
+# Why Bother?
+
+Why does this definition matter? We will see much more in the next lecture, but for now, we can state a few facts with geometry:
+
+Each image shows two vectors in $\large \mathbb{R}^2$:
+
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/f89ddc19-8e71-4e37-9c57-65782d1f0f87" alt="linDep" width="400">
+<img src="https://github.com/user-attachments/assets/7fa864fb-3f3c-472b-b543-78b0b0341da1" alt="linIndep" width="400">
+</div>
+
+* In the image on the left, the two vectors are linearly dependent (one is just 2 times the other), and the span of the two vectors is not all of $\large \mathbb{R}^2$.
+* In the image on the right, the two vectors are linearly independent, and the span of the two vectors is all of $\large \mathbb{R}^2$, meaning we can write any vector in $\large \mathbb{R}^2$ as a linear combination of these two vectors.
+
