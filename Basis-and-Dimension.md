@@ -7,11 +7,11 @@ We've seen a few important subspaces of $\large \mathbb{R}^n$ - the span of a se
 
 A basis of a subspace is a collection of vectors that allows us to fully understand the space. The definition:
 
->**Definition:** A set of vectors $\large \lbrace \vec{v_1},\vec{v_2},...\vec{v_m}\rbrace$ in a subspace $\large H$ is called a *basis* of $\large H$ if:
->1. $\large \text{Span}\lbrace\vec{v_1},\vec{v_2},...\vec{v_m}\rbrace=H$
->2. $\large \lbrace\vec{v_1},\vec{v_2},...\vec{v_m}\rbrace$ is a linearly independent set of vectors.
+>**Definition:** A set of vectors $\large \lbrace \vec{v_1},\vec{v_2},\dots,\vec{v_m}\rbrace$ in a subspace $\large H$ is called a *basis* of $\large H$ if:
+>1. $\large \text{Span}\lbrace\vec{v_1},\vec{v_2},\dots,\vec{v_m}\rbrace=H$
+>2. $\large \lbrace\vec{v_1},\vec{v_2},\dots,\vec{v_m}\rbrace$ is a linearly independent set of vectors.
 
-As a quick example, the standard unit basis vectors $\large \hat{i}, \hat{j}, \hat{k}$ are indeed a basis for $\large \mathbb{R}^3$. They do span $\large \mathbb{R}^3$ (any vector can be written in terms of $\large \hat{i}, \hat{j}, \hat{k}$, and they do make up a linearly independent set). This example also illustrated the value of a basis. A basis of $\large H$ allows us to write any vector in $\large H$ in terms of the basis vectors, just like we can write any vector in $\large \mathbb{R}^3$ as $\large a\hat{i}+b\hat{j}+c\hat{k}$.
+As a quick example, the standard unit basis vectors $\large \hat{i}, \hat{j}, \hat{k}$ are indeed a basis for $\large \mathbb{R}^3$. They do span $\large \mathbb{R}^3$ (any vector can be written in terms of $\large \hat{i}, \hat{j}, \hat{k}$, and they do make up a linearly independent set). This example also illustrates the value of a basis. A basis of $\large H$ allows us to write any vector in $\large H$ in terms of the basis vectors, just like we can write any vector in $\large \mathbb{R}^3$ as $\large a\hat{i}+b\hat{j}+c\hat{k}$.
 
 Let's look at an example. Is the following set a basis for $\large \mathbb{R}^3$?
 
@@ -122,7 +122,7 @@ All bases of $\large H$ will contain the same number of vectors, which leads to 
 >**Definition:** The *dimension* of a vector space $\large V$ (or subspace) is the number of vectors in a basis for $\large V$. We write $\large \text{Dim}(V)$.
 
 >[!NOTE]
->As we'd expect, the dimenion of $\large \mathbb{R}^n$ is $\large n$.
+>As we'd expect, the dimension of $\large \mathbb{R}^n$ is $\large n$.
 
 Let's see an example. Let's define a subspace of $\large \mathbb{R}^4$. Let $\large S$ be the span of the following three vectors:
 
@@ -163,12 +163,12 @@ We have two subspaces associated with a matrix $\large A$. If $\large A$ is $\la
 * $\large \text{Col}(A)$ is a subspace of $\large \mathbb{R}^m$
 * $\large \text{Null}(A)$ is a subspace of $\large \mathbb{R}^n$
 
-We give a name to the dimension of each of these suspaces:
+We give a name to the dimension of each of these subspaces:
 
 >**Definition:** The dimension of $\large \text{Col}(A)$ is called the *rank* of $\large A$. The dimension of $\large \text{Null}(A)$ is called the *nullity* of $\large A$.
 
 >[!NOTE]
->Yes, this is the same *rank* that we've seen before. We first defined it to be the number of leading ones in the rref of $\large A$, then we defined it to be the number of linearly independent rows (or columns) of $\large A$. Now, we finally arrive at the common definition. The rank of $\large A$ is the dimension of its column space. Don't forget the previous definitions; they are possibly more useful if we are asked to find $\large \text{Rank}(A)$. 
+>Yes, this is the same *rank* that we've seen before. We first defined it to be the number of leading ones in the rref of $\large A$, then we defined it to be the number of linearly independent rows (or columns) of $\large A$. Now, we finally arrive at the common definition. The rank of $\large A$ is the dimension of its column space. Don't forget the previous definitions; they provide the way to find $\large \text{Rank}(A)$. 
 
 >[!IMPORTANT]
 >Now we have a theoretical definition of rank. Don't forget that rank is just a measure of how much redundancy there is in a matrix, how much of the information is "unique" in some sense.
@@ -200,11 +200,11 @@ At this point, we've done all kinds of things with a matrix $\large A$ and a sys
 
 1. $\large A$ is row equivalent to $\large I$, the identity matrix.
 2. The columns of $\large A$ are linearly independent.
-3. $large A\vec{x}=\vec{0}$ has only the trivial solution.
-4. $large A\vec{x}=\vec{b}$ has a unique solution for any $\large \vec{b}$.
+3. $\large A\vec{x}=\vec{0}$ has only the trivial solution.
+4. $\large A\vec{x}=\vec{b}$ has a unique solution for any $\large \vec{b}$.
 5. The columns of $\large A$ form a basis for $\large \mathbb{R}^n$.
 6. $\large \text{Col}(A)=\mathbb{R}^n$.
-7. $\large \text{Null}(A)=\lbrace \vec{0}\rbrace$ (the set containing only the zero vector).
+7. $\large \text{Null}(A)=\backslash\lbrace \vec{0}\backslash\rbrace$ (the set containing only the zero vector).
 8. $\large \text{Rank}(A) = n$.
 9. $\large \text{Nullity}(A) = 0$.
 
