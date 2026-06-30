@@ -1,7 +1,7 @@
 
 Remember, we are in the middle of our theoretical module. It's a lot of definitions, theorems, and proofs. We are building a foundation to get to the applications of linear algebra. Much of what makes linear algebra useful is based on the ideas of linear independence, the span of vectors, and on various subspaces.
 
-We've seen a few important subspaces of $\large \mathbb{R}^n$ - the span of a set of vectors, and the null and column spaces of a given matrix. There are two important concepts that allow us to more precisely define a subspace, and we'll look at those ideas today.
+We've seen a few important subspaces of $\large \mathbb{R}^n$ - the span of a set of vectors, and the null and column spaces of a given matrix. There are two important concepts that allow us to more precisely describe and use a subspace, and we'll look at those ideas today.
 
 # Basis
 
