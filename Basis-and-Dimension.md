@@ -9,7 +9,7 @@ A basis of a subspace is a collection of vectors that allows us to fully underst
 
 >**Definition:** A set of vectors $\large \lbrace \vec{v_1},\vec{v_2},...\vec{v_m}\rbrace$ in a subspace $\large H$ is called a *basis* of $\large H$ if:
 >1. $\large \text{Span}\lbrace\vec{v_1},\vec{v_2},...\vec{v_m}\rbrace=H$
->2. $\large \vec{v_1},\vec{v_2},...\vec{v_m}\rbrace$ is a linearly independent set of vectors.
+>2. $\large \lbrace\vec{v_1},\vec{v_2},...\vec{v_m}\rbrace$ is a linearly independent set of vectors.
 
 As a quick example, the standard unit basis vectors $\large \hat{i}, \hat{j}, \hat{k}$ are indeed a basis for $\large \mathbb{R}^3$. They do span $\large \mathbb{R}^3$ (any vector can be written in terms of $\large \hat{i}, \hat{j}, \hat{k}$, and they do make up a linearly independent set). This example also illustrated the value of a basis. A basis of $\large H$ allows us to write any vector in $\large H$ in terms of the basis vectors, just like we can write any vector in $\large \mathbb{R}^3$ as $\large \left<a\hat{i}+b\hat{j}+c\hat{k}\right>$.
 
