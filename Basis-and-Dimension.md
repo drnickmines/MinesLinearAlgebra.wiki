@@ -204,7 +204,7 @@ At this point, we've done all kinds of things with a matrix $\large A$ and a sys
 4. $\large A\vec{x}=\vec{b}$ has a unique solution for any $\large \vec{b}$.
 5. The columns of $\large A$ form a basis for $\large \mathbb{R}^n$.
 6. $\large \text{Col}(A)=\mathbb{R}^n$.
-7. $\large \text{Null}(A)=\backslash\lbrace \vec{0}\backslash\rbrace$ (the set containing only the zero vector).
+7. $\large \text{Null}(A)=\lbrace \vec{0}\rbrace$ (the set containing only the zero vector).
 8. $\large \text{Rank}(A) = n$.
 9. $\large \text{Nullity}(A) = 0$.
 
