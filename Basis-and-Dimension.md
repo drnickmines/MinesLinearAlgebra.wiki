@@ -62,7 +62,7 @@ $$\large \begin{bmatrix}
 8 \\
 9 \\
 \end{bmatrix}
-\vspace{1in}\begin{bmatrix}
+\quad\begin{bmatrix}
 1 \\
 0 \\
 0 \\
@@ -119,7 +119,7 @@ Remember, any set $\large B$ of vectors in a subspace $\large H$ is either too b
 
 All bases of $\large H$ will contain the same number of vectors, which leads to our second big definition today:
 
->**Definition:** The *dimension* of a vector space (or subspace) is the number of vectors in a basis for it.
+>**Definition:** The *dimension* of a vector space $\large V$ (or subspace) is the number of vectors in a basis for $\large V$.
 
 
 
