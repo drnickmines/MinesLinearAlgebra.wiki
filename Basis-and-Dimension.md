@@ -45,7 +45,7 @@ $$\large \begin{bmatrix}
 3 \\
 0 \\
 \end{bmatrix}
-\vspace{1in}\begin{bmatrix}
+\quad\quad\begin{bmatrix}
 1 \\
 0 \\
 0 \\
