@@ -110,6 +110,8 @@ So how do we find the basis? Let's see in the video:
 
 VIDEO
 
+The video makes use of the following fact: the columns of $\large A$ that end up with leading ones in rref form a basis for $\large \text{Col}(A)$.
+
 # Dimension
 
 Remember, any set $\large B$ of vectors in a subspace $\large H$ is either too big, too little, or just right to be a basis:
