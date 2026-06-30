@@ -45,7 +45,7 @@ $$\large \begin{bmatrix}
 3 \\
 0 \\
 \end{bmatrix}
-\quad\quad\begin{bmatrix}
+\quad\quad\quad\quad\begin{bmatrix}
 1 \\
 0 \\
 0 \\
@@ -62,7 +62,7 @@ $$\large \begin{bmatrix}
 8 \\
 9 \\
 \end{bmatrix}
-\quad\begin{bmatrix}
+\quad\quad\quad\quad\begin{bmatrix}
 1 \\
 0 \\
 0 \\
