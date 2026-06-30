@@ -25,6 +25,8 @@
 
 [Linear Independence](https://github.com/drnickmines/MinesLinearAlgebra/wiki/Linear-Independence)
 
+[Basis and Dimension](https://github.com/drnickmines/MinesLinearAlgebra/wiki/Basis-and-Dimension)
+
 # When there is no solution
 
 # Geometry of Matrices
