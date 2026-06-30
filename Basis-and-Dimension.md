@@ -11,7 +11,7 @@ A basis of a subspace is a collection of vectors that allows us to fully underst
 >1. $\large \text{Span}\lbrace\vec{v_1},\vec{v_2},...\vec{v_m}\rbrace=H$
 >2. $\large \lbrace\vec{v_1},\vec{v_2},...\vec{v_m}\rbrace$ is a linearly independent set of vectors.
 
-As a quick example, the standard unit basis vectors $\large \hat{i}, \hat{j}, \hat{k}$ are indeed a basis for $\large \mathbb{R}^3$. They do span $\large \mathbb{R}^3$ (any vector can be written in terms of $\large \hat{i}, \hat{j}, \hat{k}$, and they do make up a linearly independent set). This example also illustrated the value of a basis. A basis of $\large H$ allows us to write any vector in $\large H$ in terms of the basis vectors, just like we can write any vector in $\large \mathbb{R}^3$ as $\large \left<a\hat{i}+b\hat{j}+c\hat{k}\right>$.
+As a quick example, the standard unit basis vectors $\large \hat{i}, \hat{j}, \hat{k}$ are indeed a basis for $\large \mathbb{R}^3$. They do span $\large \mathbb{R}^3$ (any vector can be written in terms of $\large \hat{i}, \hat{j}, \hat{k}$, and they do make up a linearly independent set). This example also illustrated the value of a basis. A basis of $\large H$ allows us to write any vector in $\large H$ in terms of the basis vectors, just like we can write any vector in $\large \mathbb{R}^3$ as $\large a\hat{i}+b\hat{j}+c\hat{k}$.
 
 Let's look at an few example. Is the following set a basis for $\large \mathbb{R}^3$?
 
