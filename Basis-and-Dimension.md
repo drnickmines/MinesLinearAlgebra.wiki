@@ -32,7 +32,14 @@ $$
 
 The solution is worked out in the following video:
 
-VIDEO
+<div align="center">
+      <a href="https://youtu.be/ZCVjTJW_qBo">
+     <img 
+      src="https://img.youtube.com/vi/ZCVjTJW_qBo/0.jpg" 
+      alt="Directional Derivative" 
+      style="width:100%;">
+      </a>
+    </div>
 
 If we take the approach of the video on the following sets, we can determine which are bases of $\large \mathbb{R}^3$:
 
@@ -108,7 +115,14 @@ First of all, we know $\large \text{Col}(A)$ is a subspace of $\large \mathbb{R}
  
 So how do we find the basis? Let's see in the video:
 
-VIDEO
+<div align="center">
+      <a href="https://youtu.be/YsIGxZZe3Lo">
+     <img 
+      src="https://img.youtube.com/vi/YsIGxZZe3Lo/0.jpg" 
+      alt="Basis of Column Space" 
+      style="width:100%;">
+      </a>
+    </div>
 
 The video makes use of the following fact: the columns of $\large A$ that end up with leading ones in rref form a basis for $\large \text{Col}(A)$.
 
@@ -148,7 +162,14 @@ $$
 
 What is $\large \text{Dim}(S)$? The video shows us how to approach this problem.
 
-VIDEO
+<div align="center">
+      <a href="https://youtu.be/1dA02seJr74">
+     <img 
+      src="https://img.youtube.com/vi/1dA02seJr74/0.jpg" 
+      alt="Dimension of Span" 
+      style="width:100%;">
+      </a>
+    </div>
 
 If we already happen to know the dimension of a vector space, it is easier to tell if a set of vectors is a basis (we only need to check either of the two conditions in the definition of a basis):
 
@@ -190,7 +211,14 @@ $$
 
 The solution is in the video:
 
-VIDEO
+<div align="center">
+      <a href="https://youtu.be/EdQD5rqEUJM">
+     <img 
+      src="https://img.youtube.com/vi/EdQD5rqEUJM/0.jpg" 
+      alt="Rank and Nullity" 
+      style="width:100%;">
+      </a>
+    </div>
 
 We previously learned that the number of free variables is equal to the number of columns of $\large A$ minus the number of leading ones in the rref. This fact can now be written as a theorem involving rank and nullity:
 
