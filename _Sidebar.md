@@ -29,7 +29,7 @@
 
 [Other Vector Spaces](https://github.com/drnickmines/MinesLinearAlgebra/wiki/Other-Vector-Spaces)
 
-# When there is no solution
+# What if There's No Solution?
 
 # Geometry of Matrices
 
