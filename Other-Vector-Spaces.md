@@ -133,3 +133,8 @@ These are big and useful ideas! Fourier series are at the heart of all signal pr
 
 We are presenting this here simply as an example of the usefullness of generalizing vector spaces beyond just $\large \mathbb{R}^n$. The study of function spaces like $\large L_2$ is known as *Functional Analysis*, and there are multiple courses on this campus that deal with this topic. 
 
+# Section Outcomes
+
+I can:
+* Recognize if a set is a vector space.
+* Find a basis (and the dimension) of simple vector spaces that are not $\large \mathbb{R}^n$.
