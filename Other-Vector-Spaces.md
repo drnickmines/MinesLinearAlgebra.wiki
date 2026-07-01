@@ -68,9 +68,7 @@ $$\large \begin{bmatrix}
 \begin{bmatrix}
 0 & 0 & 0 \\
 0 & 0 & 1 \\
-\end{bmatrix} \quad
-
-
+\end{bmatrix}
 $$
 
 
