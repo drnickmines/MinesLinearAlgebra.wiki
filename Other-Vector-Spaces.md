@@ -1,4 +1,4 @@
-The primary vector spaces in this course are $\large \mathbb{R}^n$, but we do want to take a day to point out that the idea extends to other settings. And one of those settings is actually useful! When we introduced vector spaces, this is what we said:
+The primary vector space in this course is $\large \mathbb{R}^n$, but we do want to take a day to point out that the idea extends to other settings. And one of those settings is actually useful! When we introduced vector spaces, this is what we said:
 
 >...by carefully listing out what makes a vector a vector, we can see if other things work like vectors. If other things work like vectors, we can use all we know about linear algebra - distance, orthogonality, systems of equations, optimization, geometry, etc. - on those things!
 
@@ -11,7 +11,7 @@ A *vector space* is a set of objects (called vectors) on which the operations of
 3. Vector addition is associative: $\large \vec{u}+\left(\vec{v}+\vec{w}\right) = \left(\vec{u}+\vec{v}\right)+\vec{w}$.
 4. $\large V$ has an *additive identity*, a vector $\large \vec{0}$ such that $\large \vec{v}+\vec{0}=\vec{v}$.
 5. Every vector $\large \vec{v}$ in $\large V$ has an *additive inverse*, a vector $\large -\vec{v}$ such that $\large \vec{v}+(-\vec{v})=\vec{0}$.
-6. $\large V$ is *closed* under scalar multiplication. In other words, $\large c\vec{v}$ is in $\large Let's get to that list of properties with the major definition of this section. So, what makes a vector a vector? Here are some of the things we have when we talk about vectors:
+6. $\large V$ is *closed* under scalar multiplication. In other words, $\large c\vec{v}$ is in $\large V$ for any scalar $\large c$ and any vector $\large \vec{v}$.
 7. Scalar multiplication is distributive over vector addition: $\large c\left(\vec{u}+\vec{v}\right)=c\vec{u}+c\vec{v}$.
 8. Scalar multiplication is distributive over scalar addition: $\large \left(c+d\right)\vec{v}=c\vec{v}+d\vec{v}$.
 9. Scalar multiplication is associative: $\large c\left(d\vec{v}\right)=(cd)\vec{v}$.
@@ -23,7 +23,7 @@ Let's look at some other things that meet the criteria to be a vector space. We'
 
 ## A Vector Space of Matrices
 
-Let $\large M_{2,3}$ be the set of all $\large 2 \times 3$ matrices. Addition of matrices is defined, as is scalar multiplication. Do the 10 properties hold? Let's look at one of them. If $\large A$ and $\large B$ are both $\large 2 times 3$ matrices, is $\large A+B$ also in $\large M_{2,3}$? Yes, so this set is closed under addition. The other 9 properties all hold, so this is a vector space.
+Let $\large M_{2,3}$ be the set of all $\large 2 \times 3$ matrices. Addition of matrices is defined, as is scalar multiplication. Do the 10 properties hold? Let's look at one of them. If $\large A$ and $\large B$ are both $\large 2 \times 3$ matrices, is $\large A+B$ also in $\large M_{2,3}$? Yes, so this set is closed under addition. The other 9 properties all hold, so this is a vector space.
 
 What is the dimension of $\large M_{2,3}$? The following matrices make up a basis:
 
@@ -75,12 +75,12 @@ Question: We defined $\large P_2$ as the set of polynomials of degree 2 *or less
 
 <p>&nbsp;</p>
 
->Without the "or less," the set is no longer closed under addition. We could have $\large p=2x^2-x+5$ and $\large q=-2x^2+7x=3$. Then $\large p+q = 6x+8$, which is *not* a polynomial of degree 2.
+>Without the "or less," the set is no longer closed under addition. We could have $\large p=2x^2-x+5$ and $\large q=-2x^2+7x+3$. Then $\large p+q = 6x+8$, which is *not* a polynomial of degree 2.
 
 <p>&nbsp;</p>
 </details>
 
-## A subspace of $\large M_{2,2}$.
+## A subspace of $\large M_{2,2}$
 
 Let's take the vector space $\large M_{2,2}$. Let $\large H$ be the subset of all $\large 2\times 2$ symmetric matrices. Is this subset a subspace? Think about what's required, and make a guess. Then click to see the answer.
 
@@ -89,14 +89,14 @@ Let's take the vector space $\large M_{2,2}$. Let $\large H$ be the subset of al
 
 <p>&nbsp;</p>
 
->Yes, the zero matrix is part of $\large H$ since it is symmetric. And $\large H$ is closed under addition (the sum of two symmetrix $\large 2\times 2$ matrices is a symmetric $\large 2\times 2$ matrix), and it's closed under scalar multiplication. This subset is a subspace (why else would we list it under the category "A subspace of $\large M_{2,2}$"?).
+>Yes, the zero matrix is part of $\large H$ since it is symmetric. And $\large H$ is closed under addition (the sum of two symmetric $\large 2\times 2$ matrices is a symmetric $\large 2\times 2$ matrix), and it's closed under scalar multiplication. This subset is a subspace (why else would we list it under the category "A subspace of $\large M_{2,2}$"?).
 
 <p>&nbsp;</p>
 </details>
 
 # Function Spaces
 
-Now, the truly useful application of this generalization of vectors is in *function spaces*. Consider the set of all continuous functions on the interval $\large [a,b]$. Is this a vector space? Well, the sum of two continuous functions is continuous. A continous function times a scalar is still a continuous function. The other 8 properties all hold! So, yes, this is a vector space, and the functions are the vectors!
+Now, the truly useful application of this generalization of vectors is in *function spaces*. Consider the set of all continuous functions on the interval $\large [a,b]$. Is this a vector space? Well, the sum of two continuous functions is continuous. A continuous function times a scalar is still a continuous function. The other 8 properties all hold! So, yes, this is a vector space, and the functions are the vectors!
 
 Here's an interesting hierarchy of function subspaces:
 
@@ -125,13 +125,13 @@ $$\large 1, \sin(x), \cos(x), \sin(2x), \cos(2x), \dots$$
 
 The sine and cosine functions of these integer frequencies are linearly independent, and, miraculously, they do span the function space. What does it mean for them to span the vector space? It means any function can be written as a linear combination of these basis vectors:
 
-$$\large f(x) = \frac{a_o}{2}+\sum_{k=1}^{\infty}a_k\cos(nx)+b_k\sin(nx)$$
+$$\large f(x) = \frac{a_o}{2}+\sum_{k=1}^{\infty}a_k\cos(kx)+b_k\sin(kx)$$
 
 This crazy idea - that any function can be written as a linear combination of sines and cosines - is due to Joseph Fourier and is known as a Fourier series (remember from Calc II: a series is a sum of an infinite number of terms, which we certainly have here). 
 
 These are big and useful ideas! Fourier series are at the heart of all signal processing and are also very useful in dealing with partial differential equations. 
 
-We are presenting this here simply as an example of the usefullness of generalizing vector spaces beyond just $\large \mathbb{R}^n$. The study of function spaces like $\large L_2$ is known as *Functional Analysis*, and there are multiple courses on this campus that deal with this topic. 
+We are presenting this here simply as an example of the usefulness of generalizing vector spaces beyond just $\large \mathbb{R}^n$. The study of function spaces like $\large L_2$ is known as *Functional Analysis*, and there are multiple courses on this campus that deal with this topic. 
 
 # Section Outcomes
 
