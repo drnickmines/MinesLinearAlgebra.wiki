@@ -108,7 +108,7 @@ Here's an interesting hierarchy of function subspaces:
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
-<img src="https://github.com/user-attachments/assets/ed11efcc-c264-49a5-b1a6-aa8a7a5e682b" alt="VennFunctions" width="400">
+<img src="https://github.com/user-attachments/assets/ed11efcc-c264-49a5-b1a6-aa8a7a5e682b" alt="VennFunctions" width="600">
 </div>
 
 The idea of function spaces opens up many STEM applications, especially in data science and differntial equations (so, all of hydrology, aerospace, and electrical engineering). There is one function space that is particularly useful and well-known:
