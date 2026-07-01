@@ -27,6 +27,8 @@
 
 [Basis and Dimension](https://github.com/drnickmines/MinesLinearAlgebra/wiki/Basis-and-Dimension)
 
+[Other Vector Spaces](https://github.com/drnickmines/MinesLinearAlgebra/wiki/Other-Vector-Spaces)
+
 # When there is no solution
 
 # Geometry of Matrices
