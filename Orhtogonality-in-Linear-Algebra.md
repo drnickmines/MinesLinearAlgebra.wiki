@@ -79,7 +79,7 @@ VIDEO
 Now, in general if we want to write a given vector as a linear combination of basis vectors, we need to solve a system of linear equations (Gaussian elimination...yay!) to find the coefficients in the linear combination. But if we have an orthogonal basis, it's much easier! 
 
 >**Theorem:** If $\large \lbrace \vec{v_1},\vec{v_2},\dots,\vec{v_m}\rbrace$ is an orthogonal basis for $\large W$, then any $\large \vec{u}\in W$ can be written $\large \vec{u} = c_1\vec{v_1}+c_2\vec{v_2}+\dots+\c_m\vec{v_m}$ where the coefficients are:
->$$\large c_j = \frac{\vec{u}\cdot\vec{v_j}}{\vec{v_j}\cdot\vec{v_j}}$.
+>$$\large c_j = \frac{\vec{u}\cdot\vec{v_j}}{\vec{v_j}\cdot\vec{v_j}}$$
 
 
 
