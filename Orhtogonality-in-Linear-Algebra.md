@@ -17,7 +17,7 @@ As an example, let $\large W$ be a plane in $\large \mathbb{R}^3$ (we've seen th
 <img src="https://github.com/user-attachments/assets/7b543478-0e02-497e-86f9-b0317d67a5f9" alt="ortho subspace" width="400">
 </div>
 
-There is a single basis vector orthogonal to the plane. The subspace is the set of all linear combinations of that basis vector. In other words, $\large W^T$ is a line in $\large\mathbb{R}^3$.
+There is a single basis vector orthogonal to the plane (the blue vector). The subspace is the set of all linear combinations of that basis vector. In other words, $\large W^T$ is a line in $\large\mathbb{R}^3$ (the red line).
 
 ## The Four Subspace Theorem
 
