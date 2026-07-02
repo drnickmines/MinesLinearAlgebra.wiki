@@ -117,8 +117,12 @@ We can repeat all of the above with *unit* vectors (vectors of length one, $\lar
 $$\large c_j = \vec{u}\cdot\vec{v_j}$$
 
 >[!NOTE]
->An orthonormal basis is the best kind of basis!
+>An orthonormal basis is the best kind of basis. But there is a conservation of misery principle at work here: it's easier to use an orthonormal bais, but it's harder to get one!
 
 # Orthogonal Projections
+
+## Projection within $\large \mathbb{R}^n$
+
+## Projection onto a Subspace $\large W$
 
 # Section Outcomes
