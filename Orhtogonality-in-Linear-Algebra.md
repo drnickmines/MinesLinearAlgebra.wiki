@@ -1,0 +1,30 @@
+The final piece in our theoretical module deals with orthogonality. Orthogonal vectors are our preferred vectors for most uses, so we need to look more closely at them. Everything in here is about orthogonality and how we can get it or use it. It's not just a random list of facts about orthogonality, though. The ideas hopefully build on each other in a logical way.
+
+As a reminder, our key fact about orthogonality is:
+
+>Two vectors are orthogonal if their dot product is 0.
+
+# Orthogonal Subspaces
+
+We'll start with a definition:
+
+>**Definition:** Let $\large W# be a subspace of $\large \mathbb{R}^n$. The set of all vectors orthogonal to $\large W$ is called the *orthogonal complement of $\large W$*, and we write $\large W^T$. 
+
+As an example, let $\large W$ be a plane in $\large \mathbb{R}^3$ (we've seen that a plane is a subspace of $\large \mathbb{R}^3$). What is $\large W^T$? What vectors are orthogonal to the plane? The image reminds us that there is a single direction perpendicular to a plane:
+
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/7b543478-0e02-497e-86f9-b0317d67a5f9" alt="ortho subspace" width="400">
+</div>
+
+There is a single basis vector orthogonal to the plane. The subspace is the set of all linear combinations of that basis vector. In other words, $\large W^T$ is a line in $\large\mathbb{R}^3$.
+
+## The Four Subspace Theorem
+
+# Orthogonal Vectors
+
+# Orthogonal Projections
+
+# Gram Schmidt
+
+# Section Outcomes
