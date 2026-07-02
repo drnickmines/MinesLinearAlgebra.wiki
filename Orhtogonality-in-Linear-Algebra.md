@@ -19,6 +19,10 @@ As an example, let $\large W$ be a plane in $\large \mathbb{R}^3$ (we've seen th
 
 There is a single basis vector orthogonal to the plane (the blue vector). The subspace is the set of all linear combinations of that basis vector. In other words, $\large W^\perp$ is a line in $\large\mathbb{R}^3$ (the red line).
 
+## $\large W$ and $\large W^\perp$ breakdown
+
+Here's a neat result with orthogonal subspaces. Suppose we have a subspace $\large W$ of $\large \mathbb{R}^n$. Every vector $\large \vec{v}\in \mathbb{R}^n$ is the sum of a vector $\large \hat{v}\in W$ and a vector $\large \vec{z}\in W^\perp$.
+
 >[!NOTE]
 >The intuition here is that a vector space can be broken up into two independent or separate subpaces, $\large W$ and $\large W^\perp$. In data, this breaks the data into two uncorrelated bunches, two nonoverlapping sets of information. 
 
@@ -82,10 +86,39 @@ Now, in general if we want to write a given vector as a linear combination of ba
 
 >$$\large c_j = \frac{\vec{u}\cdot\vec{v_j}}{\vec{v_j}\cdot\vec{v_j}}$$
 
+>[!NOTE]
+>The proof of this theorem mirrors the proof in the video above. Just start with $\large \vec{u} = c_1\vec{v_1}+c_2\vec{v_2}+\dots+c_m\vec{v_m}$, take the dot product of $\large \vec{v_j}$ with both sides of the equation, and solve for $\large c_j$.
 
+Here's an example of how to use the theorem. We found earlier that the set:
+
+$$\large \vec{v_1}=\begin{bmatrix}
+3 \\
+1\\
+1\\
+\end{bmatrix}, \vec{v_2}=\begin{bmatrix}
+-1 \\
+2\\
+1\\
+\end{bmatrix}, \vec{v_3}=\begin{bmatrix}
+-1/2 \\
+-2\\
+7/2\\
+\end{bmatrix}
+$$
+
+is an orthogonal set in $\large \mathbb{R}^3$. Since it's orthogonal, it's linearly independent. A linearly independent set of 3 vectors in $\large \mathbb{R}^3$ is necessarily a basis for $\large \mathbb{R}^3$. So we have an orthogonal basis. Write the vector $\large \left<6,1,-8\right>$ as a linear combination of these basis vectors. The solution is in the video:
+
+VIDEO
+
+# Orthonormal
+
+We can repeat all of the above with *unit* vectors (vectors of length one, $\large ||\vec{v}||=1$), and we get definitions for *orthonormal set* and *orthonornal basis*. If we have an orthonormal basis the formula for coefficients in a linear combination of basis vectors is even simpler. Since $\large \vec{v_j}\cdot\vec{v_j}=||\vec{v_j}||^2=1$, we get 
+
+$$\large c_j = \vec{u}\cdot\vec{v_j}$$
+
+>[!NOTE]
+>An orthonormal basis is the best kind of basis!
 
 # Orthogonal Projections
-
-# Gram Schmidt
 
 # Section Outcomes
