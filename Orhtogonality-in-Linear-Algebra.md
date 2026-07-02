@@ -27,7 +27,7 @@ There is a single basis vector orthogonal to the plane (the blue vector). The su
 There is a theorem that we will use in optimization problems in our next module:
 
 >**Theorem:** Let $\large A$ be an $\large m\times n$ matrix. Then 
-> $\large \left \text{Row}(A)\right)^\perp=\text{Null}(A)$ and $\large \left \text{Row}(A)\right)^\perp=\text{Null}(A^T)$.
+> $\large \left( \text{Row}(A)\right)^\perp=\text{Null}(A)$ and $\large \left( \text{Row}(A)\right)^\perp=\text{Null}(A^T)$.
 
 # Orthogonal Vectors
 
