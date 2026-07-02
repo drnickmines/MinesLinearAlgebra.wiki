@@ -24,7 +24,7 @@ There is a single basis vector orthogonal to the plane (the blue vector). The su
 Here's a neat result with orthogonal subspaces. Suppose we have a subspace $\large W$ of $\large \mathbb{R}^n$. Every vector $\large \vec{x}\in \mathbb{R}^n$ is the sum of a vector $\large \hat{x}\in W$ and a vector $\large \vec{z}\in W^\perp$. That is $\large \vec{x}=\hat{x}+\vec{z}$.
 
 >[!NOTE]
->The intuition here is that a vector space can be broken up into two independent or separate subpaces, $\large W$ and $\large W^\perp$. In data, this breaks the data into two uncorrelated bunches, two nonoverlapping sets of information. 
+>The intuition here is that a vector space can be broken up into two independent or separate subpaces, $\large W$ and $\large W^\perp$. In data, this breaks the data into two uncorrelated bunches, two nonoverlapping sets of information. In the theorem $\large \hat{x}$ is the part of $\large \vec{x}$ in our subspace, and the part *not* in our subspace, $\large \vec{z}$, is completely orthogonal to the part in our subspace.
 
 ## The Four Subspace Theorem
 
