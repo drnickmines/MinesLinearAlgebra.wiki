@@ -29,7 +29,59 @@ There is a theorem that we will use in optimization problems in our next module:
 >**Theorem:** Let $\large A$ be an $\large m\times n$ matrix. Then 
 > $\large \left( \text{Row}(A)\right)^\perp=\text{Null}(A)$ and $\large \left( \text{Col}(A)\right)^\perp=\text{Null}(A^T)$.
 
-# Orthogonal Vectors
+At first glance, this looks like the kind of thing you'd need to think hard about to understand. It's not that bad though. For the first statement, let's remember that $\large \text{Null}(A)$ is made up of solutions of $\large A\vec{x}=\vec{0}$, and $\large A\vec{x}$ is just a bunch of dot products between the rows of $\large A$ and $\large \vec{x}$. So, yeah, the rows (and linear combinations of the rows) of $\large A$ are orthogonal to anything in $\large \text{Null}(A)$.
+
+The second statement is just the first statement applied to the matrix $\large A^T$ (since the rows of $\large A$ are the columns of $\large A^T$). 
+
+>[!NOTE]
+>Here's how we think of this theorem: we have an $\large m\times n$ matrix $\large A$. If we look at the product $\large A\vec{x}$ for any $\large \vec{x} \in \mathbb{R}^n$, we can think of part of $\vec{x}$ getting sent by $\large A$ to zero and another, orthogonal part getting sent to something nonzero. 
+
+# Orthogonal Sets of Vectors
+
+For reasons we will see throughout the rest of the class, orthogonal vectors are the best vectors to work with! 
+
+>**Definition:** A set of vectors $\large \vec{v_1},\vec{v_2},\dots,\vec{v_m}$ in $\large \mathbb{R}^n$ is an *orthogonal set of vectors* if each pair of vectos is orthogonal (if $\large \vec{v_i}\cdot\vec{v_j0$ for all $\large i\ne j$).
+
+Example: Show that the following is an orthogonal set of vectors:
+
+$$\large \vec{v_1}=\begin{bmatrix}
+3 \\
+1\\
+1\\
+\end{bmatrix}, $\vec{v_2}=\begin{bmatrix}
+-1 \\
+2\\
+1\\
+\end{bmatrix}, $\vec{v_3}=\begin{bmatrix}
+-1/2 \\
+-2\\
+7/2\\
+\end{bmatrix}
+$$
+
+We'll see in the video that these do make up an orthogonal set.
+
+VIDEO
+
+Now, a theorem that illustrates why we care about orthogonal sets of vectors:
+
+>**Theorem: An orthogonal set of nonzero vectors is linearly independent.**
+
+The proof is short and is a good example of how these types of arguments are made. Please watch it in the video:
+
+VIDEO
+
+>[!NOTE]
+>One consequence of the theorem is that a set of orthogonal vectors necessarily form a basis for whatever subspace they span!
+
+>**Definition:** An *orthogonal basis* for a subspace is a basis that is also an orthogonal set.
+
+Now, in general if we want to write a given vector as a linear combination of basis vectors, we need to solve a system of linear equations (Gaussian elimination...yay!) to find the coefficients in the linear combination. But if we have an orthogonal basis, it's much easier! 
+
+>**Theorem:** If $\large \lbrace \vec{v_1},\vec{v_2},\dots,\vec{v_m}\rbrace$ is an orthogonal basis for $\large W$, then any $\large \vec{u}\in W$ can be written $\large \vec{u} = c_1\vec{v_1}+c_2\vec{v_2}+\dots+\c_m\vec{v_m}$ where the coefficients are:
+>$$\large c_j = \frac{\vec{u}\cdot\vec{v_j}}{\vec{v_j}\cdot\vec{v_j}}$.
+
+
 
 # Orthogonal Projections
 
