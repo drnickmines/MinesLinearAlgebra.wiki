@@ -171,3 +171,10 @@ The image below shows the plane and vectors in this particular example:
 IMAGE
 
 # Section Outcomes
+
+I can:
+* Recall and use the definitions of orthogonal set, orthogonal basis, orthogonal subspace, and orthogonal projection.
+* Recognize an othogonal/orthonormal set of vectors.
+* Recall and use theorems related to orthogonal/orthonormal sets/bases.
+* Write a vector as a linear combination of an orthogonal/orthonormal basis.
+* Find the orthogonal projection of a vector onto a subspace.
