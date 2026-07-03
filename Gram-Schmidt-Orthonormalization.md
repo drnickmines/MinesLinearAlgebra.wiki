@@ -35,6 +35,6 @@ We start by defining a vector and a small subspace: $\large \vec{v_1}=\vec{x_1}$
 
 Next, we need something orthogonal to $\large \vec{v_1}$. In our last lecture, we saw that we can write $\large \vec{x_2}=\hat{x_2}+\vec{v_2}$, where $\large\hat{x_2}\in W_1$ and $\large \vec{v_2} \in W_1^\perp$. This $\large \vec{v_2}$ is just what we want: it's orthogonal to $\large \vec{v_1}$ since it's in $\large W_1^\perp$, and it's still in our big space $\large W$. The formula for $\large \vec{v_2}$ is:
 
-$$\large \vec{v_2}=\vec{x_2}-\text{proj}_{W_1}\vec{x_2}=\vec{x_2_-\frac{\vec{x_2}\cdot\vec{v_1}}{\lVert \vec{v_1} \rVert ^2}$$
+$$\large \vec{v_2}=\vec{x_2}-\text{proj}_{W_1}\vec{x_2}=\vec{x_2}-\frac{\vec{x_2}\cdot\vec{v_1}}{\lVert \vec{v_1} \rVert ^2}$$
 
 # Gram Schmidt in General
