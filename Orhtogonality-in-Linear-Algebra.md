@@ -44,7 +44,7 @@ The second statement is just the first statement applied to the matrix $\large A
 
 For reasons we will see throughout the rest of the class, orthogonal vectors are the best vectors to work with! 
 
->**Definition:** A set of vectors $\large \vec{v_1},\vec{v_2},\dots,\vec{v_m}$ in $\large \mathbb{R}^n$ is an *orthogonal set of vectors* if each pair of vectos is orthogonal (if $\large \vec{v_i}\cdot\vec{v_j}$ for all $\large i\ne j$).
+>**Definition:** A set of vectors $\large \vec{v_1},\vec{v_2},\dots,\vec{v_m}$ in $\large \mathbb{R}^n$ is an *orthogonal set of vectors* if each pair of vectos is orthogonal (if $\large \vec{v_i}\cdot\vec{v_j}=0$ for all $\large i\ne j$).
 
 Example: Show that the following is an orthogonal set of vectors:
 
