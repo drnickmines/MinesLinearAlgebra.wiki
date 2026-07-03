@@ -7,7 +7,7 @@ What we did not see is any explanation of how we can construct an orthogonal bas
 
 The key idea of Gram-Schmidt orthogonalization is from the previous lecture: given a vector $\vec{u}$ and a subspace $W$, we break $\vec{u}$ into a sum of vectors: 
 
-$$\vec{u}=\hat{u}+\vec{z}\quad \text{ where } \quad \hat{u}\in W \text{ and } \vec{z}\in W^\perp$$
+$$\large {\vec{u}=\hat{u}+\vec{z}\quad \text{ where } \quad \hat{u}\in W \text{ and } \vec{z}\in W^\perp}$$
 
 
 
@@ -19,63 +19,63 @@ We will illustrate this algorithm first with an example, and then we will genera
 
 We start with a set of linearly independent vectors:
 
-$$\vec{x_1}=\begin{bmatrix} 1\\ 1\\ 1\\ 1\\ \end{bmatrix}, \vec{x_2}=\begin{bmatrix} 0\\ 1\\ 1\\ 1\\ \end{bmatrix}, \vec{x_3}=\begin{bmatrix} 0\\ 0\\ 1\\ 1\\ \end{bmatrix}$$ 
+$$\large {\vec{x_1}=\begin{bmatrix} 1\\ 1\\ 1\\ 1\\ \end{bmatrix}, \vec{x_2}=\begin{bmatrix} 0\\ 1\\ 1\\ 1\\ \end{bmatrix}, \vec{x_3}=\begin{bmatrix} 0\\ 0\\ 1\\ 1\\ \end{bmatrix}}$$ 
 
-This set is linearly independent, so it is a basis for $W=\text{Span}\{\vec{x_1},\vec{x_2},\vec{x_3}\}$. But it is not an orthogonal basis. We'll use it in the Gram-Schmidt process to get an orthogonal basis for $W$. The steps are as follows, with an explanation after each step.
+This set is linearly independent, so it is a basis for $\large {W=\text{Span}\{\vec{x_1},\vec{x_2},\vec{x_3}\}}$. But it is not an orthogonal basis. We'll use it in the Gram-Schmidt process to get an orthogonal basis for $\large {W}$. The steps are as follows, with an explanation after each step.
 
-1. $$\vec{v_1}=\vec{x_1}, \quad W_1 = \text{Span}\{\vec{v_1}\}$$ 
+1. $$\large {\vec{v_1}=\vec{x_1}, \quad W_1 = \text{Span}\{\vec{v_1}\}}$$ 
 
->We are building a set of vectors, and we have to start somewhere. This just gets us started. Note that $W_1$ is a subspace of $W$. 
+>We are building a set of vectors, and we have to start somewhere. This just gets us started. Note that $\large {W_1}$ is a subspace of $\large {W}$. 
 
-2. $$\vec{v_2}=\vec{x_2}-\text{proj}_{W_1}\vec{x_2}=\vec{x_2}-\frac{\vec{x_2}\cdot\vec{v_1}}{\lVert \vec{v_1} \rVert ^2}\vec{v_1}, \quad W_2=\text{Span}\{\vec{v_1},\vec{v_2}\}$$ 
-
-This yields:
-
-$$\vec{v_2}=\begin{bmatrix} 0\\ 1\\ 1\\ 1\\ \end{bmatrix}-\frac{3}{4}\begin{bmatrix} 1\\ 1\\ 1\\ 1\\ \end{bmatrix}=\begin{bmatrix} -3/4\\ 1/4\\ 1/4\\ 1/4\\ \end{bmatrix}$$
-
->What have we done? We have removed the portion of $\vec{x_2}$ that lies in $W_1$, leaving only a vector orthogonal to $W_1$ (and therefore, orthogonal to $\vec{v_1}$). We now have two orthogonal vectors in $\vec{v_1}$ and $\vec{v_2}$, and we defined a subspace that includes both of them. Go ahead and double-check that $\vec{v_1}$ and $\vec{v_2}$ are orthogonal!
-
-3. **(Optional Step)** We re-scale $\vec{v_2}$. 
-
-$$\vec{v_2}\Rightarrow\begin{bmatrix} -3\\ 1\\ 1\\ 1\\ \end{bmatrix}$$
-
->We can scale $\vec{v_2}$, and it will still be orthogonal to $\vec{v_1}$. Since we're doing this by hand, we'll scale it to get rid of the fractions (when we have a computer do this, we don't scale it since computers don't dislike fractions like we do).
-
-4. $$\vec{v_3}=\vec{x_3}-\text{proj}_{W_2}\vec{x_3}=\vec{x_3}-\left(\frac{\vec{x_3}\cdot\vec{v_1}}{\lVert \vec{v_1} \rVert ^2}\vec{v_1}+\frac{\vec{x_3}\cdot\vec{v_2}}{\lVert \vec{v_2} \rVert ^2}\vec{v_2}\right)$$
+2. $$\large {\vec{v_2}=\vec{x_2}-\text{proj}_{W_1}\vec{x_2}=\vec{x_2}-\frac{\vec{x_2}\cdot\vec{v_1}}{\lVert \vec{v_1} \rVert ^2}\vec{v_1}, \quad W_2=\text{Span}\{\vec{v_1},\vec{v_2}\}}$$ 
 
 This yields:
 
-$$\vec{v_3}=\begin{bmatrix} 0\\ 0\\ 1\\ 1\\ \end{bmatrix}-\frac{2}{4}\begin{bmatrix} 1\\ 1\\ 1\\ 1\\ \end{bmatrix}-\frac{2}{12}\begin{bmatrix} -3\\ 1\\ 1\\ 1\\ \end{bmatrix} =\begin{bmatrix} 0\\ -2/3\\ 1/3\\ 1/3\\ \end{bmatrix}$$
+$$\large {\vec{v_2}=\begin{bmatrix} 0\\ 1\\ 1\\ 1\\ \end{bmatrix}-\frac{3}{4}\begin{bmatrix} 1\\ 1\\ 1\\ 1\\ \end{bmatrix}=\begin{bmatrix} -3/4\\ 1/4\\ 1/4\\ 1/4\\ \end{bmatrix}}$$
 
->We followed our pattern and removed the part of $\vec{x_3}$ that is aligned with $\vec{v_1}$ and $\vec{v_2}$, leaving a new vector $\vec{v_3}$ that is orthogonal to both. 
+>What have we done? We have removed the portion of $\large {\vec{x_2}}$ that lies in $\large {W_1}$, leaving only a vector orthogonal to $\large {W_1}$ (and therefore, orthogonal to $\large {\vec{v_1}}$). We now have two orthogonal vectors in $\large {\vec{v_1}}$ and $\large {\vec{v_2}}$, and we defined a subspace that includes both of them. Go ahead and double-check that $\large {\vec{v_1}}$ and $\large {\vec{v_2}}$ are orthogonal!
 
-We now have three orthogonal (and, therefore, linearly independent) vectors in a 3-dimensional subspace, so this set $\{\vec{v_1},\vec{v_2},\vec{v_3}\}$ is an orthogonal basis for $W$.
+3. **(Optional Step)** We re-scale $\large {\vec{v_2}}$. 
+
+$$\large {\vec{v_2}\Rightarrow\begin{bmatrix} -3\\ 1\\ 1\\ 1\\ \end{bmatrix}}$$
+
+>We can scale $\large {\vec{v_2}}$, and it will still be orthogonal to $\large {\vec{v_1}}$. Since we're doing this by hand, we'll scale it to get rid of the fractions (when we have a computer do this, we don't scale it since computers don't dislike fractions like we do).
+
+4. $$\large {\vec{v_3}=\vec{x_3}-\text{proj}_{W_2}\vec{x_3}=\vec{x_3}-\left(\frac{\vec{x_3}\cdot\vec{v_1}}{\lVert \vec{v_1} \rVert ^2}\vec{v_1}+\frac{\vec{x_3}\cdot\vec{v_2}}{\lVert \vec{v_2} \rVert ^2}\vec{v_2}\right)}$$
+
+This yields:
+
+$$\large {\vec{v_3}=\begin{bmatrix} 0\\ 0\\ 1\\ 1\\ \end{bmatrix}-\frac{2}{4}\begin{bmatrix} 1\\ 1\\ 1\\ 1\\ \end{bmatrix}-\frac{2}{12}\begin{bmatrix} -3\\ 1\\ 1\\ 1\\ \end{bmatrix} =\begin{bmatrix} 0\\ -2/3\\ 1/3\\ 1/3\\ \end{bmatrix}}$$
+
+>We followed our pattern and removed the part of $\large {\vec{x_3}}$ that is aligned with $\large {\vec{v_1}}$ and $\large {\vec{v_2}}$, leaving a new vector $\large {\vec{v_3}}$ that is orthogonal to both. 
+
+We now have three orthogonal (and, therefore, linearly independent) vectors in a 3-dimensional subspace, so this set $\large {\{\vec{v_1},\vec{v_2},\vec{v_3}\}}$ is an orthogonal basis for $\large {W}$.
 
 # Gram-Schmidt in General
 
 The general algorithm follows the pattern established in the example. At each step, we remove from our target vector any part aligned with the vectors in our growing basis, leaving something completely orthogonal to what we've built so far.
 
-We start with a subspace and a set of linearly independent vectors: $W=\text{Span}\{\vec{x_1},\vec{x_2},\dots,\vec{x_m}\}$.
+We start with a subspace and a set of linearly independent vectors: $\large {W=\text{Span}\{\vec{x_1},\vec{x_2},\dots,\vec{x_m}\}}$.
 
-* Define $\vec{v_1}$ and $W_1$ to get started:
+* Define $\large {\vec{v_1}}$ and $\large {W_1}$ to get started:
 
-$$\vec{v_1}=\vec{x_1}, \quad W_1=\text{Span}\{\vec{v_1}\}$$
+$$\large {\vec{v_1}=\vec{x_1}, \quad W_1=\text{Span}\{\vec{v_1}\}}$$
 
-* Subtract from $\vec{x_2}$ the component that is in $W_1$, leaving a vector $\vec{v_2}$ that is orthogonal to $W_1$:
+* Subtract from $\large {\vec{x_2}}$ the component that is in $\large {W_1}$, leaving a vector $\large {\vec{v_2}}$ that is orthogonal to $\large {W_1}$:
 
-$$\vec{v_2}=\vec{x_2}-\text{proj}_{W_1}\vec{x_2}=\vec{x_2}-\frac{\vec{x_2}\cdot\vec{v_1}}{\lVert \vec{v_1} \rVert ^2}\vec{v_1}, \quad W_2=\text{Span}\{\vec{v_1},\vec{v_2}\}$$
+$$\large {\vec{v_2}=\vec{x_2}-\text{proj}_{W_1}\vec{x_2}=\vec{x_2}-\frac{\vec{x_2}\cdot\vec{v_1}}{\lVert \vec{v_1} \rVert ^2}\vec{v_1}, \quad W_2=\text{Span}\{\vec{v_1},\vec{v_2}\}}$$
 
-* Subtract from $\vec{x_3}$ the component that is in $W_2$, leaving a vector $\vec{v_3}$ that is orthogonal to everything in $W_2$:
+* Subtract from $\large {\vec{x_3}}$ the component that is in $\large {W_2}$, leaving a vector $\large {\vec{v_3}}$ that is orthogonal to everything in $\large {W_2}$:
 
-$$\vec{v_3}=\vec{x_3}-\text{proj}_{W_2}\vec{x_3}=\vec{x_3}-\frac{\vec{x_3}\cdot\vec{v_1}}{\lVert \vec{v_1} \rVert ^2}\vec{v_1}-\frac{\vec{x_3}\cdot\vec{v_2}}{\lVert \vec{v_2} \rVert ^2}\vec{v_2}, \quad W_3=\text{Span}\{\vec{v_1},\vec{v_2},\vec{v_3}\}$$
+$$\large {\vec{v_3}=\vec{x_3}-\text{proj}_{W_2}\vec{x_3}=\vec{x_3}-\frac{\vec{x_3}\cdot\vec{v_1}}{\lVert \vec{v_1} \rVert ^2}\vec{v_1}-\frac{\vec{x_3}\cdot\vec{v_2}}{\lVert \vec{v_2} \rVert ^2}\vec{v_2}, \quad W_3=\text{Span}\{\vec{v_1},\vec{v_2},\vec{v_3}\}}$$
 
-$$\vdots$$
+$$\large \vdots$$
 
-* Subtract from $\vec{x_m}$ the component that is in $W_{m-1}$, leaving a final vector $\vec{v_m}$ that is orthogonal to everything in $W_{m-1}$:
+* Subtract from $\large {\vec{x_m}}$ the component that is in $\large {W_{m-1}}$, leaving a final vector $\large {\vec{v_m}}$ that is orthogonal to everything in $\large {W_{m-1}}$:
 
-$$\vec{v}_{m}=\vec{x}_{m}-\text{proj}_{W_{m-1}}\vec{x}_{m}=\vec{x}_{m}-\frac{\vec{x}_{m}\cdot\vec{v}_{1}}{\|\vec{v}_{1}\|^2}\vec{v}_{1}-\dots-\frac{\vec{x}_{m}\cdot\vec{v}_{m-1}}{\|\vec{v}_{m-1}\|^2}\vec{v}_{m-1}$$
+$$\large {\vec{v}_{m}=\vec{x}_{m}-\text{proj}_{W_{m-1}}\vec{x}_{m}=\vec{x}_{m}-\frac{\vec{x}_{m}\cdot\vec{v}_{1}}{\|\vec{v}_{1}\|^2}\vec{v}_{1}-\dots-\frac{\vec{x}_{m}\cdot\vec{v}_{m-1}}{\|\vec{v}_{m-1}\|^2}\vec{v}_{m-1}}$$
 
-At the end of this process, we have an orthogonal basis $\{\vec{v}_1,\vec{v}_2,\dots,\vec{v}_m\}$ of $W$.
+At the end of this process, we have an orthogonal basis $\large {\{\vec{v}_1,\vec{v}_2,\dots,\vec{v}_m\}}$ of $\large {W}$.
 
 >[!NOTE]
 >This is a process that requires immense care and patience if we are doing it by hand. As you can imagine, only students do this by hand on HWs and tests! In practice, this is handled via computers. We will implement this in Python on an upcoming HW assignment.
@@ -84,12 +84,19 @@ At the end of this process, we have an orthogonal basis $\{\vec{v}_1,\vec{v}_2,\
 
 If we need an *orthonormal* basis instead of just an *orthogonal* basis, we simply normalize each vector at the end of the process by dividing each vector by its length:
 
-$$\vec{u}_{i} = \frac{\vec{v}_{i}}{\|\vec{v}_{i}\|}$$
+$$\large {\vec{u}_{i} = \frac{\vec{v}_{i}}{\|\vec{v}_{i}\|}}$$
 
 # Section Outcomes
 
 I can:
 * Use the Gram-Schmidt algorithm to generate an orthogonal/orthonormal basis.
+
+
+
+
+
+
+
 
 In the previous lecture, we saw a few reasons why we would like to work with orthogonal bases:
 
