@@ -39,7 +39,9 @@ This set is linearly independent, so it is a basis for $\large W=\text{Span}\lbr
 
 >We are building a set of vectors, and we have to start somewhere. This just gets us started. Note that $\large W_1$ is a subspace of $\large W$. 
 
-2. Define $\large \vec{v_2}=\vec{x_2}-\text{proj}_{W_1}\vec{x_2}=\vec{x_2}-\frac{\vec{x_2}\cdot\vec{v_1}}{\lVert \vec{v_1} \rVert ^2}$ and $\large W_2=\text{Span}\lbrace \vec{v_1},\vec{v_2} \rbrace$. This is:
+2. $$\large \vec{v_2}=\vec{x_2}-\text{proj}_{W_1}\vec{x_2}=\vec{x_2}-\frac{\vec{x_2}\cdot\vec{v_1}}{\lVert \vec{v_1} \rVert ^2}, \large W_2=\text{Span}\lbrace \vec{v_1},\vec{v_2} \rbrace$$ 
+
+This is:
 
 $$\large \vec{v_2}=\begin{bmatrix}
 0\\
@@ -73,7 +75,9 @@ $$
 
 >We can scale $\large \vec{v_2}$, and it will still be orthogonal to $\large \vec{v_1}$. Since we're doing this by hand, we'll scale it to get rid of the fractions (when we have the computer do this, we don't scale it since the computer doesn't dislike fractions like we do).
 
-4. Define $\large \vec{v_3}=\vec{x_3}-\text{proj}_{W_2}\vec{x_3}=\vec{x_2}-\left(\frac{\vec{x_3}\cdot\vec{v_1}}{\lVert \vec{v_1} \rVert ^2}\vec{v_1}+\frac{\vec{x_3}\cdot\vec{v_2}}{\lVert \vec{v_2} \rVert ^2}\vec{v_2}\right)$. This is:
+4. $$\large \vec{v_3}=\vec{x_3}-\text{proj}_{W_2}\vec{x_3}=\vec{x_2}-\left(\frac{\vec{x_3}\cdot\vec{v_1}}{\lVert \vec{v_1} \rVert ^2}\vec{v_1}+\frac{\vec{x_3}\cdot\vec{v_2}}{\lVert \vec{v_2} \rVert ^2}\vec{v_2}\right)$$
+
+This is:
 
 $$\large \vec{v_3}=\begin{bmatrix}
 0\\
@@ -109,7 +113,8 @@ The general algorithm follows the pattern established in the example. At each st
 
 We start with a subspace and a set of lineaerly independent vectors: $\large W=\text{Span}\lbrace \vec{x_1},\vec{x_2},\dots,\vec{v_m}\rbrace$.
 
-1. $\large \vec{v_1}=\vec{x_1}, $\large W=\text{Span}\lbrace \vec{v_1}\rbrace $
+1. $$\large \vec{v_1}=\vec{x_1}, \large W=\text{Span}\lbrace \vec{v_1}\rbrace $$
+
 2. $\large \vec{v_2}=\vec{x_2}-\text{proj}_{W_1}\vec{x_2}=\vec{x_2}-\frac{\vec{x_2}\cdot\vec{v_1}}{\lVert \vec{v_1} \rVert ^2}$ and $\large W_2=\text{Span}\lbrace \vec{v_1},\vec{v_2} \rbrace$.
 3. $\large \vec{v_3}=\vec{x_3}-\text{proj}_{W_2}\vec{x_3}=\vec{x_2}-\frac{\vec{x_3}\cdot\vec{v_1}}{\lVert \vec{v_1} \rVert ^2}\vec{v_1}-\frac{\vec{x_3}\cdot\vec{v_2}}{\lVert \vec{v_2} \rVert ^2}\vec{v_2}.\rbrace$, $\large W_3=\text{Span}\lbrace \vec{v_1},\vec{v_2},\vec{v_3} \rbrace$
 
