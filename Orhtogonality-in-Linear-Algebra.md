@@ -112,7 +112,7 @@ VIDEO
 
 # Orthonormal
 
-We can repeat all of the above with *unit* vectors (vectors of length one, $\large ||\vec{v}||=1$), and we get definitions for *orthonormal set* and *orthonornal basis*. If we have an orthonormal basis the formula for coefficients in a linear combination of basis vectors is even simpler. Since $\large \vec{v_j}\cdot\vec{v_j}=||\vec{v_j}||^2=1$, we get 
+We can repeat all of the above with *unit* vectors (vectors of length one, $\large \lVert\vec{v}\rVert=1$), and we get definitions for *orthonormal set* and *orthonornal basis*. If we have an orthonormal basis the formula for coefficients in a linear combination of basis vectors is even simpler. Since $\large \vec{v_j}\cdot\vec{v_j}=\lVert\vec{v_j}\rVert^2=1$, we get 
 
 $$\large c_j = \vec{u}\cdot\vec{v_j}$$
 
