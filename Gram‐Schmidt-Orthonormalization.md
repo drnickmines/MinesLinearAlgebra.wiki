@@ -35,7 +35,7 @@ $$
 
 This set is linearly independent, so it is a basis for $\large W=\text{Span}\lbrace \vec{x_1},\vec{x_2},\vec{x_3} \rbrace$. But it is not an orthogonal basis. We'll use it in the Gram-Schmidt process to get an orthogonal basis for $\large W$. The steps are as follows, with an explanation after each step.
 
-1. Define $\large \vec{v_1}=\vec{x_1}$ and $\large W_1 = \text{Span}\lbrace \vec{v_1} \rbrace$. 
+1. $$\large \vec{v_1}=\vec{x_1}, \large W_1 = \text{Span}\lbrace \vec{v_1} \rbrace$$ 
 
 >We are building a set of vectors, and we have to start somewhere. This just gets us started. Note that $\large W_1$ is a subspace of $\large W$. 
 
