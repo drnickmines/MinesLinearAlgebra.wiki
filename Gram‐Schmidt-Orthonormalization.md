@@ -113,18 +113,20 @@ The general algorithm follows the pattern established in the example. At each st
 
 We start with a subspace and a set of lineaerly independent vectors: $\large W=\text{Span}\lbrace \vec{x_1},\vec{x_2},\dots,\vec{v_m}\rbrace$.
 
-* $$\large\displaystyle \vec{v_1}=\vec{x_1}, \quad \large W=\text{Span}\lbrace \vec{v_1}\rbrace $$
+* Define $\large \vecv{v_1}$ and $\large W_1$ to get started:
 
-* $$\large\displaystyle \vec{v_2}=\vec{x_2}-\text{proj}_{W_1}\vec{x_2}=\vec{x_2}-\frac{\vec{x_2}\cdot\vec{v_1}}{\lVert \vec{v_1} \rVert ^2}\vec{v_1}, \quad W_2=\text{Span}\lbrace \vec{v_1},\vec{v_2} \rbrace $$
+$$\large\displaystyle \vec{v_1}=\vec{x_1}, \quad \large W=\text{Span}\lbrace \vec{v_1}\rbrace $$
 
-* $$\large\displaystyle \vec{v_3}=\vec{x_3}-\text{proj}_{W_2}\vec{x_3}=\vec{x_3}-\frac{\vec{x_3}\cdot\vec{v_1}}{\lVert \vec{v_1} \rVert ^2}\vec{v_1}-\frac{\vec{x_3}\cdot\vec{v_2}}{\lVert \vec{v_2} \rVert ^2}\vec{v_2}, \quad W_3=\text{Span}\lbrace \vec{v_1},\vec{v_2},\vec{v_3} \rbrace $$
+* Subtract off of $\large \vec{x_2}$ the component that is in $\large W_1$, leaving a $\large \vec{v_2}$ that is orthogonal to $\large W_1$:
+
+$$\large\displaystyle \vec{v_2}=\vec{x_2}-\text{proj}_{W_1}\vec{x_2}=\vec{x_2}-\frac{\vec{x_2}\cdot\vec{v_1}}{\lVert \vec{v_1} \rVert ^2}\vec{v_1}, \quad W_2=\text{Span}\lbrace \vec{v_1},\vec{v_2} \rbrace $$
+
+* Subtract off of $\large \vec{x_3}$ the component that is in $\large W_2$, leaving a $\large \vec{v_3}$ that is orthogonal to everything in $\large W_2$:
+
+$$\large\displaystyle \vec{v_3}=\vec{x_3}-\text{proj}_{W_2}\vec{x_3}=\vec{x_3}-\frac{\vec{x_3}\cdot\vec{v_1}}{\lVert \vec{v_1} \rVert ^2}\vec{v_1}-\frac{\vec{x_3}\cdot\vec{v_2}}{\lVert \vec{v_2} \rVert ^2}\vec{v_2}, \quad W_3=\text{Span}\lbrace \vec{v_1},\vec{v_2},\vec{v_3} \rbrace $$
 
 $$\vdots$$
 
-$$\vec{v}_{m}=\vec{x}_{m}-\frac{\vec{x}_{m}\cdot\vec{v}_{1}}{\|\vec{v}_{1}\|^2}\vec{v}_{1}-\dots-\frac{\vec{x}_{m}\cdot\vec{v}_{m-1}}{\|\vec{v}_{m-1}\|^2}\vec{v}_{m-1}$$
+* Subtract off of $\large \vec{x_m}$ the component that is in $\large W_{m-1}$, leaving a $\large \vec{v_m}$ that is orthogonal to everything in $\large W_{m-1}$:
 
-* General Formula:
-  $$\vec{v}_m =\vec{x}_m-\frac{\vec{x}_m\cdot\vec{v}_1}{\lVert \vec{v}_1 \rVert ^2}\vec{v}_1-\dots-\frac{\vec{x}_m\cdot\vec{v}_{m-1}}{\lVert \vec{v}_{m-1} \rVert ^2}\vec{v}_{m-1}$$
-
-* $$\large\displaystyle \vec{v}_m =\vec{x}_m-\frac{\vec{x}_m\cdot\vec{v}_1}{\lVert \vec{v}_1 \rVert ^2}\vec{v}_1-\dots-\frac{\vec{x}_m\cdot\vec{v}_m}{\lVert \vec{v}_m \rVert ^2}\vec{v}_{m} $$
-
+$$\large \vec{v}_{m}=\vec{x}_{m}-\frac{\vec{x}_{m}\cdot\vec{v}_{1}}{\|\vec{v}_{1}\|^2}\vec{v}_{1}-\dots-\frac{\vec{x}_{m}\cdot\vec{v}_{m-1}}{\|\vec{v}_{m-1}\|^2}\vec{v}_{m-1}$$
