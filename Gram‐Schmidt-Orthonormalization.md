@@ -120,19 +120,19 @@ We start with a subspace and a set of linearly independent vectors: $\large W=\t
 
 $$\large\displaystyle \vec{v}_1=\vec{x}_1, \quad \large W=\text{Span}\lbrace \vec{v}_1\rbrace $$
 
-* Subtract off of $\large \vec{x_2}$ the component that is in $\large W_1$, leaving a $\large \vec{v_2}$ that is orthogonal to $\large W_1$:
+* Subtract off of $\large \vec{x}_2$ the component that is in $\large W_1$, leaving a $\large \vec{v}_2$ that is orthogonal to $\large W_1$:
 
-$$\large\displaystyle \vec{v_2}=\vec{x_2}-\text{proj}_{W_1}\vec{x_2}=\vec{x_2}-\frac{\vec{x_2}\cdot\vec{v_1}}{\lVert \vec{v_1} \rVert ^2}\vec{v_1}, \quad W_2=\text{Span}\lbrace \vec{v_1},\vec{v_2} \rbrace $$
+$$\large\displaystyle \vec{v}_2=\vec{x}_2-\text{proj}_{W_1}\vec{x}_2=\vec{x}_2-\frac{\vec{x}_2\cdot\vec{v}_1}{\lVert \vec{v}_1 \rVert ^2}\vec{v}_1, \quad W_2=\text{Span}\lbrace \vec{v}_1,\vec{v}_2 \rbrace $$
 
-* Subtract off of $\large \vec{x_3}$ the component that is in $\large W_2$, leaving a $\large \vec{v_3}$ that is orthogonal to everything in $\large W_2$:
+* Subtract off of $\large \vec{x}_3$ the component that is in $\large W_2$, leaving a $\large \vec{v}_3$ that is orthogonal to everything in $\large W_2$:
 
-$$\large\displaystyle \vec{v_3}=\vec{x_3}-\text{proj}_{W_2}\vec{x_3}=\vec{x_3}-\frac{\vec{x_3}\cdot\vec{v_1}}{\lVert \vec{v_1} \rVert ^2}\vec{v_1}-\frac{\vec{x_3}\cdot\vec{v_2}}{\lVert \vec{v_2} \rVert ^2}\vec{v_2}, \quad W_3=\text{Span}\lbrace \vec{v_1},\vec{v_2},\vec{v_3} \rbrace $$
+$$\large\displaystyle \vec{v}_3=\vec{x}_3-\text{proj}_{W_2}\vec{x}_3=\vec{x}_3-\frac{\vec{x}_3\cdot\vec{v}_1}{\lVert \vec{v}_1 \rVert ^2}\vec{v}_1-\frac{\vec{x}_3\cdot\vec{v}_2}{\lVert \vec{v}_2 \rVert ^2}\vec{v}_2, \quad W_3=\text{Span}\lbrace \vec{v}_1,\vec{v}_2,\vec{v}_3 \rbrace $$
 
 $$\vdots$$
 
-* Subtract off of $\large \vec{x_m}$ the component that is in $\large W_{m-1}$, leaving a $\large \vec{v_m}$ that is orthogonal to everything in $\large W_{m-1}$:
+* Subtract off of $\large \vec{x}_m$ the component that is in $\large W_{m-1}$, leaving a $\large \vec{v}_m$ that is orthogonal to everything in $\large W_{m-1}$:
 
-$$\large \vec{v}_{m}=\vec{x_m}-\text{proj}_{W_{m-1}}\vec{x_m}=\vec{x}_{m}-\frac{\vec{x}_{m}\cdot\vec{v}_{1}}{\|\vec{v}_{1}\|^2}\vec{v}_{1}-\dots-\frac{\vec{x}_{m}\cdot\vec{v}_{m-1}}{\|\vec{v}_{m-1}\|^2}\vec{v}_{m-1}$$
+$$\large \vec{v}_{m}=\vec{x}_m-\text{proj}_{W_{m-1}}\vec{x}_m=\vec{x}_{m}-\frac{\vec{x}_{m}\cdot\vec{v}_{1}}{\|\vec{v}_{1}\|^2}\vec{v}_{1}-\dots-\frac{\vec{x}_{m}\cdot\vec{v}_{m-1}}{\|\vec{v}_{m-1}\|^2}\vec{v}_{m-1}$$
 
 At the end of this process, we have an orthogonal basis $\large \text{Span}\lbrace \vec{v}_1,\vec{v}_2,\dots,\vec{v}_m\rbrace$ of $\large W$.
 
