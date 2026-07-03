@@ -35,11 +35,11 @@ $$
 
 This set is linearly independent, so it is a basis for $\large W=\text{Span}\lbrace \vec{x_1},\vec{x_2},\vec{x_3} \rbrace$. But it is not an orthogonal basis. We'll use it in the Gram-Schmidt process to get an orthogonal basis for $\large W$. The steps are as follows, with an explanation after each step.
 
-1. Let $\large \vec{v_1}=\vec{x_1}$ and $\large W_1 = \text{Span}\lbrace \vec{v_1} \rbrace$. 
+1. Define $\large \vec{v_1}=\vec{x_1}$ and $\large W_1 = \text{Span}\lbrace \vec{v_1} \rbrace$. 
 
 >We are building a set of vectors, and we have to start somewhere. This just gets us started.Note that $\large W_1$ is a subspace of $\large W$. 
 
-2. Let $\large \vec{v_2}=\vec{x_2}-\text{proj}_{W_1}\vec{x_2}=\vec{x_2}-\frac{\vec{x_2}\cdot\vec{v_1}}{\lVert \vec{v_1} \rVert ^2}$. This is:
+2. Define $\large \vec{v_2}=\vec{x_2}-\text{proj}_{W_1}\vec{x_2}=\vec{x_2}-\frac{\vec{x_2}\cdot\vec{v_1}}{\lVert \vec{v_1} \rVert ^2}$ and $\large W_2=\text{Span}\lbrace \vec{v_1},\vec{v_2} \rbrace$. This is:
 
 $$\large \vec{v_2}=\begin{bmatrix}
 0\\
@@ -58,8 +58,6 @@ $$\large \vec{v_2}=\begin{bmatrix}
 1/4\\
 \end{bmatrix}
 $$
-
-Let $\large W_2=\text{Span}\lbrace \vec{v_1},\vec{v_2} \rbrace$.
 
 >What have we done? We have removed the portion of $\large x_2$ that lies in $\large W_1$, leaving only a vector orthogonal to $\large W_1$ (and therefore, orthogonal to $\large \vec{v_1}$). We now have two orthogonal vectors in $\large \vec{v_1}$ and $\large \vec{v_2}$, and we defined a subspace that includes both of them. Go ahead and double check that $\large \vec{v_1}$ and $\large  \vec{v_2}$ are orthogonal.
 
