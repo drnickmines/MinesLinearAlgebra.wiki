@@ -44,7 +44,7 @@ The second statement is just the first statement applied to the matrix $\large A
 
 For reasons we will see throughout the rest of the class, orthogonal vectors are the best vectors to work with! 
 
->**Definition:** A set of vectors $\large \vec{v_1},\vec{v_2},\dots,\vec{v_m}$ in $\large \mathbb{R}^n$ is an *orthogonal set of vectors* if each pair of vectos is orthogonal (if $\large \vec{v_i}\cdot\vec{v_j}=0$ for all $\large i\ne j$).
+>**Definition:** A set of vectors $\large \vec{v_1},\vec{v_2},\dots,\vec{v_m}$ in $\large \mathbb{R}^n$ is an *orthogonal set of vectors* if each pair of vectors is orthogonal (if $\large \vec{v_i}\cdot\vec{v_j}=0$ for all $\large i\ne j$).
 
 Example: Show that the following is an orthogonal set of vectors:
 
@@ -76,7 +76,7 @@ The proof is short and is a good example of how these types of arguments are mad
 VIDEO
 
 >[!NOTE]
->One consequence of the theorem is that a set of orthogonal vectors necessarily form a basis for whatever subspace they span!
+>One consequence of the theorem is that a set of orthogonal vectors necessarily forms a basis for whatever subspace they span!
 
 >**Definition:** An *orthogonal basis* for a subspace is a basis that is also an orthogonal set.
 
@@ -112,12 +112,12 @@ VIDEO
 
 # Orthonormal
 
-We can repeat all of the above with *unit* vectors (vectors of length one, $\large \lVert\vec{v}\rVert=1$), and we get definitions for *orthonormal set* and *orthonornal basis*. If we have an orthonormal basis the formula for coefficients in a linear combination of basis vectors is even simpler. Since $\large \vec{v_j}\cdot\vec{v_j}=\lVert\vec{v_j}\rVert^2=1$, we get 
+We can repeat all of the above with *unit* vectors (vectors of length one, $\large \lVert\vec{v}\rVert=1$), and we get definitions for *orthonormal set* and *orthomornal basis*. If we have an orthonormal basis the formula for coefficients in a linear combination of basis vectors is even simpler. Since $\large \vec{v_j}\cdot\vec{v_j}=\lVert\vec{v_j}\rVert^2=1$, we get 
 
 $$\large c_j = \vec{u}\cdot\vec{v_j}$$
 
 >[!NOTE]
->An orthonormal basis is the best kind of basis. But there is a conservation of misery principle at work here: it's easier to use an orthonormal bais, but it's harder to get one!
+>An orthonormal basis is the best kind of basis. But there is a conservation of misery principle at work here: it's easier to use an orthonormal basis, but it's harder to get one!
 
 # Orthogonal Projections
 
@@ -140,12 +140,12 @@ IMAGE
 The idea of the projection is that any vector $\large \vec{u}\in \mathbb{R}^n$ can be split up into two orthogonal components, one that is in the subspace $\large W$ and one that is in $\large W^\perp$. That is, $\large \vec{u}=\hat{u}+\vec{z}$, where $\large \hat{u}\in W$ and $\large \vec{z}\in W^\perp$. We call $\large \hat{u}$ the *orthogonal projection* of $\large \vec{u}$ onto $\large W$, and we write $\large \hat{u}=\text{proj}_W\vec{u}$. 
 
 >[!NOTE]
->In tihs situation, we have a vector $\large \vec{u}$ that is not in $\large W$. With $\large \text{proj}_W\vec{u}$, we get the vector in $\large W$ that is *closest* to $\large \vec{u}$. In fact, this is a key fact of orthogonal projection onto a subspace:
+>In this situation, we have a vector $\large \vec{u}$ that is not in $\large W$. With $\large \text{proj}_W\vec{u}$, we get the vector in $\large W$ that is *closest* to $\large \vec{u}$. In fact, this is a key fact of orthogonal projection onto a subspace:
 
 >**Theorem:** Let $\large \hat{u}$ be the projection of $\large \vec{u}$ onto a subspace $\large W$, $\large \hat{u}=\text{proj}_W\vec{u}$. Then $\large\lVert \vec{u}-\hat{u}\rVert \le \lVert \vec{u}-\vec{v}\rVert$ for any $\large \vec{v}\in W$.
 
 >[!NOTE]
->Whenever we see suprlatives in math - closest, smallest, best - we should think about *optimization*. This case is no different. We will use the theorem above about projections onto a subspace in the next module, which is all about a key optimization technique known as *Least Squares*.
+>Whenever we see superlatives in math - closest, smallest, best - we should think about *optimization*. This case is no different. We will use the theorem above about projections onto a subspace in the next module, which is all about a key optimization technique known as *Least Squares*.
 
 We now have a picture and an idea. We'd like to project a vector onto a subspace; we'd like to find the vector in $\large W$ closest to $\large \vec{u}$. How do we do this? The idea is to strip away, one at a time, every part of $\large \vec{u}$ that is orthogonal to the vectors in $\large W$. If we can do that, we will be left with a vector $\large \hat{u}=\text{proj}_W\vec{u}$ that is parallel to everything in $\large W$.
 
@@ -154,15 +154,15 @@ Here's our situation and formulas, which are based on the idea of subtracting of
 >**Theorem:** Let $\large \vec{u}$ be a vector in $\large \mathbb{R}^n$, and let $\large W$ be a subspace of $\large \mathbb{R}^n$ with *orthogonal* basis $\large \lbrace \vec{v_1}, \vec{v_2},\dots,\vec{v_m} \rbrace$.  Then there are vectors $\large \hat{u}\in W$ and $\large \vec{z}\in W^\perp$ such that $\large \vec{u}=\hat{u}+\vec{z}$. The formulas for $\large \hat{u}$ and $\large  \vec{z}$ are:
 
 $$\large \begin{split}
-\vec{z}&=\text{proj}_W\vec{u}=\vec{u}-\frac{\vec{u}\cdot\vec{v_1}}{\lVert \vec{v_1} \rVert} \vec{v_1} -\frac{\vec{u}\cdot\vec{v_2}}{\lVert \vec{v_2} \rVert} \vec{v_2} -\dots -\frac{\vec{u}\cdot\vec{v_m}}{\lVert \vec{v_m} \rVert} \vec{v_m}\\
-\hat{u}&=\frac{\vec{u}\cdot\vec{v_1}}{\lVert \vec{v_1} \rVert} \vec{v_1} +\frac{\vec{u}\cdot\vec{v_2}}{\lVert \vec{v_2} \rVert} \vec{v_2} +\dots +\frac{\vec{u}\cdot\vec{v_m}}{\lVert \vec{v_m} \rVert} \vec{v_m}\\
+\vec{z}&=\vec{u}-\frac{\vec{u}\cdot\vec{v_1}}{\lVert \vec{v_1} \rVert ^2} \vec{v_1} -\frac{\vec{u}\cdot\vec{v_2}}{\lVert \vec{v_2} \rVert ^2} \vec{v_2} -\dots -\frac{\vec{u}\cdot\vec{v_m}}{\lVert \vec{v_m} \rVert ^2} \vec{v_m}\\
+\hat{u}&=\text{proj}_W\vec{u}=\frac{\vec{u}\cdot\vec{v_1}}{\lVert \vec{v_1} \rVert ^2} \vec{v_1} +\frac{\vec{u}\cdot\vec{v_2}}{\lVert \vec{v_2} \rVert ^2} \vec{v_2} +\dots +\frac{\vec{u}\cdot\vec{v_m}}{\lVert \vec{v_m} \rVert ^2} \vec{v_m}\\
 \end{split}
 $$
 
 >[!NOTE]
->In the formula above, we start with $\large \vec{u}$ and we substract off, one at a time, the projection of $\large \vec{u}$ onto each of the basis vectors of $\large W$. We peel off every part of $\large \vec{u}$ that lies in $\large W$, and we are left with the component of $\large \vec{u}$ that lies in $\large W$. 
+>In the formula above, we start with $\large \vec{u}$ and we substract off, one at a time, the projection of $\large \vec{u}$ onto each of the basis vectors of $\large W$. We peel off every part of $\large \vec{u}$ that lies in $\large W$, and we are left with the component of $\large \vec{u}$ that lies in $\large W^\perp$. 
 
-This is a lot, and it's and the end of one of our longest lectures all semester. Let's do an example that helpfully makes it more clear. The vectors $\large \vec{v_1}=\left< 2,5,-1\right>$ and $\large \vec{v_2}=\left<-2, 1, 1\right> form an othogonal (test them!) basis for $\large W=\text{Span}\lbrace \vec{v_1},\vec{v_2}\rbrace$, a plane in $\large \mathbb{R}^3$. Find the orthogonal projection of $\large \vec{u}=\left<1,2,3\right>$ onto this plane. The work can be seen in the video:
+This is a lot, and it's and the end of one of our longest lectures all semester. Let's do an example that helpfully makes it more clear. The vectors $\large \vec{v_1}=\left< 2,5,-1\right>$ and $\large \vec{v_2}=\left<-2, 1, 1\right>$ form an orthogonal (test them!) basis for $\large W=\text{Span}\lbrace \vec{v_1},\vec{v_2}\rbrace$, a plane in $\large \mathbb{R}^3$. Find the orthogonal projection of $\large \vec{u}=\left<1,2,3\right>$ onto this plane. The work can be seen in the video:
 
 VIDEO
 
