@@ -160,6 +160,14 @@ $$\large \begin{split}
 $$
 
 >[!NOTE]
->In the formula above, we start with $\large \vec{u}$ and we substract off, one at a time, the projection of $\large \vec{u}$ onto each of the basis vectors of $\large W$. We peel off the orthogonal directions one at a time, and we are left with the component of $\large \vec{u}$ that lies in $\large W$. 
+>In the formula above, we start with $\large \vec{u}$ and we substract off, one at a time, the projection of $\large \vec{u}$ onto each of the basis vectors of $\large W$. We peel off every part of $\large \vec{u}$ that lies in $\large W$, and we are left with the component of $\large \vec{u}$ that lies in $\large W$. 
+
+This is a lot, and it's and the end of one of our longest lectures all semester. Let's do an example that helpfully makes it more clear. The vectors $\large \vec{v_1}=\left< 2,5,-1\right>$ and $\large \vec{v_2}=\left<-2, 1, 1\right> form an othogonal (test them!) basis for $\large W=\text{Span}\lbrace \vec{v_1},\vec{v_2}\rbrace$, a plane in $\large \mathbb{R}^3$. Find the orthogonal projection of $\large \vec{u}=\left<1,2,3\right>$ onto this plane. The work can be seen in the video:
+
+VIDEO
+
+The image below shows the plane and vectors in this particular example:
+
+IMAGE
 
 # Section Outcomes
