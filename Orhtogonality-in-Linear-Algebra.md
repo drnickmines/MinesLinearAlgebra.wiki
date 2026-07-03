@@ -144,10 +144,13 @@ The idea of the projection is that we have a vector $\large \vec{u}$ that is not
 >[!NOTE]
 >Whenever we see suprlatives in math - closest, smallest, best - we should think about *optimization*. This case is no different. We will use the theorem  above about projections onto a subspace in the next module, which is all about a key optimization technique known as *Least Squares*.
 
-Now, we have a picture and an idea. We'd like to project a vector onto a subspace; we'd like to find the vector in a subspace closest to a given vector. How do we do this? The idea is to strip away, one at a time, every part of $\large \vec{u}$ that is orthogonal to $\large W$. If we can do that, we will be left with a vector $\large \hat{u}=\text{proj}_W]vec{u}$ that is parallel to everything in $\large W$.
+Now, we have a picture and an idea. We'd like to project a vector onto a subspace; we'd like to find the vector in a subspace closest to a given vector. How do we do this? The idea is to strip away, one at a time, every part of $\large \vec{u}$ that is orthogonal to $\large W$. If we can do that, we will be left with a vector $\large \hat{u}=\text{proj}_W\vec{u}$ that is parallel to everything in $\large W$.
 
-The formula for the projection onto a subspace shows how we subtract off each orthogonal direction. Let $\large \vec{u}$ be a vector in $\large \mathbb{R}^n$, and let $\large W$ be a subspace of $\large \mathbb{R}^n$ with basis $\large \lbrace \vec{v_1}, \vec{v_2},\dots,\vec{v_n}$.  The projection of $\large \vec{u}$ onto $\large W$ is:
+The formula for the projection onto a subspace shows how we subtract off each orthogonal direction. Let $\large \vec{u}$ be a vector in $\large \mathbb{R}^n$, and let $\large W$ be a subspace of $\large \mathbb{R}^n$ with basis $\large \lbrace \vec{v_1}, \vec{v_2},\dots,\vec{v_m} \rbrace$.  The projection of $\large \vec{u}$ onto $\large W$ is:
 
-$$\large \hat{u}=\text{proj}_W\vec{u}=\vec{u}-\frac{\vec{u}\cdot\vec{v_1}}{\lVert \vec{v_1} \rVert} \vec{v_1} $$ 
+$$\large \hat{u}=\text{proj}_W\vec{u}=\vec{u}-\frac{\vec{u}\cdot\vec{v_1}}{\lVert \vec{v_1} \rVert} \vec{v_1} -\frac{\vec{u}\cdot\vec{v_2}}{\lVert \vec{v_2} \rVert} \vec{v_2} -\dots -\frac{\vec{u}\cdot\vec{v_m}}{\lVert \vec{v_m} \rVert} \vec{v_m}$$
+
+>[!NOTE]
+>In the formula above, we start with $\large \vec{u}$ and we substract off, one at a time, the projection of $\large \vec{u}$ onto each of the basis vectors of $\large W$. We peel off the orthogonal directions one at a time, and we are left with the component of $\large \vec{u}$ that lies in $\large W$. 
 
 # Section Outcomes
