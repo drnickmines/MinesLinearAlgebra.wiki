@@ -37,7 +37,7 @@ This set is linearly independent, so it is a basis for $\large W=\text{Span}\lbr
 
 1. Define $\large \vec{v_1}=\vec{x_1}$ and $\large W_1 = \text{Span}\lbrace \vec{v_1} \rbrace$. 
 
->We are building a set of vectors, and we have to start somewhere. This just gets us started.Note that $\large W_1$ is a subspace of $\large W$. 
+>We are building a set of vectors, and we have to start somewhere. This just gets us started. Note that $\large W_1$ is a subspace of $\large W$. 
 
 2. Define $\large \vec{v_2}=\vec{x_2}-\text{proj}_{W_1}\vec{x_2}=\vec{x_2}-\frac{\vec{x_2}\cdot\vec{v_1}}{\lVert \vec{v_1} \rVert ^2}$ and $\large W_2=\text{Span}\lbrace \vec{v_1},\vec{v_2} \rbrace$. This is:
 
