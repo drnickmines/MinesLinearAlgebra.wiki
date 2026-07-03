@@ -129,4 +129,4 @@ $$\vdots$$
 
 * Subtract off of $\large \vec{x_m}$ the component that is in $\large W_{m-1}$, leaving a $\large \vec{v_m}$ that is orthogonal to everything in $\large W_{m-1}$:
 
-$$\large \vec{v}_{m}=\vec{x}_{m}-\frac{\vec{x}_{m}\cdot\vec{v}_{1}}{\|\vec{v}_{1}\|^2}\vec{v}_{1}-\dots-\frac{\vec{x}_{m}\cdot\vec{v}_{m-1}}{\|\vec{v}_{m-1}\|^2}\vec{v}_{m-1}$$
+$$\large \vec{v}_{m}=\vec{x_m}-\text{proj}_{W_{m-1}}\vec{x_m}=\vec{x}_{m}-\frac{\vec{x}_{m}\cdot\vec{v}_{1}}{\|\vec{v}_{1}\|^2}\vec{v}_{1}-\dots-\frac{\vec{x}_{m}\cdot\vec{v}_{m-1}}{\|\vec{v}_{m-1}\|^2}\vec{v}_{m-1}$$
