@@ -137,7 +137,7 @@ Now, here's a new idea, and a big one. Instead of the projection of $\large \vec
 
 IMAGE
 
-The idea of the projection is that any vector $\large \vec{u}\in \mathbb{R}^n$ can be split up into two orthogonal components, one that is in the subspace $\large W$ and one that is in $\large W\perp$. That is, $\large \vec{u}=\hat{u}+\vec{z}$, where $\large \hat{u}\in W$ and $\large \vec{z}\in W\perp$. is the *orthogonal projection* of $\large \vec{u}$ onto $\large W$ and $. We call $\large \hat{u}$ the *orthogonal projection* of $\large \vec{u}$ onto $\large W$, and we write $\large \hat{u}=\text{proj}_W\vec{u}$. 
+The idea of the projection is that any vector $\large \vec{u}\in \mathbb{R}^n$ can be split up into two orthogonal components, one that is in the subspace $\large W$ and one that is in $\large W^\perp$. That is, $\large \vec{u}=\hat{u}+\vec{z}$, where $\large \hat{u}\in W$ and $\large \vec{z}\in W^\perp$. We call $\large \hat{u}$ the *orthogonal projection* of $\large \vec{u}$ onto $\large W$, and we write $\large \hat{u}=\text{proj}_W\vec{u}$. 
 
 >[!NOTE]
 >In tihs situation, we have a vector $\large \vec{u}$ that is not in $\large W$. With $\large \text{proj}_W\vec{u}$, we get the vector in $\large W$ that is *closest* to $\large \vec{u}$. In fact, this is a key fact of orthogonal projection onto a subspace:
@@ -147,28 +147,17 @@ The idea of the projection is that any vector $\large \vec{u}\in \mathbb{R}^n$ c
 >[!NOTE]
 >Whenever we see suprlatives in math - closest, smallest, best - we should think about *optimization*. This case is no different. We will use the theorem above about projections onto a subspace in the next module, which is all about a key optimization technique known as *Least Squares*.
 
-We now have a picture and an idea. We'd like to project a vector onto a subspace; we'd like to find the vector in $\large W$ closest to $\large \vec{u}$. How do we do this? The idea is to strip away, one at a time, every part of $\large \vec{u}$ that is orthogonal to $\large W$. If we can do that, we will be left with a vector $\large \hat{u}=\text{proj}_W\vec{u}$ that is parallel to everything in $\large W$.
+We now have a picture and an idea. We'd like to project a vector onto a subspace; we'd like to find the vector in $\large W$ closest to $\large \vec{u}$. How do we do this? The idea is to strip away, one at a time, every part of $\large \vec{u}$ that is orthogonal to the vectors in $\large W$. If we can do that, we will be left with a vector $\large \hat{u}=\text{proj}_W\vec{u}$ that is parallel to everything in $\large W$.
 
 Here's our situation and formulas, which are based on the idea of subtracting off each orthogonal direction from $\large \vec{u}$:
 
->**Theorem:** Let $\large \vec{u}$ be a vector in $\large \mathbb{R}^n$, and let $\large W$ be a subspace of $\large \mathbb{R}^n$ with *orthogonal* basis $\large \lbrace \vec{v_1}, \vec{v_2},\dots,\vec{v_m} \rbrace$.  Then
+>**Theorem:** Let $\large \vec{u}$ be a vector in $\large \mathbb{R}^n$, and let $\large W$ be a subspace of $\large \mathbb{R}^n$ with *orthogonal* basis $\large \lbrace \vec{v_1}, \vec{v_2},\dots,\vec{v_m} \rbrace$.  Then there are vectors $\large hat{u}\in W$ and $\large \vec{z}\in W^\perp$ such that $\large \vec{u}=\hat{u}+\vec{z}$. The formulas for $\large \hat{u}$ and $\large  \vec{z}$ are:
 
 $$\large \begin{split}
-\vec{u}&=\hat{u}+\vec{z} \quad \text{with} \hat{u}\in W, \vec{z}\in W\perp\\
 \vec{z}&=\text{proj}_W\vec{u}=\vec{u}-\frac{\vec{u}\cdot\vec{v_1}}{\lVert \vec{v_1} \rVert} \vec{v_1} -\frac{\vec{u}\cdot\vec{v_2}}{\lVert \vec{v_2} \rVert} \vec{v_2} -\dots -\frac{\vec{u}\cdot\vec{v_m}}{\lVert \vec{v_m} \rVert} \vec{v_m}\\
 \hat{u}&=\frac{\vec{u}\cdot\vec{v_1}}{\lVert \vec{v_1} \rVert} \vec{v_1} +\frac{\vec{u}\cdot\vec{v_2}}{\lVert \vec{v_2} \rVert} \vec{v_2} +\dots +\frac{\vec{u}\cdot\vec{v_m}}{\lVert \vec{v_m} \rVert} \vec{v_m}\\
 \end{split}
 $$
-
-
-
- projection of $\large \vec{u}$ onto $\large W$ is:
-
-$$\large \hat{u}=\text{proj}_W\vec{u}=\vec{u}-\frac{\vec{u}\cdot\vec{v_1}}{\lVert \vec{v_1} \rVert} \vec{v_1} -\frac{\vec{u}\cdot\vec{v_2}}{\lVert \vec{v_2} \rVert} \vec{v_2} -\dots -\frac{\vec{u}\cdot\vec{v_m}}{\lVert \vec{v_m} \rVert} \vec{v_m}$$
-
-
-$$\large 
-
 
 >[!NOTE]
 >In the formula above, we start with $\large \vec{u}$ and we substract off, one at a time, the projection of $\large \vec{u}$ onto each of the basis vectors of $\large W$. We peel off the orthogonal directions one at a time, and we are left with the component of $\large \vec{u}$ that lies in $\large W$. 
