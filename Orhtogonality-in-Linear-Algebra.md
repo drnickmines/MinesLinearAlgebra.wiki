@@ -69,7 +69,7 @@ VIDEO
 
 Now, a theorem that illustrates why we care about orthogonal sets of vectors:
 
->**Theorem: An orthogonal set of nonzero vectors is linearly independent.**
+>**Theorem:** An orthogonal set of nonzero vectors is linearly independent.
 
 The proof is short and is a good example of how these types of arguments are made. Please watch it in the video:
 
