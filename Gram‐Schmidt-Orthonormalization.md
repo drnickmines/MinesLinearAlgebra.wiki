@@ -9,6 +9,8 @@ The key idea of Gram-Schmidt orthogonalization is from the previous lecture: giv
 
 $$\large\vec{u}=\hat{u}+\vec{z}\quad \text{ where } \quad \hat{u}\in  W \text{  and  } \vec{z}\in W^\perp$$
 
+Once we've split $\large \vec{u}$ in this way, we can remove the part of the vector that is not orthogonal to a subpsace.
+
 We will illustrate this algorithm first with an example, and then we will generalize it.
 
 # A Gram-Schmidt Example
