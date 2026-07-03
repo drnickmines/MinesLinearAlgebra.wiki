@@ -129,8 +129,6 @@ The formula we learned in calculus for the projection of $\large \vec{u}$ onto $
 
 $$\large \text{proj}_{\vec{v}}\vec{u}=\frac{\vec{u}\cdot\vec{v}}{\lVert \vec{v}\rVert ^2}\vec{v}$$
 
-## Projection within $\large \mathbb{R}^n$
-
 Even though we can only visualize projections in $\large \mathbb{R}^2$ and $\large \mathbb{R}^3$, we can still calculate them in $\large \mathbb{R}^n$. The formula is the same! Again, this will break up a vector into components that are parallel and orthogonal to a given direction. 
 
 ## Projection onto a Subspace $\large W$
@@ -143,7 +141,13 @@ The idea of the projection is that we have a vector $\large \vec{u}$ that is not
 
 >**Theorem:** Let $\large \hat{u}$ be the projection of $\large \vec{u}$ onto a subspace $\large W$, $\large \hat{u}=\text{proj}_W\vec{u}$. Then $\large\lVert \vec{u}-\hat{u}\rVert \le \lVert \vec{u}-\vec{v}\rVert$ for any $\large \vec{v}\in W$.
 
-to find the vector $\large \hat{y} \in W$ that is 
+>[!NOTE]
+>Whenever we see suprlatives in math - closest, smallest, best - we should think about *optimization*. This case is no different. We will use the theorem  above about projections onto a subspace in the next module, which is all about a key optimization technique known as *Least Squares*.
 
+Now, we have a picture and an idea. We'd like to project a vector onto a subspace; we'd like to find the vector in a subspace closest to a given vector. How do we do this? The idea is to strip away, one at a time, every part of $\large \vec{u}$ that is orthogonal to $\large W$. If we can do that, we will be left with a vector $\large \hat{u}=\text{proj}_W]vec{u}$ that is parallel to everything in $\large W$.
+
+The formula for the projection onto a subspace shows how we subtract off each orthogonal direction. Let $\large \vec{u}$ be a vector in $\large \mathbb{R}^n$, and let $\large W$ be a subspace of $\large \mathbb{R}^n$ with basis $\large \lbrace \vec{v_1}, \vec{v_2},\dots,\vec{v_n}$.  The projection of $\large \vec{u}$ onto $\large W$ is:
+
+$$\large \hat{u}=\text{proj}_W\vec{u}=\vec{u}-\frac{\vec{u}\cdot\vec{v_1}}{\lVert \vec{v_1} \rVert} \vec{v_1} $$ 
 
 # Section Outcomes
