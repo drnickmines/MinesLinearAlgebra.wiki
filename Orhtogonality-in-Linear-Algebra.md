@@ -121,7 +121,7 @@ $$\large c_j = \vec{u}\cdot\vec{v_j}$$
 
 # Orthogonal Projections
 
-In Calc II, we learned about the projection of one vector onto another. The projection of $\large \vec{u}$ onto $\large \vec{v}$ is a measure of how much of $\large \vec{u}$ points in the same direction as $\large \vec{v}$. It breaks $\large \vec{u}$ into a vector parallel to $\large \vec{v}$ and a vector orthogonal to $\large \vec{v}$. In the picture, we see the projections of a vector $\large \vec{u}$ onto a vector $\large \vec{v}$. 
+In Calc II, we learned about the projection of one vector onto another. The projection of $\large \vec{u}$ onto $\large \vec{v}$ is a measure of how much of $\large \vec{u}$ points in the same direction as $\large \vec{v}$. It breaks $\large \vec{u}$ into a vector parallel to $\large \vec{v}$ and a vector orthogonal to $\large \vec{v}$. In the pictures, we see examples of projections of vectors $\large \vec{u}$ onto vectors $\large \vec{v}$. 
 
 IMAGE
 
