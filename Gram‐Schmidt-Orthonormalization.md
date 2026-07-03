@@ -121,7 +121,7 @@ We start with a subspace and a set of lineaerly independent vectors: $\large W=\
 
 $$\vdots$$
 
-4. $$\large\displaystyle \vec{v_m}=\vec{x_m}-\text{proj}_{W_m}\vec{x_m}=\vec{x_m}-\frac{\vec{x_m}\cdot\vec{v_1}}{\lVert \vec{v_1} \rVert ^2}\vec{v_1}-\dots-\frac{\vec{x_m}\cdot\vec{v_m}}{\lVert \vec{v_m} \rVert ^2}\vec{v_m}$$
+4. $$\large\displaystyle \vec{v}_m=\vec{x}_m-\text{proj}_{W_{m-1}}\vec{x}_m=\vec{x}_m-\frac{\vec{x_m}\cdot\vec{v_1}}{\lVert \vec{v_1} \rVert ^2}\vec{v_1}-\dots-\frac{\vec{x_m}\cdot\vec{v_m}}{\lVert \vec{v_m} \rVert ^2}\vec{v_m}$$
 
 $$n_{m+1}$$
 
