@@ -121,8 +121,29 @@ $$\large c_j = \vec{u}\cdot\vec{v_j}$$
 
 # Orthogonal Projections
 
+In Calc II, we learned about the projection of one vector onto another. The projection of $\large \vec{u}$ onto $\large \vec{v}$ is a measure of how much of $\large \vec{u}$ points in the same direction as $\large \vec{v}$. It breaks $\large \vec{u}$ into a vector parallel  $\large \vec{v}$ and a vector orthogonal to $\large \vec{v}$. In the picture, we see the projections of a vector $\large \vec{u}$ onto a vector $\large \vec{v}$. 
+
+IMAGE
+
+The formula we learned in calculus for the projection of $\large \vec{u}$ onto $\large \vec{v}$ is
+
+$$\large \text{proj}_{\vec{v}}\vec{u}=\frac{\vec{u}\cdot\vec{v}}{\lVert \vec{\vec{v}}\rVert ^2}\vec{v}$$
+
 ## Projection within $\large \mathbb{R}^n$
 
+Even though we can only visualize projections in $\large \mathbb{R}^2$ and $\large \mathbb{R}^3$, we can still calculate them in $\large \mathbb{R}^n$. The formula is the same! Again, this will break up a vector into components that are parallel and orthogonal to a given direction. 
+
 ## Projection onto a Subspace $\large W$
+
+Now here's a new idea, and a big one. Instead of the projection of $\large \vec{u}$ onto a vector, we will define the orthogonal projection of $\large \vec{u}$ onto an entire subspace! We can visualize this in $\large \mathbb{R}^3$. Let $\large W$ be a plane (which, as we've seen, is a subspace). The projection of  $\large \vec{u}$ onto this subspace is shown:
+
+IMAGE
+
+The idea of the projection is that we have a vector $\large \vec{u}$ that is not in $\large W$. With $\large \text{proj}_W\vec{u}$, we get the vector in $\large W$ that is *closest* to $\large \vec{u}$. In fact, this is a key fact of orthogonal projection onto a subspace:
+
+>**Theorem:** Let $\large \hat{u}$ be the projection of $\large \vec{u}$ onto a subspace $\large W$, $\large \hat{u}=\text{proj}_W\vec{u}$. Then $\large\lVert \vec{u}-\hat{u}\rVert \le \lVert \vec{u}-\vec{v}\rVert$ for any $\large \vec{v}\in W$.
+
+to find the vector $\large \hat{y} \in W$ that is 
+
 
 # Section Outcomes
