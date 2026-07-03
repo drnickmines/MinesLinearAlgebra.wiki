@@ -119,9 +119,7 @@ We start with a subspace and a set of lineaerly independent vectors: $\large W=\
 
 3. $$\large\displaystyle \vec{v_3}=\vec{x_3}-\text{proj}_{W_2}\vec{x_3}=\vec{x_2}-\frac{\vec{x_3}\cdot\vec{v_1}}{\lVert \vec{v_1} \rVert ^2}\vec{v_1}-\frac{\vec{x_3}\cdot\vec{v_2}}{\lVert \vec{v_2} \rVert ^2}\vec{v_2}, \quad W_3=\text{Span}\lbrace \vec{v_1},\vec{v_2},\vec{v_3} \rbrace $$
 
-.
-.
-.
+$$\vdots$$
 
-4. $$\large\displaystyle \vec{v_m}=\vec{x_m}-\text{proj}_{W_2}\vec{x_m}=\vec{x_m}-\frac{\vec{x_m}\cdot\vec{v_1}}{\lVert \vec{v_1} \rVert ^2}\vec{v_1}-\dots-\frac{\vec{x_m}\cdot\vec{v_{m-1}}}{\lVert \vec{v_{m-1}} \rVert ^2}\vec{v_{m-1}}$$
+4. $$\large\displaystyle \vec{v_3}=\vec{x_3}-\text{proj}_{W_2}\vec{x_3}=\vec{x_2}-\frac{\vec{x_3}\cdot\vec{v_1}}{\lVert \vec{v_1} \rVert ^2}\vec{v_1}-\frac{\vec{x_3}\cdot\vec{v_2}}{\lVert \vec{v_2} \rVert ^2}\vec{v_2}, \quad W_3=\text{Span}\lbrace \vec{v_1},\vec{v_2},\vec{v_3} \rbrace $$
 
