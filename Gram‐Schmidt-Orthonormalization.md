@@ -121,6 +121,8 @@ We start with a subspace and a set of lineaerly independent vectors: $\large W=\
 
 $$\vdots$$
 
+$$\vec{v}_{m}=\vec{x}_{m}-\frac{\vec{x}_{m}\cdot\vec{v}_{1}}{\|\vec{v}_{1}\|^2}\vec{v}_{1}-\dots-\frac{\vec{x}_{m}\cdot\vec{v}_{m-1}}{\|\vec{v}_{m-1}\|^2}\vec{v}_{m-1}$$
+
 * General Formula:
   $$\vec{v}_m =\vec{x}_m-\frac{\vec{x}_m\cdot\vec{v}_1}{\lVert \vec{v}_1 \rVert ^2}\vec{v}_1-\dots-\frac{\vec{x}_m\cdot\vec{v}_{m-1}}{\lVert \vec{v}_{m-1} \rVert ^2}\vec{v}_{m-1}$$
 
