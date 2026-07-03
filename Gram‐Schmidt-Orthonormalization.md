@@ -73,6 +73,49 @@ $$
 
 >We can scale $\large \vec{v_2}$, and it will still be orthogonal to $\large \vec{v_1}$. Since we're doing this by hand, we'll scale it to get rid of the fractions (when we have the computer do this, we don't scale it since the computer doesn't dislike fractions like we do).
 
-4. 
+4. Define $\large \vec{v_3}=\vec{x_3}-\text{proj}_{W_2}\vec{x_3}=\vec{x_2}-\left(\frac{\vec{x_3}\cdot\vec{v_1}}{\lVert \vec{v_1} \rVert ^2}\vec{v_1}+\frac{\vec{x_3}\cdot\vec{v_2}}{\lVert \vec{v_2} \rVert ^2}\vec{v_2}\right)$. This is:
+
+$$\large \vec{v_3}=\begin{bmatrix}
+0\\
+0\\
+1\\
+1\\
+\end{bmatrix}-\frac{2}{4}\begin{bmatrix}
+1\\
+1\\
+1\\
+1\\
+\end{bmatrix}+\frac{2}{12}\begin{bmatrix}
+-3\\
+1\\
+1\\
+1\\
+\end{bmatrix}
+=\begin{bmatrix}
+0\\
+-2/3\\
+1/3\\
+1/3\\
+\end{bmatrix}
+$$
+
+>We followed our pattern and removed the part of $\large\vec{x_3}$ that is aligned with $\large\vec{v_1}$ and $\large \vec{v_2}$, leaving a $\large \vec{v_2}$ that is orthogonal to both. 
+
+We now have three orthogonal (and, therefore, linearly independent) vectors in a 3 dimensional subspace, so this set $\large \lbrace \vec{v_1},\vec{v_2},\vec{v_3}\rbrace$ is an orthogonal basis for $\large W$.
 
 # Gram Schmidt in General
+
+The general algorithm follows the pattern established in the example. At each step, we remove from our vector any part alinged with the vectors in our growing basis, leaving something completely orthogonal to what we've built so far.
+
+We start with a subspace and a set of lineaerly independent vectors: $\large W=\text{Span}\lbrace \vec{x_1},\vec{x_2},\dots,\vec{v_m}\rbrace$.
+
+1. $\large \vec{v_1}=\vec{x_1}, $\large W=\text{Span}\lbrace \vec{v_1}\rbrace $
+2. $\large \vec{v_2}=\vec{x_2}-\text{proj}_{W_1}\vec{x_2}=\vec{x_2}-\frac{\vec{x_2}\cdot\vec{v_1}}{\lVert \vec{v_1} \rVert ^2}$ and $\large W_2=\text{Span}\lbrace \vec{v_1},\vec{v_2} \rbrace$.
+3. $\large \vec{v_3}=\vec{x_3}-\text{proj}_{W_2}\vec{x_3}=\vec{x_2}-\frac{\vec{x_3}\cdot\vec{v_1}}{\lVert \vec{v_1} \rVert ^2}\vec{v_1}-\frac{\vec{x_3}\cdot\vec{v_2}}{\lVert \vec{v_2} \rVert ^2}\vec{v_2}.\rbrace$, $\large W_3=\text{Span}\lbrace \vec{v_1},\vec{v_2},\vec{v_3} \rbrace$
+
+.
+.
+.
+
+4. $\large \vec{v_m}=\vec{x_m}-\text{proj}_{W_{m-1}}\vec{x_m}=\vec{x_m}-\frac{\vec{x_m}\cdot\vec{v_1}}{\lVert \vec{v_1} \rVert ^2}\vec{v_1}-\dots\frac{\vec{x_m}\cdot\vec{v_{m-1}}}{\lVert \vec{v_{m-1}} \rVert ^2}\vec{v_{m-1}}.\rbrace$
+
