@@ -115,7 +115,7 @@ We start with a subspace and a set of lineaerly independent vectors: $\large W=\
 
 1. $$\large\displaystyle \vec{v_1}=\vec{x_1}, \quad \large W=\text{Span}\lbrace \vec{v_1}\rbrace $$
 
-2. $\large\displaystyle \vec{v_2}=\vec{x_2}-\text{proj}_{W_1}\vec{x_2}=\vec{x_2}-\frac{\vec{x_2}\cdot\vec{v_1}}{\lVert \vec{v_1} \rVert ^2}$ and $\large W_2=\text{Span}\lbrace \vec{v_1},\vec{v_2} \rbrace$.
+2. $$\large\displaystyle \vec{v_2}=\vec{x_2}-\text{proj}_{W_1}\vec{x_2}=\vec{x_2}-\frac{\vec{x_2}\cdot\vec{v_1}}{\lVert \vec{v_1} \rVert ^2}$, \quad W_2=\text{Span}\lbrace \vec{v_1},\vec{v_2} \rbrace$$
 3. $\large\displaystyle \vec{v_3}=\vec{x_3}-\text{proj}_{W_2}\vec{x_3}=\vec{x_2}-\frac{\vec{x_3}\cdot\vec{v_1}}{\lVert \vec{v_1} \rVert ^2}\vec{v_1}-\frac{\vec{x_3}\cdot\vec{v_2}}{\lVert \vec{v_2} \rVert ^2}\vec{v_2}.\rbrace$, $\large W_3=\text{Span}\lbrace \vec{v_1},\vec{v_2},\vec{v_3} \rbrace$
 
 .
