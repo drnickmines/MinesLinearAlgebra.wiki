@@ -67,9 +67,9 @@ $$
 
 We now have two orthogonal vectors in $\large \vec{v}_1$ and $\large \vec{v}_2$, and we defined a subspace that includes both of them. Go ahead and double check that $\large \vec{v}_1$ and $\large  \vec{v}_2$ are orthogonal.
 
-3. (Optional Step). We can scale $\large \vec{v_2}$, and it will still be orthogonal to $\large \vec{v_1}$. Since we're doing this by hand, we'll scale it to get rid of the fractions (when we have the computer do this, we don't scale it since the computer doesn't dislike fractions like we do).
+3. (Optional Step). We can scale $\large \vec{v}_2$, and it will still be orthogonal to $\large \vec{v}_1$. Since we're doing this by hand, we'll scale it to get rid of the fractions (when we have the computer do this, we don't scale it since the computer doesn't dislike fractions like we do).
 
-$$\large \vec{v_2}\Rightarrow\begin{bmatrix}
+$$\large \vec{v}_2\Rightarrow\begin{bmatrix}
 -3\\
 1\\
 1\\
@@ -78,13 +78,13 @@ $$\large \vec{v_2}\Rightarrow\begin{bmatrix}
 $$
 
 
-4. We follow our pattern and remove the part of $\large\vec{x_3}$ that is aligned with $\large\vec{v_1}$ and $\large \vec{v_2}$, leaving a $\large \vec{v_3}$ that is orthogonal to both. 
+4. We follow our pattern and remove the part of $\large\vec{x}_3$ that is aligned with $\large\vec{v}_1$ and $\large \vec{v}_2$, leaving a $\large \vec{v}_3$ that is orthogonal to both. 
 
-$$\large\displaystyle \vec{v_3}=\vec{x_3}-\text{proj}_{W_2}\vec{x_3}=\vec{x_3}-\left(\frac{\vec{x_3}\cdot\vec{v_1}}{\lVert \vec{v_1} \rVert ^2}\vec{v_1}-\frac{\vec{x_3}\cdot\vec{v_2}}{\lVert \vec{v_2} \rVert ^2}\vec{v_2}\right)$$
+$$\large\displaystyle \vec{v}_3=\vec{x}_3-\text{proj}_{W_2}\vec{x}_3=\vec{x}_3-\left(\frac{\vec{x}_3\cdot\vec{v}_1}{\lVert \vec{v}_1 \rVert ^2}\vec{v}_1-\frac{\vec{x}_3\cdot\vec{v}_2}{\lVert \vec{v}_2 \rVert ^2}\vec{v}_2\right)$$
 
 This is:
 
-$$\large \vec{v_3}=\begin{bmatrix}
+$$\large \vec{v}_3=\begin{bmatrix}
 0\\
 0\\
 1\\
@@ -108,17 +108,17 @@ $$\large \vec{v_3}=\begin{bmatrix}
 \end{bmatrix}
 $$
 
-We now have three orthogonal (and, therefore, linearly independent) vectors in a 3 dimensional subspace, so this set $\large \lbrace \vec{v_1},\vec{v_2},\vec{v_3}\rbrace$ is an orthogonal basis for $\large W$.
+We now have three orthogonal (and, therefore, linearly independent) vectors in a 3 dimensional subspace, so this set $\large \lbrace \vec{v}_1,\vec{v}_2,\vec{v}_3\rbrace$ is an orthogonal basis for $\large W$.
 
 # Gram Schmidt in General
 
 The general algorithm follows the pattern established in the example. At each step, we remove from our vector any part aligned with the vectors in our growing basis, leaving something completely orthogonal to what we've built so far.
 
-We start with a subspace and a set of linearly independent vectors: $\large W=\text{Span}\lbrace \vec{x_1},\vec{x_2},\dots,\vec{x_m}\rbrace$.
+We start with a subspace and a set of linearly independent vectors: $\large W=\text{Span}\lbrace \vec{x}_1,\vec{x}_2,\dots,\vec{x}_m\rbrace$.
 
-* Define $\large \vec{v_1}$ and $\large W_1$ to get started:
+* Define $\large \vec{v}_1$ and $\large W_1$ to get started:
 
-$$\large\displaystyle \vec{v_1}=\vec{x_1}, \quad \large W=\text{Span}\lbrace \vec{v_1}\rbrace $$
+$$\large\displaystyle \vec{v}_1=\vec{x}_1, \quad \large W=\text{Span}\lbrace \vec{v}_1\rbrace $$
 
 * Subtract off of $\large \vec{x_2}$ the component that is in $\large W_1$, leaving a $\large \vec{v_2}$ that is orthogonal to $\large W_1$:
 
