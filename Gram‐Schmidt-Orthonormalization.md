@@ -113,7 +113,7 @@ The general algorithm follows the pattern established in the example. At each st
 
 We start with a subspace and a set of lineaerly independent vectors: $\large W=\text{Span}\lbrace \vec{x_1},\vec{x_2},\dots,\vec{v_m}\rbrace$.
 
-* Define $\large \vecv{v_1}$ and $\large W_1$ to get started:
+* Define $\large \vec{v_1}$ and $\large W_1$ to get started:
 
 $$\large\displaystyle \vec{v_1}=\vec{x_1}, \quad \large W=\text{Span}\lbrace \vec{v_1}\rbrace $$
 
@@ -130,3 +130,17 @@ $$\vdots$$
 * Subtract off of $\large \vec{x_m}$ the component that is in $\large W_{m-1}$, leaving a $\large \vec{v_m}$ that is orthogonal to everything in $\large W_{m-1}$:
 
 $$\large \vec{v}_{m}=\vec{x_m}-\text{proj}_{W_{m-1}}\vec{x_m}=\vec{x}_{m}-\frac{\vec{x}_{m}\cdot\vec{v}_{1}}{\|\vec{v}_{1}\|^2}\vec{v}_{1}-\dots-\frac{\vec{x}_{m}\cdot\vec{v}_{m-1}}{\|\vec{v}_{m-1}\|^2}\vec{v}_{m-1}$$
+
+At the end of this process, we have an orthogonal basis $\large \text{Span}\lbrace \vec{v}_1,\vec{v}_2,\dots,\vec{v}_m\rbrace$ of $\large W$.
+
+>[!NOTE]
+>This is a process that requires care and patience if we are doing it by hand. As you can imagine, only students do this by hand on HWs and tests! This is usually done via a computer. We will implement this in Python on a HW assignment
+
+## Orthonormal
+
+If we need an *orthonormal* basis instead of just an *orthogonal* basis, we simply normalize each vector at the end (divide each vector by its length). 
+
+# Section Outcomes
+
+I can:
+* Use Gram-Schmidt algorithm to generate an orthogonal/orthonormal basis. 
