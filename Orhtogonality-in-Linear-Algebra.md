@@ -127,7 +127,7 @@ IMAGE
 
 The formula we learned in calculus for the projection of $\large \vec{u}$ onto $\large \vec{v}$ is
 
-$$\large \text{proj}_{\vec{v}}\vec{u}=\frac{\vec{u}\cdot\vec{v}}{\lVert \vec{\vec{v}}\rVert ^2}\vec{v}$$
+$$\large \text{proj}_{\vec{v}}\vec{u}=\frac{\vec{u}\cdot\vec{v}}{\lVert \vec{v}\rVert ^2}\vec{v}$$
 
 ## Projection within $\large \mathbb{R}^n$
 
