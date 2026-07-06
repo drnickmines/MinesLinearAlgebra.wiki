@@ -65,7 +65,14 @@ $$
 
 We'll see in the video that these do make up an orthogonal set.
 
-VIDEO
+<div align="center">
+      <a href="https://youtu.be/cXi0OSak530">
+     <img 
+      src="https://img.youtube.com/vi/cXi0OSak530/0.jpg" 
+      alt="Directional Derivative" 
+      style="width:100%;">
+      </a>
+    </div>
 
 Now, a theorem that illustrates why we care about orthogonal sets of vectors:
 
@@ -73,7 +80,14 @@ Now, a theorem that illustrates why we care about orthogonal sets of vectors:
 
 The proof is short and is a good example of how these types of arguments are made. Please watch it in the video:
 
-VIDEO
+<div align="center">
+      <a href="https://youtu.be/cXi0OSak530">
+     <img 
+      src="https://img.youtube.com/vi/cXi0OSak530/0.jpg" 
+      alt="Directional Derivative" 
+      style="width:100%;">
+      </a>
+    </div>
 
 >[!NOTE]
 >One consequence of the theorem is that a set of orthogonal vectors necessarily forms a basis for whatever subspace they span!
@@ -108,7 +122,14 @@ $$
 
 is an orthogonal set in $\large \mathbb{R}^3$. Since it's orthogonal, it's linearly independent. A linearly independent set of 3 vectors in $\large \mathbb{R}^3$ is necessarily a basis for $\large \mathbb{R}^3$. So we have an orthogonal basis. Write the vector $\large \left<6,1,-8\right>$ as a linear combination of these basis vectors. The solution is in the video:
 
-VIDEO
+<div align="center">
+      <a href="https://youtu.be/cXi0OSak530">
+     <img 
+      src="https://img.youtube.com/vi/cXi0OSak530/0.jpg" 
+      alt="Directional Derivative" 
+      style="width:100%;">
+      </a>
+    </div>
 
 # Orthonormal
 
@@ -137,9 +158,12 @@ Even though we can only visualize projections in $\large \mathbb{R}^2$ and $\lar
 
 ## Projection onto a Subspace $\large W$
 
-Now, here's a new idea, and a big one. Instead of the projection of $\large \vec{u}$ onto a vector, we will define the orthogonal projection of $\large \vec{u}$ onto an entire subspace! We can visualize this in $\large \mathbb{R}^3$. Let $\large W$ be a plane (which, as we've seen, is a subspace). The projection of  $\large \vec{u}$ onto this subspace is shown:
+Now, here's a new idea, and a big one. Instead of the projection of $\large \vec{u}$ onto a vector, we will define the orthogonal projection of $\large \vec{u}$ onto an entire subspace! We can visualize this in $\large \mathbb{R}^3$. Let $\large W$ be a plane (which, as we've seen, is a subspace). The projection of  $\large \vec{u}$ onto this subspace is shown (vector is blue, projection onto $\large W$ is red, orthogonal component is purple):
 
-IMAGE
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/6d4df9c0-1239-4759-a317-8c6846cfc27d" alt="Orthogonal Projection" width="400">
+</div>
 
 The idea of the projection is that any vector $\large \vec{u}\in \mathbb{R}^n$ can be split up into two orthogonal components, one that is in the subspace $\large W$ and one that is in $\large W^\perp$. That is, $\large \vec{u}=\hat{u}+\vec{z}$, where $\large \hat{u}\in W$ and $\large \vec{z}\in W^\perp$. We call $\large \hat{u}$ the *orthogonal projection* of $\large \vec{u}$ onto $\large W$, and we write $\large \hat{u}=\text{proj}_W\vec{u}$. 
 
@@ -168,11 +192,21 @@ $$
 
 This is a lot, and it's and the end of one of our longest lectures all semester. Let's do an example that helpfully makes it more clear. The vectors $\large \vec{v_1}=\left< 2,5,-1\right>$ and $\large \vec{v_2}=\left<-2, 1, 1\right>$ form an orthogonal (test them!) basis for $\large W=\text{Span}\lbrace \vec{v_1},\vec{v_2}\rbrace$, a plane in $\large \mathbb{R}^3$. Find the orthogonal projection of $\large \vec{u}=\left<1,2,3\right>$ onto this plane. The work can be seen in the video:
 
-VIDEO
+<div align="center">
+      <a href="https://youtu.be/cXi0OSak530">
+     <img 
+      src="https://img.youtube.com/vi/cXi0OSak530/0.jpg" 
+      alt="Directional Derivative" 
+      style="width:100%;">
+      </a>
+    </div>
 
 The image below shows the plane and vectors in this particular example:
 
-IMAGE
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/7a0de3b9-5635-49d5-b404-4f9ec2f3dabe" alt="Orthogonal Projection" width="400">
+</div>
 
 # Section Outcomes
 
