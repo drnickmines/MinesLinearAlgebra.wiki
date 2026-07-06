@@ -66,9 +66,9 @@ $$
 We'll see in the video that these do make up an orthogonal set.
 
 <div align="center">
-      <a href="https://youtu.be/cXi0OSak530">
+      <a href="https://youtu.be/TOXE0Q6sceE">
      <img 
-      src="https://img.youtube.com/vi/cXi0OSak530/0.jpg" 
+      src="https://img.youtube.com/vi/TOXE0Q6sceE/0.jpg" 
       alt="Directional Derivative" 
       style="width:100%;">
       </a>
@@ -81,9 +81,9 @@ Now, a theorem that illustrates why we care about orthogonal sets of vectors:
 The proof is short and is a good example of how these types of arguments are made. Please watch it in the video:
 
 <div align="center">
-      <a href="https://youtu.be/cXi0OSak530">
+      <a href="https://youtu.be/el28JztQXhk">
      <img 
-      src="https://img.youtube.com/vi/cXi0OSak530/0.jpg" 
+      src="https://img.youtube.com/vi/el28JztQXhk/0.jpg" 
       alt="Directional Derivative" 
       style="width:100%;">
       </a>
@@ -123,9 +123,9 @@ $$
 is an orthogonal set in $\large \mathbb{R}^3$. Since it's orthogonal, it's linearly independent. A linearly independent set of 3 vectors in $\large \mathbb{R}^3$ is necessarily a basis for $\large \mathbb{R}^3$. So we have an orthogonal basis. Write the vector $\large \left<6,1,-8\right>$ as a linear combination of these basis vectors. The solution is in the video:
 
 <div align="center">
-      <a href="https://youtu.be/cXi0OSak530">
+      <a href="https://youtu.be/YfxJhuqKy-Q">
      <img 
-      src="https://img.youtube.com/vi/cXi0OSak530/0.jpg" 
+      src="https://img.youtube.com/vi/YfxJhuqKy-Q/0.jpg" 
       alt="Directional Derivative" 
       style="width:100%;">
       </a>
@@ -193,9 +193,9 @@ $$
 This is a lot, and it's and the end of one of our longest lectures all semester. Let's do an example that helpfully makes it more clear. The vectors $\large \vec{v_1}=\left< 2,5,-1\right>$ and $\large \vec{v_2}=\left<-2, 1, 1\right>$ form an orthogonal (test them!) basis for $\large W=\text{Span}\lbrace \vec{v_1},\vec{v_2}\rbrace$, a plane in $\large \mathbb{R}^3$. Find the orthogonal projection of $\large \vec{u}=\left<1,2,3\right>$ onto this plane. The work can be seen in the video:
 
 <div align="center">
-      <a href="https://youtu.be/cXi0OSak530">
+      <a href="https://youtu.be/2ETGF317KXg">
      <img 
-      src="https://img.youtube.com/vi/cXi0OSak530/0.jpg" 
+      src="https://img.youtube.com/vi/2ETGF317KXg/0.jpg" 
       alt="Directional Derivative" 
       style="width:100%;">
       </a>
