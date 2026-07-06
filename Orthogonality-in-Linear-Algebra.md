@@ -121,9 +121,13 @@ $$\large c_j = \vec{u}\cdot\vec{v_j}$$
 
 # Orthogonal Projections
 
-In Calc II, we learned about the projection of one vector onto another. The projection of $\large \vec{u}$ onto $\large \vec{v}$ is a measure of how much of $\large \vec{u}$ points in the same direction as $\large \vec{v}$. It breaks $\large \vec{u}$ into a vector parallel to $\large \vec{v}$ and a vector orthogonal to $\large \vec{v}$. In the pictures, we see examples of projections of vectors $\large \vec{u}$ onto vectors $\large \vec{v}$. 
+In Calc II, we learned about the projection of one vector onto another. The projection of $\large \vec{u}$ onto $\large \vec{v}$ is a measure of how much of $\large \vec{u}$ points in the same direction as $\large \vec{v}$. It breaks $\large \vec{u}$ into a vector parallel to $\large \vec{v}$ and a vector orthogonal to $\large \vec{v}$. In the pictures, we see examples of projections of vectors $\large \vec{u}$ (green) onto vectors $\large \vec{v}$ (blue). The red vectors are the projections, the components of $\large \vec{u}$ in the direction of $\large \vec{v}$. The dotted black vectors are the components of $\large \vec{u}$ orthogonal to $\large \vec{v}$.
 
-IMAGE
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/789d0500-10d8-4ccf-976b-50dda37a8088" alt="Projection" width="400">
+<img src="https://github.com/user-attachments/assets/d97ed7b6-ffcf-4eba-b41d-cc358878230c" alt="Projection" width="400">
+</div>
 
 The formula we learned in calculus for the projection of $\large \vec{u}$ onto $\large \vec{v}$ is:
 
