@@ -29,6 +29,8 @@
 
 [Other Vector Spaces](https://github.com/drnickmines/MinesLinearAlgebra/wiki/Other-Vector-Spaces)
 
+[Gram-Schmidt Orthogonalization](https://github.com/drnickmines/MinesLinearAlgebra/wiki/Gram%E2%80%90Schmidt-Orthonormalization)
+
 # What if There's No Solution?
 
 # Geometry of Matrices
