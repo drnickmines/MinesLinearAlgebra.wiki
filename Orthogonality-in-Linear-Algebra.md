@@ -125,8 +125,8 @@ In Calc II, we learned about the projection of one vector onto another. The proj
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
-<img src="https://github.com/user-attachments/assets/789d0500-10d8-4ccf-976b-50dda37a8088" alt="Projection" width="400">
-<img src="https://github.com/user-attachments/assets/d97ed7b6-ffcf-4eba-b41d-cc358878230c" alt="Projection" width="400">
+<img src="https://github.com/user-attachments/assets/1f303ae5-4e61-4458-9e8f-74675a6a7367" alt="Projection" width="400">
+<img src="https://github.com/user-attachments/assets/e1c4ba08-872c-4bbf-af56-5d5cd8dab859" alt="Projection" width="400">
 </div>
 
 The formula we learned in calculus for the projection of $\large \vec{u}$ onto $\large \vec{v}$ is:
