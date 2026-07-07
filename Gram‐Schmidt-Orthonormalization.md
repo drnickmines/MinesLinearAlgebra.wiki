@@ -139,7 +139,7 @@ At the end of this process, we have an orthogonal basis $\large \text{Span}\lbra
 >[!NOTE]
 >This is a process that requires care and patience if we are doing it by hand. As you can imagine, only students do this by hand on HWs and tests! This is usually done via a computer. We will implement this in Python on a HW assignment
 
-The following .gif illustrates the Gram-Schmidt process for a set of three vectors in $\large \mathbb{R}^3$:
+The following .gif illustrates the Gram-Schmidt process for a set of three vectors in $\large \mathbb{R}^3$. It starts by making green orthogonal to red, and then it makes blue orthogonal to both:
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
