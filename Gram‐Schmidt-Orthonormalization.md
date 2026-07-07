@@ -139,6 +139,13 @@ At the end of this process, we have an orthogonal basis $\large \text{Span}\lbra
 >[!NOTE]
 >This is a process that requires care and patience if we are doing it by hand. As you can imagine, only students do this by hand on HWs and tests! This is usually done via a computer. We will implement this in Python on a HW assignment
 
+The following .gif illustrates the Gram-Schmidt process for a set of three vectors in $\large \mathbb{R}^3$:
+
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/545f2611-55bc-4f29-80cb-d6d377cbdb1c" alt="Gram Schmidt" width="400">
+</div>
+
 ## Orthonormal
 
 If we need an *orthonormal* basis instead of just an *orthogonal* basis, we simply normalize each vector at the end (divide each vector by its length). 
