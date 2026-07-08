@@ -25,7 +25,7 @@ There is no solution, so these three points are *not* colinear. We can verify th
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
-<img src="https://github.com/user-attachments/assets/94cc71b8-b558-4cb7-80b6-3a8722adc73f" alt="not Colinear" width="400">
+<img src="https://github.com/user-attachments/assets/94cc71b8-b558-4cb7-80b6-3a8722adc73f" alt="not Colinear" width="200">
 </div>
 
 # Least Squares
