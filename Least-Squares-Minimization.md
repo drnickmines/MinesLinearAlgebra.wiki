@@ -1,6 +1,6 @@
 Consider the following simple question: are the points $\large (1,2), (2,4), \text{ and } (3,5)$ colinear? How can we tell? If $\large (1,2)$ is on the line $\large y=mx+b$, then the equation $\large b+m(1)=2$ holds.
 
-If $\large y=mb+b$ is a line containing all three points, then we'll be able to solve the three following equations for $\large m$ and $\large b$:
+If $\large y=mx+b$ is a line containing all three points, then we'll be able to solve the three following equations for $\large m$ and $\large b$:
 
 $$\large \begin{split}
 b+m = 2\\
@@ -33,12 +33,12 @@ There is no solution, so these three points are *not* colinear. We can verify th
 
 The example above shows one scenario where we end up with an inconsistent system. It's a fairly common predicament. We want a solution, but there isn't one! 
 
-Here's what we do. There is no $\large \vec{x}$ such that $\large A\vec{x}=\vec{b}$, but...is there an $\large \vec{x}$ that gets close? Maybe close is good enough. Of all the possible vectors $\large \vec{x}$ is there one that minimizes the distance between $\large A\vec{x}$ and $\large \vec{b}$? 
+Here's what we do. There is no $\large \vec{x}$ such that $\large A\vec{x}=\vec{b}$, but...is there an $\large \vec{x}$ that gets close? Maybe close is good enough. Of all the possible vectors $\large \vec{x}$, is there one that minimizes the distance between $\large A\vec{x}$ and $\large \vec{b}$? 
 
 >**Definition:** The $\vec{x}$ that minimizes the distance $\large \lVert A\vec{x}-\vec{b} \rVert$ is called the *Least Squares* solution to $\large A\vec{x}=\vec{b}$. The problem of minimizing this distance is called a *Least Squares Problem*. 
 
 >[!NOTE]
->If $\large A\vec{x}=\vec{b}$ is inconsistent, the solution of the least squares problem gives us the "closest thing" to a solution of $\large A\vec{x}=\vec{b}$. We say "least squares" because the norm we minimize is a squareroot of the sum of the squares of the differences of the components. So...there's a lot of squares in that thing we minimize!
+>If $\large A\vec{x}=\vec{b}$ is inconsistent, the solution of the least squares problem gives us the "closest thing" to a solution of $\large A\vec{x}=\vec{b}$. We say "least squares" because the norm we minimize is a square root of the sum of the squares of the differences of the components. So...there's a lot of squares in that thing we minimize!
 
 ## Least Squares Solutions
 
@@ -58,12 +58,12 @@ Let's summarize what we derived in the video with a theorem:
 
 >**Theorem:** Let $\large A$ be an $\large m\times n$ matrix, and let $\large \vec{b}$ be $\large m\times 1$. Then the least squares solution of $\large A\vec{x}=\vec{b}$ is found by solving the *normal equations*:
 
-$$\large A^TA\vec{x}=\vec{b}$$
+$$\large A^TA\vec{x}=A^T\vec{b}$$
 
 >As long as the columns of $\large A$ are linearly independent, the normal equations are consistent.
 
 >[!NOTE]
->$\large A^T$ is an $\large n\times m$ matrix, so $\large A^TA$ is $\large n\times n$. 
+>$\large A^T$ is an $\large n\times m$ matrix, so $\large A^TA$ is $\large n\times n$ and $\large A^\vec{b}$ is $\large n\times 1$. 
 
 ## Back to the Example
 
@@ -98,10 +98,10 @@ In the example we just concluded, the three points are not colinear. We can't fi
 Suppose we have data $\large (x_1,y_1),(x_2,y_2),\dots,(x_m,y_m)$, and we'd like to find the equation of the parabola that is a best fit to this data. A parabola in general looks like $\large f(x) = a_0+a_1x+a_2x^2$. If we plug our points into this equation, we get a system of equations that is overdetermined and likely to be inconsistent:
 
 $$\large \begin{split}
-a_0+a_1x_1+a_2x_1&=y_1\\
-a_0+a_1x_2+a_2x_2&=y_2\\
+a_0+a_1x_1+a_2x_1^2&=y_1\\
+a_0+a_1x_2+a_2x_2^2&=y_2\\
 \quad \vdots \quad\quad \vdots \quad &\vdots \\
-a_0+a_1x_m+a_2x_m&=y_m\\
+a_0+a_1x_m+a_2x_m^2&=y_m\\
 \end{split}
 $$
 
