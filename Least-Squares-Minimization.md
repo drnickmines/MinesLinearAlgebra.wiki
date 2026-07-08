@@ -91,9 +91,9 @@ $$
 We can now find a least squares solution to this system, which we do in the video:
 
 <div align="center">
-      <a href="https://youtu.be/pBerQz5YtNs">
+      <a href="https://youtu.be/mb0AcDdAtV4">
      <img 
-      src="https://img.youtube.com/vi/pBerQz5YtNs/0.jpg" 
+      src="https://img.youtube.com/vi/mb0AcDdAtV4/0.jpg" 
       alt="LS Example" 
       style="width:100%;">
       </a>
