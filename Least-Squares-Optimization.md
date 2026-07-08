@@ -15,11 +15,11 @@ $$\large \begin{bmatrix}
 1 & 1 & : & 2\\
 1 & 2 & : & 4\\
 1 & 3 & : & 5\\
-\end{bamtrix}\sim\begin{bmatrix}
+\end{bmatrix}\sim\begin{bmatrix}
 1 & 0 & : & 0\\
 0 & 1 & : & 0\\
 0 & 0 & : & 1\\
-\end{bamtrix}
+\end{bmatrix}
 $$
 
 There is no solution, so these three points are *not* colinear. We can verify this with a plot of the three points:
