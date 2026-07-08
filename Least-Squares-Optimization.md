@@ -45,4 +45,4 @@ Our goal is to minimize $\large \lVert A\vec{x}-\vec{b} \rVert$ when $\large A\v
 
 What we want is the vector in $\large \text{Col}(A)$ that is closest to $\large \vec{b}$. We have a name for this! What we want is the projection of $\large \vec{b}$ onto $\large \text{Col}(A)%. We want to solve this system instead:
 
-$$\large A\vec{x}=\hat{b}=\text{proj}\vec{b}$$
+$$\large A\vec{x}=\hat{b}=\text{proj}_{\text{Col}(A)}\vec{b}$$
