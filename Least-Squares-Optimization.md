@@ -43,6 +43,25 @@ Here's what we do. There is no $\large \vec{x}$ such that $\large A\vec{x}=\vec{
 
 Our goal is to minimize $\large \lVert A\vec{x}-\vec{b} \rVert$ when $\large A\vec{x}=\vec{b}$ is inconsistent. Since the system is inconsistent, we know $\large \vec{b}$ is *not* in $\large \text{Col}(A)$.
 
-What we want is the vector in $\large \text{Col}(A)$ that is closest to $\large \vec{b}$. We have a name for this! What we want is the projection of $\large \vec{b}$ onto $\large \text{Col}(A)%. We want to solve this system instead:
+What we want is the vector in $\large \text{Col}(A)$ that is closest to $\large \vec{b}$. We have a name for this! What we want is the projection of $\large \vec{b}$ onto $\large \text{Col}(A)$. We want to solve this system instead:
 
 $$\large A\vec{x}=\hat{b}=\text{proj}_{\text{Col}(A)}\vec{b}$$
+
+This system is guaranteed to be consistent, because $\large \hat{b}$ is in the column space of $\large A$. Wooo! We have a consistent system! But how do we solve it? There is a slick way to do it without calculating $\large \hat{b}$ or worrying about $\large \text{Col}(A)$. The video shows this slick approach:
+
+VIDEO
+
+## Summary
+
+Let's summarize what we derived in the video with a theorem:
+
+>**Theorem:** Let $\large A$ be an $\large m\times n$ matrix, and let $\large \vec{b}$ be $\large m\times 1$. Then the least squares solution of $\large A\vec{x}=\vec{b}$ is found by solving the *normal equations*:
+
+$$\large A^TA\vec{x}=\vec{b}$$
+
+>As long as the columns of $\large A$ are linearly independent, the normal equations are consistent.
+
+>[!NOTE]
+>Notice that $\large A^T$ is an $\large n\times m$ matrix, so $\large A^TA$ is $\large n\times n$. 
+
+
