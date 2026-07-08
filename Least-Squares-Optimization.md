@@ -86,7 +86,10 @@ VIDEO
 
 We see that the least squares solution gives us $\large b=\frac{2}{3}$ and $\large m=\frac{3}{2}$. The plot of the least squares line is here:
 
-IMAGE
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/8f571ad2-8092-40e8-90ab-ab0097b3003a" alt="LS Line" width="200">
+</div>
 
 ## Least Squares Best Fits
 
@@ -117,6 +120,10 @@ y_m\\
 \end{bmatrix}
 $$
 
+We can now just solve the normal equations $\large A^TA\vec{x}=\vec{b}$ and get $\large a_0, a_1, a_2$, the coefficients for the best fitting parabola to our data. 
+
+>[!NOTE]
+>We can find the best fit of any linear form in this way.
 
 ## Least Squares in Other Settings
 
