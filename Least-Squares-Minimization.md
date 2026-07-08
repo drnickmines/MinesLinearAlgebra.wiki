@@ -38,7 +38,7 @@ Here's what we do. There is no $\large \vec{x}$ such that $\large A\vec{x}=\vec{
 >**Definition:** The $\vec{x}$ that minimizes the distance $\large \lVert A\vec{x}-\vec{b} \rVert$ is called the *Least Squares* solution to $\large A\vec{x}=\vec{b}$. The problem of minimizing this distance is called a *Least Squares Problem*. 
 
 >[!NOTE]
->If $\large A\vec{x}=\vec{b}$ is inconsistent, the solution of the least squares problem gives us the "closest thing" to a solution of $\large A\vec{x}=\vec{b}$.
+>If $\large A\vec{x}=\vec{b}$ is inconsistent, the solution of the least squares problem gives us the "closest thing" to a solution of $\large A\vec{x}=\vec{b}$. We say "least squares" because the norm we minimize is a squareroot of the sum of the squares of the differences of the components. So...there's a lot of squares in that thing we minimize!
 
 ## Least Squares Solutions
 
@@ -127,6 +127,15 @@ We can now just solve the normal equations $\large A^TA\vec{x}=\vec{b}$ and get 
 
 ## Least Squares in Other Settings
 
+We've seen examples of using least squares minimization to find curves of best fit. This is a massive application in most STEM fields. Notably, this forms the backbone of statistics and data science. Least squares solutions are at the heart of the field of machine learning.
+
+But we can use least squares in *any* setting where we have an inconsistent system. In the absence of a solution, we can find the closest thing. It's a powerful idea that relies heavily on the ideas of subspaces (the column and null spaces in particular) and orthogonal projections of vectors. This is why we develop theory in linear algebra...there's a payoff.
+
+# Section Outcomes
+
+I can:
+* Set up the normal equations for an inconsistent system.
+* Set up and/or solve the normal equations to find a best fitting curve for a given dataset.
 
 
 
