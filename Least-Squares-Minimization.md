@@ -120,7 +120,7 @@ y_m\\
 \end{bmatrix}
 $$
 
-We can now just solve the normal equations $\large A^TA\vec{x}=\vec{b}$ and get $\large a_0, a_1, a_2$, the coefficients for the best fitting parabola to our data. 
+We can now just solve the normal equations $\large A^TA\vec{x}=A^T\vec{b}$ and get $\large a_0, a_1, a_2$, the coefficients for the best fitting parabola to our data. 
 
 >[!NOTE]
 >We can find the best fit of any linear form in this way.
