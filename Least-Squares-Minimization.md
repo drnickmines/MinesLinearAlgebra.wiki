@@ -50,7 +50,15 @@ $$\large A\vec{x}=\hat{b}=\text{proj}_{\text{Col}(A)}\vec{b}$$
 
 This system is guaranteed to be consistent, because $\large \hat{b}$ is in the column space of $\large A$. Wooo! We have a consistent system! But how do we solve it? There is a slick way to do it without calculating $\large \hat{b}$ or worrying about $\large \text{Col}(A)$. We need the [*Four Subpace Theorem*](https://github.com/drnickmines/MinesLinearAlgebra/wiki/Orthogonality-in-Linear-Algebra#the-four-subspace-theorem) we learned in our lecture on orthogonality. The video shows this slick approach:
 
-VIDEO
+<div align="center">
+      <a href="https://youtu.be/pBerQz5YtNs">
+     <img 
+      src="https://img.youtube.com/vi/pBerQz5YtNs/0.jpg" 
+      alt="Derivation of Normal Equations" 
+      style="width:100%;">
+      </a>
+    </div>
+
 
 ## Summary
 
@@ -82,7 +90,14 @@ $$
 
 We can now find a least squares solution to this system, which we do in the video:
 
-VIDEO
+<div align="center">
+      <a href="https://youtu.be/pBerQz5YtNs">
+     <img 
+      src="https://img.youtube.com/vi/pBerQz5YtNs/0.jpg" 
+      alt="LS Example" 
+      style="width:100%;">
+      </a>
+    </div>
 
 We see that the least squares solution gives us $\large b=\frac{2}{3}$ and $\large m=\frac{3}{2}$. The plot of the least squares line is here:
 
