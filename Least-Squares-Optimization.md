@@ -20,6 +20,7 @@ $$\large \begin{bmatrix}
 0 & 1 & : & 0\\
 0 & 0 & : & 1\\
 \end{bamtrix}
+$$
 
 There is no solution, so these three points are *not* colinear. We can verify this with a plot of the three points:
 
