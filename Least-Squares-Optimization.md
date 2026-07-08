@@ -43,4 +43,4 @@ Here's what we do. There is no $\large \vec{x}$ such that $\large A\vec{x}=\vec{
 
 Our goal is to minimize $\large \lVert A\vec{x}-\vec{b} \rVert$ when $\large A\vec{x}=\vec{b}$ is inconsistent. Since the system is inconsistent, we know $\large \vec{b}$ is *not* in $\large \text{Col}(A)$.
 
-What we want is the vector in $\large \text{Col}(A)$ that is closest to $\large \vec{b}$. We have a name for this! What we want is the projection of $\large \vec{b}$ onto $\large \text{Col}(A)%, $\large \text{proj}_{\text{Col}(A)}\vec{b}$.
+What we want is the vector in $\large \text{Col}(A)$ that is closest to $\large \vec{b}$. We have a name for this! What we want is the projection of $\large \vec{b}$ onto $\large \text{Col}(A)%, or $\large \text{proj}_{\text{Col}(A)}\vec{b}$.
