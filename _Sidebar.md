@@ -35,6 +35,8 @@
 
 # What if There's No Solution?
 
+[Least Squares Minimization](https://github.com/drnickmines/MinesLinearAlgebra/wiki/Least-Squares-Minimization)
+
 # Geometry of Matrices
 
 # Eigenstuff
