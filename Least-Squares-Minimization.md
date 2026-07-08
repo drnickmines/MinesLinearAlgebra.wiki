@@ -3,9 +3,9 @@ Consider the following simple question: are the points $\large (1,2), (2,4), \te
 If $\large y=mx+b$ is a line containing all three points, then we'll be able to solve the three following equations for $\large m$ and $\large b$:
 
 $$\large \begin{split}
-b+m = 2\\
-b+2m = 4\\
-b+3m = 5\\
+b+m &= 2\\
+b+2m &= 4\\
+b+3m &= 5\\
 \end{split}
 $$
 
