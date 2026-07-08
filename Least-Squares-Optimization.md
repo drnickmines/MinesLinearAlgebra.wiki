@@ -63,6 +63,63 @@ $$\large A^TA\vec{x}=\vec{b}$$
 >As long as the columns of $\large A$ are linearly independent, the normal equations are consistent.
 
 >[!NOTE]
->Notice that $\large A^T$ is an $\large n\times m$ matrix, so $\large A^TA$ is $\large n\times n$. 
+>$\large A^T$ is an $\large n\times m$ matrix, so $\large A^TA$ is $\large n\times n$. 
+
+## Back to the Example
+
+In the example to start this lesson, we had an inconsistent system $\large A\vec{x}=\vec{b}$:
+
+$$\large A= \begin{bmatrix}
+1 & 1 \\
+1 & 2 \\
+1 & 3 \\
+\end{bmatrix}, \vec{b}= \begin{bmatrix}
+ 2 \\
+ 4 \\
+ 5 \\
+\end{bmatrix}
+$$
+
+We can now find a least squares solution to this system, which we do in the video:
+
+VIDEO
+
+We see that the least squares solution gives us $\large b=\frac{2}{3}$ and $\large m=\frac{3}{2}$. The plot of the least squares line is here:
+
+IMAGE
+
+## Least Squares Best Fits
+
+In the example we just concluded, the three points are not colinear. We can't find a line that passes through each point. Instead, we found a least squares solution, and that gave us the "best fitting" line to the three points. This is a very common application of least squares.
+
+Suppose we have data $\large (x_1,y_1),)(x_2,y_2),\dots,(x_m,y_m)$, and we'd like to find the equation of the parabola that is a best fit to this data. A parabola in general looks like $\large f(x) = a_0+a_1x+a_2x^2$. If we plug our points into this equation, we get a system of equations that is overdetermined and likely to be inconsistent:
+
+$$\large \split
+a_0+a_1x_1+a_2x_1&=y1\\
+a_0+a_1x_2+a_2x_2&=y2\\
+&\vdots \\
+a_0+a_1x_m+a_2x_m&=ym\\
+\end{split}
+$$
+
+If we write this in matrix notation, we have:
+
+$$\large A=\begin{bmatrix}
+1 & x_1 & x_1^2\\
+1 & x_2 & x_2^2\\
+\vdots & \vdots & \vdots \\
+1 & x_m & x_m^2\\
+\end{bmatrix}, \vec{b}=\begin{bmatrix}
+y_1\\
+y_2\\
+\vdots\\
+y_m\\
+\end{bmatrix}
+$$
+
+
+## Least Squares in Other Settings
+
+
 
 
