@@ -94,11 +94,11 @@ In the example we just concluded, the three points are not colinear. We can't fi
 
 Suppose we have data $\large (x_1,y_1),)(x_2,y_2),\dots,(x_m,y_m)$, and we'd like to find the equation of the parabola that is a best fit to this data. A parabola in general looks like $\large f(x) = a_0+a_1x+a_2x^2$. If we plug our points into this equation, we get a system of equations that is overdetermined and likely to be inconsistent:
 
-$$\large \split
-a_0+a_1x_1+a_2x_1&=y1\\
-a_0+a_1x_2+a_2x_2&=y2\\
+$$\large \begin{split}
+a_0+a_1x_1+a_2x_1&=y_1\\
+a_0+a_1x_2+a_2x_2&=y_2\\
 &\vdots \\
-a_0+a_1x_m+a_2x_m&=ym\\
+a_0+a_1x_m+a_2x_m&=y_m\\
 \end{split}
 $$
 
