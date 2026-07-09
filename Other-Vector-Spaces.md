@@ -111,7 +111,7 @@ Here's an interesting hierarchy of function subspaces:
 <img src="https://github.com/user-attachments/assets/ed11efcc-c264-49a5-b1a6-aa8a7a5e682b" alt="VennFunctions" width="600">
 </div>
 
-The idea of function spaces opens up many STEM applications, especially in data science and differntial equations (so, all of hydrology, aerospace, and electrical engineering). There is one function space that is particularly useful and well-known:
+The idea of function spaces opens up many STEM applications, especially in data science and differential equations (so, all of hydrology, aerospace, and electrical engineering). There is one function space that is particularly useful and well-known:
 
 >**Definition:** The vector space of $\large L_2$ functions is the set of all functions $\large f$ on $\large [0,2\pi]$ such that $\large \displaystyle \int_{0}^{2\pi} \left|f(x)\right|^2 dx<\infty$. This set is also called the set of *square integrable* functions. 
 
