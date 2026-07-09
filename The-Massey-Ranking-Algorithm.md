@@ -165,7 +165,7 @@ where $\large M$ is an $\large n\times n$ matrix with the structure outlined abo
 
 Remember that the rank of a matrix (the dimension of the column space, or the number of linearly independent rows or columns of a matrix) is a measure of how much redundant information is in the matrix. Our matrix $\large M$ is $\large n\times n$, but it's rank is only $\large n-1$. We have $\large n$ total rows but only $\large (n-1)$ linearly independent rows! There is redundent information in our system! The result is that $\large M\vec{r}=\vec{p}$ has infinitely many solutions (there is a free variable in the solution). 
 
-Massey's solution to this issue was to simply throw out one row (since it contains redundant information) and to replace it with a row of 1's (with a zero in the corresponding spot in $\large \vec{p}). For our example, we have:
+Massey's solution to this issue was to simply throw out one row (since it contains redundant information) and to replace it with a row of 1's (with a zero in the corresponding spot in $\large \vec{p}$). For our example, we have:
 
 $$\large \begin{bmatrix}
 3 & -1 & -1 & 0 & 0 & -1\\
@@ -199,7 +199,7 @@ $$
 
 The result of this is a new matrix $\large M$ with full rank $\large n$. What does this new, invented row do to our system of equations? The equation from that row is just:
 
-$$r_1+r_2+r_3+r_4+r_5+r_6=0$
+$$r_1+r_2+r_3+r_4+r_5+r_6=0$$
 
 It simply forces the rankings to add up to zero; it doesn't affect them otherwise.
 
