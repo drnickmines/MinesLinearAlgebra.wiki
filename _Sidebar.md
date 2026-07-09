@@ -37,6 +37,8 @@
 
 [Least Squares Minimization](https://github.com/drnickmines/MinesLinearAlgebra/wiki/Least-Squares-Minimization)
 
+[Massey Ranking Algorithm](https://github.com/drnickmines/MinesLinearAlgebra/wiki/The-Massey-Ranking-Algorithm)
+
 # Geometry of Matrices
 
 # Eigenstuff
