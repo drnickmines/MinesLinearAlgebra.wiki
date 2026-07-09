@@ -48,24 +48,53 @@ As we develop this method, it will be helpful to keep a running example. We'll u
 | **Ole Miss** | - | 26-29 | 27-3 | - | - | - |
 | **Mizzou** | 0-34 | - | 30-34 | 10-41 | - | - |
 
-In this small case, we have $\large n=6 teams$ and $\large m=10$ games. Our system of equations is:
+In this small case, we have $\large n=6$ teams and $\large m=10$ games. Our overdetermined system of equations is:
 
 $$\large \begin{array}{cccccccccccr}
-r_1 & - & r_2 &   &     &   &     &   &     &   &     & = & -29 \\
-r_1 &   &     & - & r_3 &   &     &   &     &   &     & = & 3   \\
-r_1 &   &     &   &     & - & r_4 &   &     &   &     & = & -15 \\
-r_1 &   &     &   &     &   &     & - & r_5 &   &     & = & 3   \\
-r_1 &   &     &   &     &   &     &   &     & - & r_6 & = & 2   \\
-    &   & r_2 & - & r_3 &   &     &   &     &   &     & = & -2  \\
-    &   & r_2 &   &     & - & r_4 &   &     &   &     & = & -3  \\
-    &   & r_2 &   &     &   &     & - & r_5 &   &     & = & 24  \\
-    &   & r_2 &   &     &   &     &   &     & - & r_6 & = & 4   \\
-    &   &     &   & r_3 & - & r_4 &   &     &   &     & = & 13  \\
-    &   &     &   & r_3 &   &     & - & r_5 &   &     & = & -24 \\
-    &   &     &   & r_3 &   &     &   &     & - & r_6 & = & 31  \\
-    &   &     &   &     &   & r_4 & - & r_5 &   &     & = & -3  \\
-    &   &     &   &     &   & r_4 &   &     & - & r_6 & = & 24  \\
-    &   &     &   &     &   &     &   & r_5 & - & r_6 & = & 24  
+r_1 & - & r_2 &   &     &   &     &   &     &   &     & = & 29 \\
+r_1 &   &     & - & r_3 &   &     &   &     &   &     & = & 2  \\
+r_1 &   &     &   &     &   &     &   &     & - & r_6 & = & 34 \\
+    &   & r_2 & - & r_3 &   &     &   &     &   &     & = & 3  \\
+    &   & r_2 &   &     & - & r_4 &   &     &   &     & = & -15\\
+    &   & r_2 &   &     &   &     & - & r_5 &   &     & = & 3  \\
+    &   &     &   & r_3 & - & r_4 &   &     &   &     & = & 24  \\
+    &   &     &   & r_3 &   &     & - & r_5 &   &     & = & -24  \\
+    &   &     &   & r_3 &   &     &   &     & - & r_6 & = & 4   \\
+    &   &     &   &     &   & r_4 &   &     & - & r_6 & = & 11  \\
 \end{array}
+$$
+
+If we write this as $\large A\vec{x}=\vec{b}$, we have:
+
+$$\large \begin{bmatrix}
+1 & -1 & 0 & 0 & 0 & 0\\
+1 & 0 & -1 & 0 & 0 & 0\\
+1 & 0 & 0 & 0 & 0 & -1\\
+0 & 1 & -1 & 0 & 0 & 0\\
+0 & 1 & 0 & -1 & 0 & 0\\
+0 & 1 & 0 & 0 & -1 & 0\\
+0 & 0 & 1 & -1 & 0 & 0\\
+0 & 0 & 1 & 0 & -1 & 0\\
+0 & 0 & 1 & 0 & 0 & -1\\
+0 & 0 & 0 & 1 & 0 & -1\\
+\end{bmatrix}\begin{bmatrix}
+r_1\\
+r_2\\
+r_3\\
+r_4\\
+r_5\\
+r_6\\
+\end{bmatrix}=\begin{bmatrix}
+29\\
+2\\
+34\\
+3\\
+-15\\
+3\\
+24\\
+-24\\
+4\\
+11\\
+\end{bmatrix}
 $$
 
