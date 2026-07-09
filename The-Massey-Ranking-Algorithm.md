@@ -39,10 +39,8 @@ We will have one equation like the one above for every game played in the season
 
 As we develop this method, it will be helpful to keep a running example. We'll use a set of games from the 2024 SEC college football season. There were 6 teams that all finished with a 5-3 record (that's 5 wins and 3 losses) in the conference that season. How do we rank them if they had the same record? Here's the information we'll use:
 
-$$\begin{tabular}{}|c|c|c|c|c|c|c|}\hline
- & Alabama & LSU & USC & A\&M & Ole Miss & Mizzou \\ \hline
-Alabama & & 42-13 & 27-25 & & & 34-0 \\ \hline
-\end{tabular}
-$$
+| | Alabama | LSU | USC | A&M | Ole Miss | Mizzou |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Alabama** | | 42-13 | 27-25 | | | 34-0 |
 
 
