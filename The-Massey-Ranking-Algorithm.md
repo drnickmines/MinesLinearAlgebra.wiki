@@ -26,6 +26,11 @@ Ranking sports teams is a difficult problem because it usally involves inconsist
 
 Clearly, Wake is better than NC State, and NS State is better than VaTech, and VaTech is better than Wake...this is inconsistent! Now imagine a season with over 800 games! It's very overdetermined.
 
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/2abab00d-f941-428e-80bc-dcda6266fd36" alt="rock paper scissors" width="250">
+</div>
+
 # Massey Ranking Algorithm
 
 In the 1990's, Ken Massey, then a graduate student in mathematics and Virginia Tech, developed a ranking system based on least squares solutions. 
