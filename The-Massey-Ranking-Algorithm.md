@@ -8,6 +8,12 @@ Ranking is a simple idea: put a list of things in order of importance. A good de
 * Universities (US News and World Report rankings)
 * Video games (I'm Bronze in Overwatch)
 
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/285384c4-f2e5-459d-843c-8243d3db8dc7" alt="ranking" width="400">
+<img src="https://github.com/user-attachments/assets/28d66da8-3687-4e3b-8264-573fa81ee6a3" alt="rankSchool" width="400">
+</div>
+
 In this lesson, we'll learn about a widely used algorithm to rank sports teams.
 
 # Ranking Sports Teams: Inconsistent
@@ -199,7 +205,7 @@ $$
 
 The result of this is a new matrix $\large M$ with full rank $\large n$. What does this new, invented row do to our system of equations? The equation from that row is just:
 
-$$r_1+r_2+r_3+r_4+r_5+r_6=0$$
+$$\large r_1+r_2+r_3+r_4+r_5+r_6=0$$
 
 It simply forces the rankings to add up to zero; it doesn't affect them otherwise.
 
