@@ -80,7 +80,7 @@ $$
 
 4. We follow our pattern and remove the part of $\large\vec{x}_3$ that is aligned with $\large\vec{v}_1$ and $\large \vec{v}_2$, leaving a $\large \vec{v}_3$ that is orthogonal to both. 
 
-$$\large\displaystyle \vec{v}_3=\vec{x}_3-\text{proj}_{W_2}\vec{x}_3=\vec{x}_3-\left(\frac{\vec{x}_3\cdot\vec{v}_1}{\lVert \vec{v}_1 \rVert ^2}\vec{v}_1-\frac{\vec{x}_3\cdot\vec{v}_2}{\lVert \vec{v}_2 \rVert ^2}\vec{v}_2\right)$$
+$$\large\displaystyle \vec{v}_3=\vec{x}_3-\text{proj}_{W_2}\vec{x}_3=\vec{x}_3-\left(\frac{\vec{x}_3\cdot\vec{v}_1}{\lVert \vec{v}_1 \rVert ^2}\vec{v}_1+\frac{\vec{x}_3\cdot\vec{v}_2}{\lVert \vec{v}_2 \rVert ^2}\vec{v}_2\right)$$
 
 This is:
 
