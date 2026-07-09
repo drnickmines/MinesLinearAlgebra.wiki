@@ -3,7 +3,7 @@ Today we will see an application of least squares that is *not* finding a best f
 Ranking is a simple idea: put a list of things in order of importance. A good deal of money and effort is put into ranking:
 
 * Sports teams
-* Internet pages (how does a serch engine know which of a million pages about linear algebra it should show us first?)
+* Internet pages (how does a search engine know which of a million pages about linear algebra it should show us first?)
 * Business (what things should we prioritize in our marketing?)
 * Universities (US News and World Report rankings)
 * Video games (I'm Bronze in Overwatch)
@@ -18,13 +18,13 @@ In this lesson, we'll learn about a widely used algorithm to rank sports teams.
 
 # Ranking Sports Teams: Inconsistent
 
-Ranking sports teams is a difficult problem because it usally involves inconsistent data. Consider this small example from the 2025 college football season:
+Ranking sports teams is a difficult problem because it usually involves inconsistent data. Consider this small example from the 2025 college football season:
 
 * Wake beat NC State 34-24
 * NC State beat VaTech 32-21
 * VaTech beat Wake 30-23
 
-Clearly, Wake is better than NC State, and NS State is better than VaTech, and VaTech is better than Wake...this is inconsistent! Now imagine a season with over 800 games! It's very overdetermined.
+Clearly, Wake is better than NC State, and NC State is better than VaTech, and VaTech is better than Wake...this is inconsistent! Now imagine a season with over 800 games! It's very overdetermined.
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
@@ -174,7 +174,7 @@ where $\large M$ is an $\large n\times n$ matrix with the structure outlined abo
 
 ## An Issue with Rank
 
-Remember that the rank of a matrix (the dimension of the column space, or the number of linearly independent rows or columns of a matrix) is a measure of how much redundant information is in the matrix. Our matrix $\large M$ is $\large n\times n$, but it's rank is only $\large n-1$. We have $\large n$ total rows but only $\large (n-1)$ linearly independent rows! There is redundent information in our system! The result is that $\large M\vec{r}=\vec{p}$ has infinitely many solutions (there is a free variable in the solution). 
+Remember that the rank of a matrix (the dimension of the column space, or the number of linearly independent rows or columns of a matrix) is a measure of how much redundant information is in the matrix. Our matrix $\large M$ is $\large n\times n$, but it's rank is only $\large n-1$. We have $\large n$ total rows but only $\large (n-1)$ linearly independent rows! There is redundant information in our system! The result is that $\large M\vec{r}=\vec{p}$ has infinitely many solutions (there is a free variable in the solution). 
 
 Massey's solution to this issue was to simply throw out one row (since it contains redundant information) and to replace it with a row of 1's (with a zero in the corresponding spot in $\large \vec{p}$). For our example, we have:
 
