@@ -124,6 +124,9 @@ There are some patterns here. The following always ends up being true:
 * For the diagonal entries: $\large M_{i,i}=$ the number of games played by team $\large i$.
 * For the other entries: $\large M_{i,j}=$ the negative of the number of games played by team $\large i$ against team $\large j$.
 
+>[!NOTE]
+>In college football, teams typically only play each other once, so we have a lot of -1's in the matrix above. In other sports, say baseball or basketball, teams play each other more than once, so those numbers would look different.
+
 For our example, the full normal equations are:
 
 $$\large \begin{bmatrix}
@@ -160,7 +163,7 @@ where $\large M$ is an $\large n\times n$ matrix with the structure outlined abo
 
 ## An Issue with Rank
 
-Remember that the rank of a matrix (the dimension of the column space, or the number of linearly independent rows or columns of a matrix) is a measure of how much redundant information is in the matrix. Our matrix $\large M$ is $\large n\times n$, but it's rank is only $\large n-1$. *We have $\large n$ total rows but only $\large (n-1)$ linearly independent rows!* There is redundent information in our system! The result is that $\large M\vec{r}=\vec{p}$ has infinitely many solutions (there is a free variable in the solution). 
+Remember that the rank of a matrix (the dimension of the column space, or the number of linearly independent rows or columns of a matrix) is a measure of how much redundant information is in the matrix. Our matrix $\large M$ is $\large n\times n$, but it's rank is only $\large n-1$. We have $\large n$ total rows but only $\large (n-1)$ linearly independent rows! There is redundent information in our system! The result is that $\large M\vec{r}=\vec{p}$ has infinitely many solutions (there is a free variable in the solution). 
 
 Massey's solution to this issue was to simply throw out one row (since it contains redundant information) and to replace it with a row of 1's (with a zero in the corresponding spot in $\large \vec{p}). For our example, we have:
 
