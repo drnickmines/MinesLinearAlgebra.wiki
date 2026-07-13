@@ -41,5 +41,15 @@ $$\large T(\vec{u}) = A\vec{u}=\begin{bmatrix}
 \end{bmatrix}
  $$
 
+>[!NOTE]
+>Thinking of matrix multiplication as a function let's us think of $\large A$ as something that *acts on* vectors. We can consider the question: what does $\large A$ do to vectors?
+
+# Linear Transformations and Geometry
+
+In certain applications, particularly in fields where we represent images like computer graphics and 3D printing, linear transformations are used to move, stretch, rotate, and visualize objects.
+
+There are a few linear transformations of note that we can visualize geometrically.
+
+* A *shear* transformation: $\large A=\begin{bmatrix} 1 & 2 \\ 0 & 1\end{bmatrix}$
 
 
