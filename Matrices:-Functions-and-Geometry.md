@@ -121,27 +121,6 @@ $$
 
 If the coordinates $\large u_1$ and $\large u_2$ are positive, we see that the matrix has the effect of increasing the $\large x$ coordinate with no effect on the $\large y$ coordinate.
 
-This widget helps visualize different shear matrices:
-
-# Linear Transformations and Geometry
-
-... [Keep your existing text here] ...
-
-## Visualizing Matrices
-
->**Principle:** A linear transformation $\large A$ is completely defined by what it does to the unit basis vectors. The first column of $\large A$ is where $\large A$ sends $\large \hat{\imath}$, and the second column tells us exactly where $\large \hat{\jmath}$ lands.
-
-<GenerateWidget height="600px">
-{/* Reason: An interactive 2D linear transformation visualizer allows students to manipulate matrix elements (or presets like shear and rotation) and directly see the transformed grid lines and basis vectors, making the geometry concrete. */}
-```json
-{
-  "widgetSpec": {
-    "height": "600px",
-    "prompt": "**Objective:** Create an interactive 2D Linear Transformation Visualizer for linear algebra students.\n**Data State:** Initialize with a shear matrix where a11=1, a12=2, a21=0, a22=1. Track an input vector x at [1, 1].\n**Strategy:** Standard Layout with canvas on top/center and controls underneath.\n**Inputs:** \n1. Preset Dropdown: \"Custom\", \"Horizontal Shear (Text Example)\", \"90 Deg Counterclockwise Rotation\", \"Scaling (2x)\".\n2. Sliders for Matrix Elements (only active if Custom is selected): a11 (-3 to 3), a12 (-3 to 3), a21 (-3 to 3), a22 (-3 to 3).\n3. Sliders for Input Vector components: x1 (-2 to 2), x2 (-2 to 2).\n**Visuals/Behavior:** \n- Draw a 2D Cartesian grid structure with an X and Y axis spanning from -5 to 5.\n- Render the original unit grid or unit square, and show it warping dynamically into a transformed grid based on the current matrix elements.\n- Draw the original input vector (red line/arrow) and its transformed output vector (blue line/arrow).\n- Display the live vector calculation text nearby, mapping out exactly how [a11, a12; a21, a22] * [x1; x2] calculates out to the output components."
-  }
-}
-
-
 * A *rotation* transformation:
 
 $$\large A=\begin{bmatrix}
