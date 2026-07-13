@@ -2,4 +2,44 @@ We've learned the basics of matrices and operations. Here, we will see two ways 
 
 # Linear Transformations (Functions)
 
-A function is an object that assigns an output for any given input. The function $\large f(x)=x\sin(x)$, for example, is a function that takes a real number as an input and spits out a real number as an output. We say $\large f: \mathbb{R}\rightarrow\mathbb{R}$
+A function is an object that assigns an output for any given input. Here are two quick examples:
+
+* $\large f(x)=3x+2$. This is a linear function that takes a real number as an input and spits out a real number as an output. We say $\large f: \mathbb{R}\rightarrow\mathbb{R}$.
+* $\large f(\vec{x}) = \left<x_1+x_2,2x_1,3x_2\right>$, with $f:\mathbb{R}^2\rightarrow\mathbb{R}^3$.
+
+If we think about it, we can consider $\large A\vec{x}$ as a function too:
+
+$$\large f(\vec{x})=A\vec{x}$$
+
+>**Definition:** We call the function $\large A\vec{x}$ a *linear transformation*, and we typically write it as $\large T(\vec{x})$. If $\large A$ is $\large m\times n$, then $\large T:\mathbb{R}^n\rightarrow\mathbb{R}^m$.
+
+As an example, let's define $\large A$ and $\large \vec{u}$ as follows:
+
+%%\large A=\begin{bmatrix}
+1 & -3 \\
+3 & 5\\
+-1 & 7\\
+\end{bmatrix}, \vec{u}=\begin{bmatrix}
+2\\
+-1\\
+\end{bmatrix}
+$$
+
+Then we can compute $\large T(\vec{u})$:
+
+$$\large T(\vec{u}) = A\vec{u}=\begin{bmatrix}
+1 & -3 \\
+3 & 5\\
+-1 & 7\\
+\end{bmatrix}\begin{bmatrix}
+2\\
+-1\\
+\end{bmatrix}=\begin{bmatrix}
+5 \\
+1 \\
+-9\\
+\end{bmatrix}
+ $$
+
+
+
