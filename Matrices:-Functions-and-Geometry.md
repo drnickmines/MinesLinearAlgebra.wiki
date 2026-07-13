@@ -52,7 +52,11 @@ As mentioned, in fields such as computer graphics, we use linear transformations
 
 * A *shear* transformation: 
 
-$$\large A=\begin{bmatrix} 1 & 2 \\ 0 & 1\end{bmatrix}, \quad\quad \large T(\vec{x})=A\vec{x}$$
+$$\large A=\begin{bmatrix}
+1 & 2 \\ 
+0 & 1\\
+\end{bmatrix}, \quad\quad \large T(\vec{x})=A\vec{x}
+$$
 
 If we take the points $\large (0,0),(1,0), (1,0), (1,1)$ and use them as inputs into $\large T$, we get $\large (0,0), (1,0), (2,1), (3,1)$. In the image below, we can see the effect of multiplying by $\large A$. The red dots are the inputs, and the blue dots are the outputs:
 
