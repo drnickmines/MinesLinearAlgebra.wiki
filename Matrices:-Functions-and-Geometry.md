@@ -7,7 +7,7 @@ The topics in this lesson are particularly useful in fields where we represent i
 A function is an object that assigns an output for any given input. Here are two quick examples:
 
 * $\large f(x)=3x+2$. This is a linear function that takes a real number as an input and spits out a real number as an output. We say $\large f: \mathbb{R}\rightarrow\mathbb{R}$.
-* $\large f(\vec{x}) = \left<x_1+x_2,2x_1,3x_2\right>$, with $f:\mathbb{R}^2\rightarrow\mathbb{R}^3$.
+* $\large f(\vec{x}) = \left<x_1+x_2,2x_1,3x_2\right>$, with $\large f:\mathbb{R}^2\rightarrow\mathbb{R}^3$.
 
 If we think about it, we can consider $\large A\vec{x}$ as a function too:
 
