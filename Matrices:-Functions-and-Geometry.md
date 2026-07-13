@@ -124,6 +124,28 @@ $$
 
 This matrix rotates vectors $\large \theta$ degrees counterclockwise.
 
+## Multiple Transformations
+
+Consider the product:
+
+$$\large \begin{bmatrix}
+\cos(\theta) & -\sin(\theta)\\
+\sin(\theta) & \cos(\theta)\\
+\end{bmatrix}\begin{bmatrix}
+1 & 3 \\ 
+0 & 1\\
+\end{bmatrix}\begin{bmatrix}
+1 \\ 
+1 \\
+\end{bmatrix}
+$$
+
+This is one transformation followed by another. It will first shear the vector and then will rotate it. In the language of linear transformations, this correpsonds to a composition of functions. If we use $\theta = \frac{\pi}{3}$, we get the following (the initial vector in red, the sheared vector in blue, and the sheared and then rotated vector in green):
+
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/76e6e86c-9d33-4ead-9840-f8db6c967746" alt="composition" width="400">
+</div>
 
 ## Another Approach to the Geometry
 
@@ -141,3 +163,11 @@ This matrix is the linear transformation that takes $\large \hat{i}$ to $\large 
 <div style="display: flex; justify-content: center; gap: 20px;">
 <img src="https://github.com/user-attachments/assets/7ee2d4f3-2265-47a3-bb4e-01e0ae4dc327" alt="basis transform" width="400">
 </div>
+
+
+# Section Outcomes
+
+I can:
+* Represent matrix multiplication as a linear transformation.
+* Use the properties of linear transformations.
+* Recognize and use shear and rotation matrices to transform vectors.
