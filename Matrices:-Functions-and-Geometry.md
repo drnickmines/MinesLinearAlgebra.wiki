@@ -60,7 +60,7 @@ As mentioned, in fields such as computer graphics, we use linear transformations
 
 ## Visualizing Matrices
 
->**Principle:** A linear transformation $\large A$ is completely defined by what it does to the unit basis vectors. The first column of $\large A$ is where $\large A$ sends $\large \hat{i}$, and the second column tells us exactly where $\large \hat{j}$ lands.
+>**Principle:** A linear transformation $\large A$ is completely defined by what it does to the unit basis vectors. The first column of $\large A$ is where $\large A$ sends $\large \hat{\imath}$, and the second column tells us exactly where $\large \hat{\jmath}$ lands.
 
 Suppose we have the following $\large A$:
 
@@ -70,7 +70,7 @@ $$\large \begin{bmatrix}
 \end{bmatrix}
 $$
 
-This matrix is the linear transformation that takes $\large \hat{i}$ to $\large \left<2,3\right>$ and $\large \hat{j}$ to $\large \left<1,2\right>$. Here's the image of those transformations:
+This matrix is the linear transformation that takes $\large \hat{\imath}$ to $\large \left<2,3\right>$ and $\large \hat{\jmath}$ to $\large \left<1,2\right>$. Here's the image of those transformations:
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
@@ -89,7 +89,7 @@ $$\large A=\begin{bmatrix}
 \end{bmatrix}, \quad\quad \large T(\vec{x})=A\vec{x}
 $$
 
-By the guiding principle above, we see that $\large A$ will not change $\large\hat{\imath}$, but it will take $\large \hat{jmath}$ to $\large \left<2,1\right>$. 
+By the guiding principle above, we see that $\large A$ will not change $\large\hat{\imath}$, but it will take $\large \hat{\jmath}$ to $\large \left<2,1\right>$. 
 
 What does this mean for vectors that are not the standard unit basis vectors? If we take the points $\large (0,0),(1,0), (0,1), (1,1)$ and use them as inputs into $\large T$, we get $\large (0,0), (1,0), (2,1), (3,1)$. In the image below, we can see the effect of multiplying by $\large A$. The red dots are the inputs, and the blue dots are the outputs:
 
