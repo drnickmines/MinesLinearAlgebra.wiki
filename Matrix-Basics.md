@@ -165,6 +165,34 @@ $$\large \begin{bmatrix}
 \end{bmatrix}
 $$
 
+>[!NOTE]
+>There is another way to view matrix-vector multiplication. Look at the example above...we could have written this as a linear combination of the columns of $\large A$: 
+
+$$\large \begin{bmatrix}
+3 & 8 & 0\\
+-1 & 6 & -2\\
+\end{bmatrix} \begin{bmatrix}
+4 \\
+-3 \\
+1 \\ 
+\end{bmatrix}
+= 4\begin{bmatrix}
+3 \\
+-1\\
+\end{bmatrix}-3\begin{bmatrix}
+8 \\
+6\\
+\end{bmatrix}+\begin{bmatrix}
+0 \\
+-2\\
+\end{bmatrix}
+= \begin{bmatrix}
+-12 \\
+-24 \\ 
+\end{bmatrix}$$
+
+
+
 <!-- ## Multiplication as Linear Combinations (another way to see it...) -->
 
 # Special matrices (symmetric, orthogonal, diagonal, triangular, etc)
