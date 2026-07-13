@@ -89,5 +89,21 @@ $$
 If the points $\large u_1$ and $\large u_2$ are positive, we see that the matrix has the effect of increasing the $\large x$ coordinate with no effect on the $\large y$ coordinate.
 
 
-* 
+* A *rotation* transformation:
+
+$$\large A=\begin{bmatrix}
+0 & -1 \\ 
+1 & 0\\
+\end{bmatrix}, \quad\quad \large T(\vec{x})=A\vec{x}
+$$
+
+What does this matrix do to vectors? The images shows a set of three points (in red) and their transformed images in blue:
+
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/f1f2b0f9-10fb-4771-a2b3-069030bdb0e3" alt="rotation" width="400">
+</div>
+
+We see that $\large A$ rotates points 90 degrees counterclockwise.
+
 
