@@ -65,6 +65,17 @@ If we take the points $\large (0,0),(1,0), (0,1), (1,1)$ and use them as inputs 
 <img src="https://github.com/user-attachments/assets/c1e7246b-e64b-4dc9-8f7a-e79e3fc1df15" alt="genSol" width="400">
 </div>
 
+Remember that we can think of $\large A\vec{x}$ as a linear combination of the columns of $\large A$ (see [Matrix Basics](https://github.com/drnickmines/MinesLinearAlgebra/wiki/Matrix-Basics#matrix-vector-multiplication)). With this view, the shear transformation above looks like:
+
+$$\large T(\vec{u})=\begin{bmatrix}
+1 & 2 \\ 
+0 & 1\\
+\end{bmatrix}\begin{bmatrix}
+u_1 \\ 
+0 & 
+1\\
+\end{bmatrix}
+
 We see that the matrix has the effect of shifting points
 
 
