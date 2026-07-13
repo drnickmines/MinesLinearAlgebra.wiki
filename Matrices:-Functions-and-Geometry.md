@@ -1,12 +1,12 @@
 We've learned the basics of matrices and operations, especially matrix multiplication. Here, we will see a different way to interpret matrix multiplication. This leads to a set of matrices we can use for geometric representations of matrix multiplication. 
 
-The topics in this lesson are particularly useful in fields where we represent images like computer graphics and 3D printing. In these fields, matrix multiplication is used to move, stretch, rotate, and visualize objects.
+The topics in this lesson are particularly useful in fields where we represent images, like computer graphics and 3D printing. In these fields, matrix multiplication is used to move, stretch, rotate, and visualize objects.
 
 # Linear Transformations (Functions)
 
 A function is an object that assigns an output for any given input. Here are two quick examples:
 
-* $\large f(x)=3x+2$. This is a linear function that takes a real number as an input and spits out a real number as an output. We say $\large f: \mathbb{R}\rightarrow\mathbb{R}$.
+* $\large f(x)=3x$. This is a linear function that takes a real number as an input and spits out a real number as an output. We say $\large f: \mathbb{R}\rightarrow\mathbb{R}$.
 * $\large f(\vec{x}) = \left<x_1+x_2,2x_1,3x_2\right>$, with $\large f:\mathbb{R}^2\rightarrow\mathbb{R}^3$.
 
 If we think about it, we can consider $\large A\vec{x}$ as a function too:
@@ -44,7 +44,7 @@ $$\large T(\vec{u}) = A\vec{u}=\begin{bmatrix}
  $$
 
 >[!NOTE]
->Thinking of matrix multiplication as a function let's us think of $\large A$ as something that *acts on* vectors. We can consider the question: what does $\large A$ do to vectors?
+>Thinking of matrix multiplication as a function lets us think of $\large A$ as something that *acts on* vectors. We can consider the question: what does $\large A$ do to vectors?
 
 ## Properties of Linear Transformations
 
@@ -56,7 +56,30 @@ The following are true for any linear transformation:
 
 # Linear Transformations and Geometry
 
-As mentioned, in fields such as computer graphics, we use linear transformations to manipulate shapes and images. There are a few linear transformations of note that we can visualize geometrically.
+As mentioned, in fields such as computer graphics, we use linear transformations to manipulate shapes and images. We'll learn a general principle for visualizing the effect of a matrix on a vector, and then we'll see two specific common transformations.
+
+## Visualizing Matrices
+
+>**Principle:** A linear transformation $\large A$ is completely defined by what it does to the unit basis vectors. The first column of $\large A$ is where $\large A$ sends $\large \hat{i}$, and the second column tells us exactly where $\large \hat{j}$ lands.
+
+Suppose we have the following $\large A$:
+
+$$\large \begin{bmatrix}
+2 & 1\\
+3 & 2 \\
+\end{bmatrix}
+$$
+
+This matrix is the linear transformation that takes $\large \hat{i}$ to $\large \left<2,3\right>$ and $\large \hat{j}$ to $\large \left<1,2\right>$. Here's the image of those transformations:
+
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/7ee2d4f3-2265-47a3-bb4e-01e0ae4dc327" alt="basis transform" width="400">
+</div>
+
+## Common Transformations
+
+There are a few linear transformations of note that we can visualize geometrically.
 
 * A *shear* transformation: 
 
@@ -66,7 +89,9 @@ $$\large A=\begin{bmatrix}
 \end{bmatrix}, \quad\quad \large T(\vec{x})=A\vec{x}
 $$
 
-If we take the points $\large (0,0),(1,0), (0,1), (1,1)$ and use them as inputs into $\large T$, we get $\large (0,0), (1,0), (2,1), (3,1)$. In the image below, we can see the effect of multiplying by $\large A$. The red dots are the inputs, and the blue dots are the outputs:
+By the guiding principle above, we see that $\large A$ will not change $\large\hat{\imath}$, but it will take $\large \hat{jmath}$ to $\large \left<2,1\right>$. 
+
+What does this mean for vectors that are not the standard unit basis vectors? If we take the points $\large (0,0),(1,0), (0,1), (1,1)$ and use them as inputs into $\large T$, we get $\large (0,0), (1,0), (2,1), (3,1)$. In the image below, we can see the effect of multiplying by $\large A$. The red dots are the inputs, and the blue dots are the outputs:
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
@@ -94,8 +119,7 @@ u_2 \\
 \end{bmatrix}
 $$
 
-If the points $\large u_1$ and $\large u_2$ are positive, we see that the matrix has the effect of increasing the $\large x$ coordinate with no effect on the $\large y$ coordinate.
-
+If the coordinates $\large u_1$ and $\large u_2$ are positive, we see that the matrix has the effect of increasing the $\large x$ coordinate with no effect on the $\large y$ coordinate.
 
 * A *rotation* transformation:
 
@@ -105,7 +129,9 @@ $$\large A=\begin{bmatrix}
 \end{bmatrix}, \quad\quad \large T(\vec{x})=A\vec{x}
 $$
 
-What does this matrix do to vectors? The images shows a set of three points (in red) and their transformed images in blue:
+What does this matrix do to vectors? Again, we return to the guiding principle. This $\large A$ takes $\large \hat{\imath}$ to $\large \hat{\jmath}$, and it takes $\large \hat{\jmath}$ to $\large-\hat{\imath}$. 
+
+The image shows a set of three points (in red) and their transformed images in blue:
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
@@ -140,30 +166,12 @@ $$\large \begin{bmatrix}
 \end{bmatrix}
 $$
 
-This is one transformation followed by another. It will first shear the vector and then will rotate it. In the language of linear transformations, this correpsonds to a composition of functions. If we use $\theta = \frac{\pi}{3}$, we get the following (the initial vector in red, the sheared vector in blue, and the sheared and then rotated vector in green):
+This is one transformation followed by another. It will first shear the vector and then will rotate it. In the language of linear transformations, this corresponds to a composition of functions. If we use $\theta = \frac{\pi}{3}$, we get the following (the initial vector in red, the sheared vector in blue, and the sheared and then rotated vector in green):
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
 <img src="https://github.com/user-attachments/assets/76e6e86c-9d33-4ead-9840-f8db6c967746" alt="composition" width="400">
 </div>
-
-## Another Approach to the Geometry
-
-There's another way to investigate what $\large A$ does to $\large \vec{x}$. Suppose we have the following $\large A$:
-
-$$\large \begin{bmatrix}
-2 & 1\\
-3 & 2 \\
-\end{bmatrix}
-$$
-
-This matrix is the linear transformation that takes $\large \hat{i}$ to $\large \left<2,3\right>$ and $\large \hat{j}$ to $\large \left<1,2\right>$. Here's the image of those transformations:
-
-<p align="center"
-<div style="display: flex; justify-content: center; gap: 20px;">
-<img src="https://github.com/user-attachments/assets/7ee2d4f3-2265-47a3-bb4e-01e0ae4dc327" alt="basis transform" width="400">
-</div>
-
 
 # Section Outcomes
 
