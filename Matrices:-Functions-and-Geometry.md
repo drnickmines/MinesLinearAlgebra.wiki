@@ -72,9 +72,16 @@ $$\large T(\vec{u})=\begin{bmatrix}
 0 & 1\\
 \end{bmatrix}\begin{bmatrix}
 u_1 \\ 
-0 & 
-1\\
-\end{bmatrix}
+u_2 \\
+\end{bmatrix}=
+\begin{bmatrix}
+1 \\ 
+0 \\
+\end{bmatrix}u_1+\begin{bmatrix}
+2 \\ 
+1 \\
+\end{bmatrix}u_2=
+$$
 
 We see that the matrix has the effect of shifting points
 
