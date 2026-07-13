@@ -41,6 +41,8 @@
 
 # Geometry of Matrices
 
+[Matrices: Functions and Geometry](https://github.com/drnickmines/MinesLinearAlgebra/wiki/Matrices:-Functions-and-Geometry)
+
 # Eigenstuff
 
 # Matrices as Data
