@@ -166,7 +166,7 @@ $$\large \begin{bmatrix}
 \end{bmatrix}
 $$
 
-This is one transformation followed by another. It will first shear the vector and then will rotate it. In the language of linear transformations, this corresponds to a composition of functions. If we use $\theta = \frac{\pi}{3}$, we get the following (the initial vector in red, the sheared vector in blue, and the sheared and then rotated vector in green):
+This is one transformation followed by another. It will first shear the vector and then will rotate it. In the language of linear transformations, this corresponds to a composition of functions. If we use $\large \theta = \frac{\pi}{3}$, we get the following (the initial vector in red, the sheared vector in blue, and the sheared and then rotated vector in green):
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
