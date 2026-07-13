@@ -46,6 +46,14 @@ $$\large T(\vec{u}) = A\vec{u}=\begin{bmatrix}
 >[!NOTE]
 >Thinking of matrix multiplication as a function let's us think of $\large A$ as something that *acts on* vectors. We can consider the question: what does $\large A$ do to vectors?
 
+## Properties of Linear Transformations
+
+The following are true for any linear transformation:
+
+* $\large T(\vec{0})=\vec{0}$
+* $\large T(a\vec{u}+b\vec{b})=aT(\vec{u})+bT(\vec{v})$
+* Any linear transformation from $\large \mathbb{R}^n$ to $\large \mathbb{R}^m$ can be written as $\large T(\vec{x})=A\vec{x}$.
+
 # Linear Transformations and Geometry
 
 As mentioned, in fields such as computer graphics, we use linear transformations to manipulate shapes and images. There are a few linear transformations of note that we can visualize geometrically.
@@ -106,4 +114,30 @@ What does this matrix do to vectors? The images shows a set of three points (in 
 
 We see that $\large A$ rotates points 90 degrees counterclockwise.
 
+A more general rotation matrix is:
 
+$$\large \begin{bmatrix}
+\cos(\theta) & -\sin(\theta)\\
+\sin(\theta) & \cos(\theta)\\
+\end{bmatrix}
+$$
+
+This matrix rotates vectors $\large \theta$ degrees counterclockwise.
+
+
+## Another Approach to the Geometry
+
+There's another way to investigate what $\large A$ does to $\large \vec{x}$. Suppose we have the following $\large A$:
+
+$$\large \begin{bmatrix}
+2 & 1\\
+3 & 2 \\
+\end{bmatrix}
+$$
+
+This matrix is the linear transformation that takes $\large \hat{i}$ to $\large \left<2,3\right>$ and $\large \hat{j}$ to $\large \left<1,2\right>$. Here's the image of those transformations:
+
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/51a1260e-524a-4d29-b54d-0a8a5f8c903a" alt="basis transform" width="400">
+</div>
