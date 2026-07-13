@@ -1,4 +1,6 @@
-We've learned the basics of matrices and operations. Here, we will see two ways we can interpret/visualize matrix multiplication.
+We've learned the basics of matrices and operations, especially matrix multiplication. Here, we will see a different way to interpret matrix multiplication. This leads to a set of matrices we can use for geometric representations of matrix multiplication. 
+
+The topics in this lesson are particularly useful in fields where we represent images like computer graphics and 3D printing. In these fields, matrix multiplication is used to move, stretch, rotate, and visualize objects.
 
 # Linear Transformations (Functions)
 
@@ -46,9 +48,7 @@ $$\large T(\vec{u}) = A\vec{u}=\begin{bmatrix}
 
 # Linear Transformations and Geometry
 
-In certain applications, particularly in fields where we represent images like computer graphics and 3D printing, linear transformations are used to move, stretch, rotate, and visualize objects.
-
-There are a few linear transformations of note that we can visualize geometrically.
+As mentioned, in fields such as computer graphics, we use linear transformations to manipulate shapes and images. There are a few linear transformations of note that we can visualize geometrically.
 
 * A *shear* transformation: $\large A=\begin{bmatrix} 1 & 2 \\ 0 & 1\end{bmatrix}$
 
