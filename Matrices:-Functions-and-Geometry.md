@@ -15,7 +15,7 @@ $$\large f(\vec{x})=A\vec{x}$$
 
 As an example, let's define $\large A$ and $\large \vec{u}$ as follows:
 
-%%\large A=\begin{bmatrix}
+$$\large A=\begin{bmatrix}
 1 & -3 \\
 3 & 5\\
 -1 & 7\\
