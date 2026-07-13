@@ -139,5 +139,5 @@ This matrix is the linear transformation that takes $\large \hat{i}$ to $\large 
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
-<img src="https://github.com/user-attachments/assets/51a1260e-524a-4d29-b54d-0a8a5f8c903a" alt="basis transform" width="400">
+<img src="https://github.com/user-attachments/assets/7ee2d4f3-2265-47a3-bb4e-01e0ae4dc327" alt="basis transform" width="400">
 </div>
