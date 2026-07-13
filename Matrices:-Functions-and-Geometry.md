@@ -80,9 +80,14 @@ u_2 \\
 \end{bmatrix}u_1+\begin{bmatrix}
 2 \\ 
 1 \\
-\end{bmatrix}u_2=
+\end{bmatrix}u_2=\begin{bmatrix}
+u_1+2u_2 \\ 
+u_2 \\
+\end{bmatrix}
 $$
 
-We see that the matrix has the effect of shifting points
+If the points $\large u_1$ and $\large u_2$ are positive, we see that the matrix has the effect of increasing the $\large x$ coordinate with no effect on the $\large y$ coordinate.
 
+
+* 
 
