@@ -35,7 +35,7 @@ The following are true:
 * $\large (AB)^{-1}=B^{-1}A^{-1}$
 * $\large (A^{-1})^{-1}=A$
 * $\large (kA)^{-1}=\frac{1}{k}A^{-1}$
-* $\large (A^T)^(-1}=(A^{-1})^T$
+* $\large (A^T)^{-1}=(A^{-1})^T$
 
 At this point, there are three natural questions to ask?
 
