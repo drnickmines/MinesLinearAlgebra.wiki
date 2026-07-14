@@ -86,8 +86,8 @@ The following are true:
 * If two rows or columns of $\large A$ are multiples of each other, $\large \text{det}(A)=0$.
 * $\large \text{det}(AB)=\text{det}(A)\text{det}(B)$.
 * $\large \text{det}(cA) = c^n\text{det}(A)$ (where $\large A$ is $\large n\times n$).
-* $\large \text{det}(A^{-1})=\frac{1}{\text{det}(A)}$.
-* $\large \text{det}(A^T)=\text{det}(A)$.
+* $\large \text{det}\left(A^{-1}\right)=\frac{1}{\text{det}(A)}$.
+* $\large \text{det}\left(A^T\right)=\text{det}(A)$.
 * $\large \text{det}(I)=1$.
 
 >[!IMPORTANT]
