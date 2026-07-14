@@ -122,14 +122,36 @@ In this way, multiplication by $\large A^{-1}$ acts like matrix division. This t
 | Solution | Multiply both sides by $\large \frac{1}{a}$ | Multiply both sides by $\large A^{-1}$ | 
 | No Solution if | $a=0$, divide by 0 | $\large \text{det}(A)=0$, $\large A$ is singular, $\large A^{-1}$ does not exist|
 
-
+>[!NOTE]
+>We see that an inverse can help us find solutions to $\large \vec{x}=\vec{b}$. This is often very useful as a *theoretical tool* (to determine if a system is consistent, to prove things about systems). It is *not* the approach we take to solving systems! **Gaussian elmination is still the best way to solve a system of linear equations.**
 
 # A Final, Important Word on $\large A^{-1}$
 
 We now know how to tell if a square matrix $\large A$ is invertible. But we haven't answered two of the questions from earlier. Here are the answers:
 
-* How do we compute $\large A^{-1}$. There are two answers to this question. The first (and best) answer is: **WE DON'T**. 
+* How do we compute $\large A^{-1}$. There are two answers to this question:
+** The first (and best) answer is: **WE DON'T**. I can count on one hand the number of times I've needed to compute $\large A^{-1}$. It is a very useful object from a theoretical point of view, but it's almost never important to actually compute it.
+** The second answer is: We can compute $\large A^{-1}$ using...you guessed it...Gaussian elimination! If we augment an $\large n\times n$ identity matrix to $\large A$ and put the augmented matrix into rref, we'll have $\large A^{-1}$ on the right hand side of the augmented rref matrix. *We will not ask you to do this, since there are almost no situations where it is an important task.*
 
+* Why do we care? The matrix inverse is an important idea, even if we never really compute it. It carries ideas of solvability. We know $\large A\vec{x}=\vec{b}$ has a solution if $\large A$ has an inverse. In fact, a lot of ideas are coming together. Consider the fact listed above: if one row of $\large A$ is a multiple of another, then $\large \text{det}(A)=0$. This sounds a lot like linear independence of the rows!
+
+We saw a list of these related facts before. Here it is again, now complete with the ideas of inverses and determinants:
+
+### A "Good" Square Matrix
+
+The following are all equivalent facts about a *square* $\large n\times n$ matrix $\large A$. 
+
+1. $\large A$ is invertible.
+2. $\large \text{det}(A)\ne 0$.
+3. $\large A$ is row equivalent to $\large I$, the identity matrix.
+4. The columns of $\large A$ are linearly independent.
+5. $\large A\vec{x}=\vec{0}$ has only the trivial solution.
+6. $\large A\vec{x}=\vec{b}$ has a unique solution for any $\large \vec{b}$.
+7. The columns of $\large A$ form a basis for $\large \mathbb{R}^n$.
+8. $\large \text{Col}(A)=\mathbb{R}^n$.
+9. $\large \text{Null}(A)=\lbrace \vec{0}\rbrace$ (the set containing only the zero vector).
+10. $\large \text{Rank}(A) = n$.
+11. $\large \text{Nullity}(A) = 0$.
 
 # Section Outcomes
 
@@ -137,5 +159,6 @@ I can:
 * Determine whether a square $\large A$ is invertible or singular.
 * Compute determinants of $\large 2\times 2$ or $\large 3 times 3$ matrices.
 * Use the listed properties of inverses and determinants.
+* Use the list of properties that are equivalent to $\large A$ being invertible.
 
 
