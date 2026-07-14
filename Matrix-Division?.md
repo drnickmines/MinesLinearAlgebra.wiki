@@ -1,0 +1,109 @@
+We've seen addition, subtraction, and multiplication of matrices. What about division? Is there such a thing? The short answer is no, there is not. The longer answer is in this lesson! We're going to learn about two things - matrix inverses and determinants - and then we'll come back to this idea of division.
+
+# Matrix Inverse
+
+Let's just get right to the definition:
+
+**Definition:** If $\large A$ is $\large n\times n$ and if there is another $\large n\times n$ matrix $\large B$ such that $\large AB=BA=I$, then $\large  A$ is called *invertible* or *nonsingular* and $\large B$ is denoted $\large A^{-1}$ and is called the *inverse* of $\large A$. 
+
+As an example, consider:
+
+$$\large A=\begin{bmatrix}
+ 2 & -1 &  3 &  1 \\
+-1 &  1 & -2 &  1 \\
+ 1 &  4 & -1 &  3 \\
+ 3 &  1 &  2 &  2
+\end{bmatrix}, A^{-1}=A^{-1} = \begin{bmatrix}
+-13 & -25 &   3 &  11 \\
+  3 &   6 &  -1 &  -3 \\
+  9 &  17 &  -2 &  -8 \\
+ -2 &  -3 &   0 &   2
+\end{bmatrix}
+$$
+
+We can simply multiply to verify that these are inverses of each other: $\large AA^{-1}=A^{-1}A=I$.
+
+**Definition:** If $\large A^{-1}$ does not exist, we say $\large A$ is called *singular*.
+
+>[!Note]
+>Most, but not all, matrices are nonsingular (meaning, they have an inverse).  
+
+## Facts About Inverses
+
+The following are true:
+
+* $\large (AB)^{-1}=B^{-1}A^{-1}$
+* $\large (A^{-1})^{-1}=A$
+* $\large (kA)^{-1}=\frac{1}{k}A^{-1}$
+* $\large (A^T)^(-1}=(A^{-1})^T$
+
+At this point, there are three natural questions to ask?
+
+1. How do we know if $\large A$ is invertible?
+2. How do we find $\large A^{-1}$?
+3. Why do we care?
+
+We'll answer all three questions here! The first is related to the determinant of a matrix.
+
+# Determinants
+
+Every *square* matrix is associated with a number called a <ins>determinant</ins>. For larger matrices, computing a determinant can be difficult. But the computation is straightforward for $\large 2\times 2$ matrices:
+
+$$\large \det\begin{bmatrix}
+a & b \\
+c & d\\
+\end{bmatrix} = (a)(b)-(c)(d)
+$$
+
+For a $\large 3 \times 3$ matrix, we compute the determinant through a *cofactor expansion*. As an example, let's find:
+
+$$\large \det\begin{bmatrix}
+3 & 1 & 5 \\
+-1 & 0 & 2\\
+2 & 4 & 7\\
+\end{bmatrix}
+$$
+
+The technique for finding the determinant of this $\large 3 \times 3$ matrix is in the video:
+
+VIDEO
+
+Determinants of larger matrices can be found in the same way, but it's an awful process. For a $\large 5\times 5$ matrix, we must compute the determinants of five $\large 4\times 4$ matrices, each of which requires the determinant of 4 $\large 3\times 3$ matrices, and so on. 
+
+Fortunately, there is another way to compute determinants. Turns out, we can track the effect of elementary row operations on the determinant of a matrix, so Gaussian elimination provides another way to compute determinants. This is the preferred approach for any $\large 4\times 4$ matrix or larger. We will not go into the details in this class, primarily because no one should be doing this by hand! We'll use a determinant command in Python for this.
+
+## Some Facts About Determinants
+
+The following are true:
+
+* If $\large A$ has a row or column of zeros, $\large \text{det}(A)=0$.
+* If two rows or columns of $\large A$ are multiples of each other, $\large \text{det}(A)=0$.
+* $\large A$ is nonsingular ($\large A^{-1}$ exists) **if and only if** $\large \text{det}(A)\ne 0$.
+* $\large \text{det}(AB)=\text{det}(A)\text{det}(B)$
+* $\large \text{det}(cA) = c^n\text{det}(A)$ (where $\large A$ is $\large n\times n$)
+* $\large \text{det}(A^{-1})=\frac{1}{\text{det}(A)}
+* $\large \text{det}(A^T)=\text{det}(A)
+* $\large \text{det}(I)=1$
+
+
+## Solutions of Linear Equations
+
+We started this lesson with questions about matrix division. What does the matrix inverse have to do with division? What is division for? It's for solving equations like this:
+
+$$\large 3x=9\Rightarrow x=\frasc{9}{3}$$
+
+We'd love to do that with matrices:
+
+$$\large A\vec{x}=\vec{b}\Rightarrow \vec{x}=\frac{\vec{b}}{A}$$
+
+There is still no such thing as matrix division, but the inverse gives us something similar:
+
+* Start with $\large A\vec{x}=\vec{b}$.
+* Multiply both sides of the equation by $\large A^{-1}$: we have $\large A^{-1}A\vec{x}=A^{-1}\vec{b}$, which is just $\large \vec{x}=A^{-1}\vec{b}$, the solution!
+
+In this way, multiplication by $\large A^{-1}$ acts like matrix division. If $\large A$ is singular, $\large A^{-1}$ does not exist, and we cannot "divide" by it. This is analogous to trying to divide by zero! This is the situation when $\large A\vex{x}=\vec{b}$ has no solution.
+
+# The Determinant
+
+
+
