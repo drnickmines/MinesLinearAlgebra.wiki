@@ -37,7 +37,7 @@ The following are true:
 * $\large \left(kA\right)^{-1}=\frac{1}{k}A^{-1}$
 * $\large \left(A^T\right)^{-1}=\left(A^{-1}\right)^T$
 
-At this point, there are three natural questions to ask?
+At this point, there are three natural questions to ask:
 
 1. How do we know if $\large A$ is invertible?
 2. How do we find $\large A^{-1}$?
@@ -52,7 +52,7 @@ Every *square* matrix is associated with a number called a <ins>determinant</ins
 $$\large \det\begin{bmatrix}
 a & b \\
 c & d\\
-\end{bmatrix} = (a)(b)-(c)(d)
+\end{bmatrix} = (a)(d)-(b)(c)
 $$
 
 For a $\large 3 \times 3$ matrix, we compute the determinant through a *cofactor expansion*. As an example, let's find:
@@ -68,12 +68,13 @@ The technique for finding the determinant of this $\large 3 \times 3$ matrix is 
 
 VIDEO
 
-Determinants of larger matrices can be found in the same way, but it's an awful process. For a $\large 5\times 5$ matrix, we must compute the determinants of five $\large 4\times 4$ matrices, each of which requires the determinant of four $\large 3\times 3$ matrices, and so on. 
+>[!NOTE]
+>Determinants of larger matrices can be found in the same way, but it's an awful process. For a $\large 5\times 5$ matrix, we must compute the determinants of five $\large 4\times 4$ matrices, each of which requires the determinant of four $\large 3\times 3$ matrices, and so on. 
 
 Fortunately, there is another way to compute determinants. Turns out, we can track the effect of elementary row operations on the determinant of a matrix, so Gaussian elimination provides another way to compute determinants. This is the preferred approach for any $\large 4\times 4$ matrix or larger. We will not go into the details in this class, primarily because no one should be doing this by hand! We'll use a determinant command in Python for this.
 
 >[!NOTE]
->The actual, technical, mathematical definition of the determinant is pretty awful to work with. It is a sum over products of elements in different columns of the matrix. It looks like this, and we will never speak of it again (the $\large \sigma$ in the following is a random permutation of the intergers $\large 1, 2, \dots, n$, and the sum is over all of the $\large n!$ possible permutations):
+>The actual, technical, mathematical definition of the determinant is pretty awful to work with. It is a sum over products of elements in different columns of the matrix. It looks like this, and we will never speak of it again (the $\large \sigma$ in the following is a random permutation of the integers $\large 1, 2, \dots, n$, and the sum is over all of the $\large n!$ possible permutations):
 
 $$\large \text{det}(A) = \sum_{\sigma}\text{sgn}(\sigma)a_{1,\sigma(1)}a_{2,\sigma(2)}\dots a_{n,\sigma(n)}$$
 
@@ -123,17 +124,17 @@ In this way, multiplication by $\large A^{-1}$ acts like matrix division. This t
 | No Solution if | $a=0$, divide by 0 | $\large \text{det}(A)=0$, $\large A$ is singular, $\large A^{-1}$ does not exist|
 
 >[!NOTE]
->We see that an inverse can help us find solutions to $\large \vec{x}=\vec{b}$. This is often very useful as a *theoretical tool* (to determine if a system is consistent, to prove things about systems). It is *not* the approach we take to solving systems! **Gaussian elmination is still the best way to solve a system of linear equations.**
+>We see that an inverse can help us find solutions to $\large \vec{x}=\vec{b}$. This is often very useful as a *theoretical tool* (to determine if a system is consistent, to prove things about systems). It is *not* the approach we take to solving systems! **Gaussian elimination is still the best way to solve a system of linear equations.**
 
 # A Final, Important Word on $\large A^{-1}$
 
 We now know how to tell if a square matrix $\large A$ is invertible. But we haven't answered two of the questions from earlier. Here are the answers:
 
-* How do we compute $\large A^{-1}$? There are two answers to this question:
-  * The first (and best) answer is: **WE DON'T**. I can count on one hand the number of times I've needed to compute $\large A^{-1}$. It is a very useful object from a theoretical point of view, but it's almost never important to actually compute it.
-  * The second answer is: We can compute $\large A^{-1}$ using...you guessed it...Gaussian elimination! If we augment an $\large n\times n$ identity matrix to $\large A$ and put the augmented matrix into rref, we'll have $\large A^{-1}$ on the right hand side of the augmented rref matrix. *We will not ask you to do this, since there are almost no situations where it is an important task.*
+* **How do we compute $\large A^{-1}$?** There are two answers to this question:
+  * *The first (and best) answer is: **WE DON'T**.* I can count on one hand the number of times I've needed to explicitly compute $\large A^{-1}$ by hand. It is a very useful object from a theoretical point of view, but it's almost never important to actually compute it out completely.
+  * *The second answer is:* We can compute $\large A^{-1}$ using...you guessed it...Gaussian elimination! If we augment an $\large n\times n$ identity matrix to $\large A$ (written as $\large [A \mid I]$) and put the augmented matrix into RREF, we'll find $\large A^{-1}$ on the right-hand side of the augmented matrix: $\large [I \mid A^{-1}]$. *We will not ask you to do this on exams, since there are almost no real-world situations where it is an efficient task.*
 
-* Why do we care about $\large A^{-1}$? The matrix inverse is an important idea, even if we never really compute it. It carries ideas of solvability. We know $\large A\vec{x}=\vec{b}$ has a solution if $\large A$ has an inverse. In fact, a lot of ideas are coming together. Consider the fact listed above: if one row of $\large A$ is a multiple of another, then $\large \text{det}(A)=0$. This sounds a lot like linear independence of the rows!
+* **Why do we care about $\large A^{-1}$?** The matrix inverse is an important concept, even if we never really compute it. It carries structural ideas of solvability. We know $\large A\vec{x}=\vec{b}$ has a solution if $\large A$ has an inverse. In fact, a lot of core ideas are coming together here. Consider the fact listed above: if one row of $\large A$ is a multiple of another, then $\large \text{det}(A)=0$. This sounds exactly like linear dependence of rows! All these ideas are deeply intertwined.
 
 We saw a list of these related facts before. Here it is again, now complete with the ideas of inverses and determinants:
 
