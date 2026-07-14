@@ -72,6 +72,11 @@ Determinants of larger matrices can be found in the same way, but it's an awful 
 
 Fortunately, there is another way to compute determinants. Turns out, we can track the effect of elementary row operations on the determinant of a matrix, so Gaussian elimination provides another way to compute determinants. This is the preferred approach for any $\large 4\times 4$ matrix or larger. We will not go into the details in this class, primarily because no one should be doing this by hand! We'll use a determinant command in Python for this.
 
+>[!NOTE]
+>The actual, technical, mathematical definition of the determinant is pretty awful to work with. It is a sum over products of elements in different columns of the matrix. It looks like this, and we will never speak of it again (the $\large \sigma in the following is a random permutation of the intergers $\large 1, 2, \dots, n$, and the sum is over all of the $\large n!$ possible permutations):
+
+$$\large \text{det}(A) = \sum_{\sigma}\text{sgn}(\sigma)a_{1,\sigma(1)}a_{2,\sigma(2)}\dots a_{n,\sigma(n)}$$
+
 ## Some Facts About Determinants
 
 The following are true:
