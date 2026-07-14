@@ -91,13 +91,17 @@ The following are true:
 * $\large \text{det}(I)=1$.
 
 >[!IMPORTANT]
->The first fact listed above is the single most important takeaway from this lesson!
+>The first fact listed above is the single most important takeaway from this lesson! This is how we know if $\large A$ is invertible.
 
-## Solutions of Linear Equations
+The video below shows some examples of using the first few facts from this list:
+
+VIDEO
+
+# Solutions of Linear Equations
 
 We started this lesson with questions about matrix division. What does the matrix inverse have to do with division? What is division for? It's for solving equations like this:
 
-$$\large 3x=9\Rightarrow x=\frasc{9}{3}$$
+$$\large 3x=9\Rightarrow x=\frac{9}{3}$$
 
 We'd love to do that with matrices:
 
@@ -108,9 +112,28 @@ There is still no such thing as matrix division, but the inverse gives us someth
 * Start with $\large A\vec{x}=\vec{b}$.
 * Multiply both sides of the equation by $\large A^{-1}$: we have $\large A^{-1}A\vec{x}=A^{-1}\vec{b}$, which is just $\large \vec{x}=A^{-1}\vec{b}$, the solution!
 
-In this way, multiplication by $\large A^{-1}$ acts like matrix division. If $\large A$ is singular, $\large A^{-1}$ does not exist, and we cannot "divide" by it. This is analogous to trying to divide by zero! This is the situation when $\large A\vex{x}=\vec{b}$ has no solution.
+In this way, multiplication by $\large A^{-1}$ acts like matrix division. This table elaborates on the comparison:
 
-# The Determinant
+|  | $\large ax=b$ | $\large A\vec{x}=\vec{b}$ |
+| :--- | :---: | :---: | 
+| Solution | Multiply both sides by $\large \frac{1}{a}$ | Multiply both sides by $\large A^{-1}$ | 
+| No Solution if | $a=0$, divide by 0 | $\large \text{det}(A)=0$, $\large A$ is singular, $\large A^{-1}$ does not exist|
 
+
+If $\large A$ is singular, $\large A^{-1}$ does not exist, and we cannot "divide" by it. This is analogous to trying to divide by zero! This is the situation when $\large A\vex{x}=\vec{b}$ has no solution.
+
+# A Final, Important Word on $\large A^{-1}$
+
+We now know how to tell if a square matrix $\large A$ is invertible. But we haven't answered two of the questions from earlier. Here are the answers:
+
+* How do we compute $\large A^{-1}$. There are two answers to this question. The first (and best) answer is: **WE DON'T**. 
+
+
+# Section Outcomes
+
+I can:
+* Determine whether a square $\large A$ is invertible or singular.
+* Compute determinants of $\large 2\times 2$ or $\large 3 times 3$ matrices.
+* Use the listed properties of inverses and determinants.
 
 
