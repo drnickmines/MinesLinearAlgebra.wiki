@@ -43,6 +43,8 @@
 
 [Matrices: Functions and Geometry](https://github.com/drnickmines/MinesLinearAlgebra/wiki/Matrices:-Functions-and-Geometry)
 
+[Matrix Division?](https://github.com/drnickmines/MinesLinearAlgebra/wiki/Matrix-Division%3F)
+
 # Eigenstuff
 
 # Matrices as Data
