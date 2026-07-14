@@ -129,8 +129,10 @@ In this way, multiplication by $\large A^{-1}$ acts like matrix division. This t
 
 We now know how to tell if a square matrix $\large A$ is invertible. But we haven't answered two of the questions from earlier. Here are the answers:
 
-* How do we compute $\large A^{-1}$. There are two answers to this question:
+* How do we compute $\large A^{-1}$? There are two answers to this question:
+
 ** The first (and best) answer is: **WE DON'T**. I can count on one hand the number of times I've needed to compute $\large A^{-1}$. It is a very useful object from a theoretical point of view, but it's almost never important to actually compute it.
+
 ** The second answer is: We can compute $\large A^{-1}$ using...you guessed it...Gaussian elimination! If we augment an $\large n\times n$ identity matrix to $\large A$ and put the augmented matrix into rref, we'll have $\large A^{-1}$ on the right hand side of the augmented rref matrix. *We will not ask you to do this, since there are almost no situations where it is an important task.*
 
 * Why do we care? The matrix inverse is an important idea, even if we never really compute it. It carries ideas of solvability. We know $\large A\vec{x}=\vec{b}$ has a solution if $\large A$ has an inverse. In fact, a lot of ideas are coming together. Consider the fact listed above: if one row of $\large A$ is a multiple of another, then $\large \text{det}(A)=0$. This sounds a lot like linear independence of the rows!
