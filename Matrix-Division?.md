@@ -13,7 +13,7 @@ $$\large A=\begin{bmatrix}
 -1 &  1 & -2 &  1 \\
  1 &  4 & -1 &  3 \\
  3 &  1 &  2 &  2
-\end{bmatrix}, A^{-1}=A^{-1} = \begin{bmatrix}
+\end{bmatrix}, A^{-1} = \begin{bmatrix}
 -13 & -25 &   3 &  11 \\
   3 &   6 &  -1 &  -3 \\
   9 &  17 &  -2 &  -8 \\
