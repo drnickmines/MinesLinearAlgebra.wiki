@@ -110,7 +110,10 @@ $$\large A\vec{x}=\vec{b}\Rightarrow \vec{x}=\frac{\vec{b}}{A}$$
 There is still no such thing as matrix division, but the inverse gives us something similar:
 
 * Start with $\large A\vec{x}=\vec{b}$.
-* Multiply both sides of the equation by $\large A^{-1}$: we have $\large A^{-1}A\vec{x}=A^{-1}\vec{b}$, which is just $\large \vec{x}=A^{-1}\vec{b}$, the solution!
+* Multiply both sides of the equation by $\large A^{-1}$: we have $\large A^{-1}A\vec{x}=A^{-1}\vec{b}$, which is just $\large \vec{x}=A^{-1}\vec{b}$, 
+the solution!
+
+If $\large A$ is singular, $\large A^{-1}$ does not exist, and we cannot "divide" by it. This is analogous to trying to divide by zero! This is the situation when $\large A\vec{x}=\vec{b}$ has no solution.
 
 In this way, multiplication by $\large A^{-1}$ acts like matrix division. This table elaborates on the comparison:
 
@@ -120,7 +123,6 @@ In this way, multiplication by $\large A^{-1}$ acts like matrix division. This t
 | No Solution if | $a=0$, divide by 0 | $\large \text{det}(A)=0$, $\large A$ is singular, $\large A^{-1}$ does not exist|
 
 
-If $\large A$ is singular, $\large A^{-1}$ does not exist, and we cannot "divide" by it. This is analogous to trying to divide by zero! This is the situation when $\large A\vex{x}=\vec{b}$ has no solution.
 
 # A Final, Important Word on $\large A^{-1}$
 
