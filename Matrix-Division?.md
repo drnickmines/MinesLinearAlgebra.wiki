@@ -81,15 +81,17 @@ $$\large \text{det}(A) = \sum_{\sigma}\text{sgn}(\sigma)a_{1,\sigma(1)}a_{2,\sig
 
 The following are true:
 
+* $\large A$ is nonsingular ($\large A^{-1}$ exists) **if and only if** $\large \text{det}(A)\ne 0$ (this means $\large A$ is singular if and only if $\large \text{det}(A)=0$).
 * If $\large A$ has a row or column of zeros, $\large \text{det}(A)=0$.
 * If two rows or columns of $\large A$ are multiples of each other, $\large \text{det}(A)=0$.
-* $\large A$ is nonsingular ($\large A^{-1}$ exists) **if and only if** $\large \text{det}(A)\ne 0$.
-* $\large \text{det}(AB)=\text{det}(A)\text{det}(B)$
-* $\large \text{det}(cA) = c^n\text{det}(A)$ (where $\large A$ is $\large n\times n$)
-* $\large \text{det}(A^{-1})=\frac{1}{\text{det}(A)}
-* $\large \text{det}(A^T)=\text{det}(A)
-* $\large \text{det}(I)=1$
+* $\large \text{det}(AB)=\text{det}(A)\text{det}(B)$.
+* $\large \text{det}(cA) = c^n\text{det}(A)$ (where $\large A$ is $\large n\times n$).
+* $\large \text{det}(A^{-1})=\frac{1}{\text{det}(A)}.
+* $\large \text{det}(A^T)=\text{det}(A).
+* $\large \text{det}(I)=1$.
 
+>[!IMPORTANT]
+>The first fact listed above is the single most important takeaway from this lesson!
 
 ## Solutions of Linear Equations
 
