@@ -32,10 +32,10 @@ We can simply multiply to verify that these are inverses of each other: $\large 
 
 The following are true:
 
-* $\large (AB)^{-1}=B^{-1}A^{-1}$
-* $\large (A^{-1})^{-1}=A$
-* $\large (kA)^{-1}=\frac{1}{k}A^{-1}$
-* $\large \left(A^T\right)^{-1}=(A^{-1})^T$
+* $\large \left(AB\right)^{-1}=B^{-1}A^{-1}$
+* $\large \left(A^{-1}\right)^{-1}=A$
+* $\large \left(kA\right)^{-1}=\frac{1}{k}A^{-1}$
+* $\large \left(A^T\right)^{-1}=\left(A^{-1}\right)^T$
 
 At this point, there are three natural questions to ask?
 
