@@ -66,7 +66,14 @@ $$
 
 The technique for finding the determinant of this $\large 3 \times 3$ matrix is in the video:
 
-VIDEO
+<div align="center">
+      <a href="https://youtu.be/C_aK2KlU6Yc">
+     <img 
+      src="https://img.youtube.com/vi/C_aK2KlU6Yc/0.jpg" 
+      alt="Directional Derivative" 
+      style="width:100%;">
+      </a>
+    </div>
 
 >[!NOTE]
 >Determinants of larger matrices can be found in the same way, but it's an awful process. For a $\large 5\times 5$ matrix, we must compute the determinants of five $\large 4\times 4$ matrices, each of which requires the determinant of four $\large 3\times 3$ matrices, and so on. 
@@ -96,7 +103,14 @@ The following are true:
 
 The video below shows some examples of using the first few facts from this list:
 
-VIDEO
+<div align="center">
+      <a href="https://youtu.be/mhITNREalAA">
+     <img 
+      src="https://img.youtube.com/vi/mhITNREalAA/0.jpg" 
+      alt="Directional Derivative" 
+      style="width:100%;">
+      </a>
+    </div>
 
 # Solutions of Linear Equations
 
