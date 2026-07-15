@@ -163,8 +163,60 @@ Turns out, this special direction is useful in many places.
 
 * In differential equations, eigenstuff is necessary to solve systems of equations. The signs of eigenvalues also indicate stability of solutions.
 * In data science, eigenstuff is used to identify important dimensions of datasets, which allows us to reduce data problems to manageable size (we will see some of this when we discuss the SVD later in this class).
+* Eigenvectors are at the heart of Page Rank, an algorithm used to rank results of an internet search to give the most relevant results first.
 * In structural engineering, eigenstuff is used to find the critical levels under which materials will buckle.
-* Many Mines students will take a Finite Element Analysis class (required for MechE!). This technique relies heavily on eigenstuff.
+* Many Mines students will take a Finite Element Analysis class (required for MechE's). This technique relies heavily on eigenstuff.
 
 # How to Find Eigenstuff?
+
+Given that these are important quantities, how do we find the eigenvectors and eigenvalues for $\large A$? We call this *solving the eigenproblem*. So, how do we solve an eigenproblem for a given $\large A$? Let's start with the definition:
+
+$$\large \begin{split}
+A\vec{v}=\lambda\vec{v}\\
+\Rightarrow A\vec{v}-\lambda\vec{v}=\vec{0}\\
+\Rightarrow \left(A-\lambda I\right)\vec{v}=\vec{0}
+\end{split}
+$$
+
+This last equation is a system of linear equations. It certainly has the trivial solution $\large \vec{v}=\vec{0}$, but eigenvectors must be nonzero. When will a system $\large \left(A-\lambda I\right)\vec{v}=\vec{0}$ also have a nonzero solution (when will it have infinitely many solutions)? Only when $\large \left(A-\lambda I\right)$ is singular! When is $\large \left(A-\lambda I\right)$ singular? When $\large \text{det}\left(A-\lambda I\right)=0$. So, to find the eigenvalues of $\large A$, we need to find values of $\large \lambda$ where:
+
+$$\large \text{det}\left(A-\lambda I\right)=0$$
+
+>**Definition:** The right hand side of the equation above is a polynomial in $\large \lambda$, and we call it the *characteristic polynomial*. The roots of the characteristic polynomial are the eigenvalues of $\large A$.
+
+Once we have the eigenvalues from the equation above, we can go back to the definition to get the eigenvectors:
+
+$$\large \text{det}\left(A-\lambda I\right)\vec{v}=\vec{0}$$
+
+This is a system of equations that we solve with Gaussian elimination.
+
+>[!NOTE]
+>Since $\large \text{det}\left(A-\lambda I\right)=0$, there will be infinitely many solutions to the eigenvector equation. These will all be multiples of a single vector. Essentially, the solution is a *direction* - all the vectors in a given direction. We can choose any vector in this direction and use it as our eigenvector.
+
+Let's see how this is done on an actual example. Find the eigenvalues and eigenvctors for $\large A$:
+
+$$\large A= \begin{bmatrix}
+2 & -12\\
+1 & -5 \\
+\end{bmatrix}
+$$
+
+The solution is in the video:
+
+VIDEO
+
+We see the steps for an eigenproblem:
+
+1. Find the characteristic polynomial $\large \text{det}\left(A-\lambda I\right)$
+2. Find the roots of the polynomial (either factor it, or use the quadratic equation if it's a quadratic).
+3. For each $\large \lambda$, solve $\large \left(A-\lambda I\right)\vec{v}=\vec{0}$ for $\large \vec{v}$.
+
+Let's see another example. Solve the eigenproblem for $large A$"
+
+$$\large A= \begin{bmatrix}
+1 & 0 &-1\\
+1 & 2 & 0\\
+4 & 0 & 5\\
+\end{bmatrix}
+$$
 
