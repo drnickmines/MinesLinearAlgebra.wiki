@@ -2,7 +2,9 @@ We've seen that matrices act on vectors with some combination of reflection, she
 
 # Directions that are only Scaled by $\large A$ 
 
-Let's look at a reflection matrix:
+Let's look at a few specific matrices:
+
+* A reflection matrix:
 
 $$\large A=\begin{bmatrix}
 -1 & 0 \\
@@ -58,7 +60,7 @@ $$
 
 It seems anything along the $\large y$ axis doesn't get transformed by $\large A$.
 
-Now consider a shear matrix:
+* Now consider a shear matrix:
 
 $$\large A=\begin{bmatrix}
 1 & 2 \\
@@ -88,7 +90,7 @@ $$\large A\begin{bmatrix}
 \end{bmatrix}
 $$
 
-Maybe all matrices have a special direction where vectors are unchanged by the $\large A\vec{x}$ transformation. Let's think about a less obvious choice:
+* Let's think about a less obvious matrix:
 
 $$\large A=\begin{bmatrix}
 2 & -12 \\
@@ -98,19 +100,24 @@ $$
 
 Uh...what does this matrix do to vectors? We know it sends $\large \hat{\imath}$ to $\large \left<2,1\right>$ and $\large \hat{jmath}$ to $\large \left<-12,-5\right>$, so the axes definitely get transformed by $\large A$. But even this matrix has a special direction, as seen here: 
 
-
 $$\large A\begin{bmatrix}
 3\\
 1\\
 \end{bmatrix} = \begin{bmatrix}
 -6\\
 -2\\
+\end{bmatrix}=-2\begin{bmatrix}
+3\\
+1\\
 \end{bmatrix}, \text{ and } A\begin{bmatrix}
 -9\\
 -3\\
 \end{bmatrix} = \begin{bmatrix}
 18\\
 6\\
+\end{bmatrix}= 3\begin{bmatrix}
+3\\
+1\\
 \end{bmatrix}
 $$
 
