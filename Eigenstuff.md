@@ -160,9 +160,9 @@ Turns out, this special direction is useful in many places.
 Given that these are important quantities, how do we find the eigenvectors and eigenvalues for $\large A$? We call this *solving the eigenproblem*. So, how do we solve an eigenproblem for a given $\large A$? Let's start with the definition:
 
 $$\large \begin{split}
-A\vec{v}=\lambda\vec{v}\\
-\Rightarrow A\vec{v}-\lambda\vec{v}=\vec{0}\\
-\Rightarrow \left(A-\lambda I\right)\vec{v}=\vec{0}
+&A\vec{v}=\lambda\vec{v}\\
+&\Rightarrow A\vec{v}-\lambda\vec{v}=\vec{0}\\
+&\Rightarrow \left(A-\lambda I\right)\vec{v}=\vec{0}
 \end{split}
 $$
 
