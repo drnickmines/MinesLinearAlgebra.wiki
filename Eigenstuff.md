@@ -170,7 +170,7 @@ This last equation is a system of linear equations. It certainly has the trivial
 
 $$\large \text{det}\left(A-\lambda I\right)=0$$
 
->**Definition:** The right hand side of the equation above is a polynomial in $\large \lambda$, and we call it the *characteristic polynomial*. The roots of the characteristic polynomial are the eigenvalues of $\large A$.
+>**Definition:** The left hand side of the equation above is a polynomial in $\large \lambda$, and we call it the *characteristic polynomial*. The roots of the characteristic polynomial are the eigenvalues of $\large A$.
 
 Once we have the eigenvalues from the equation above, we can go back to the definition to get the eigenvectors:
 
