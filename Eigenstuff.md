@@ -211,7 +211,7 @@ We see the steps for an eigenproblem:
 2. Find the roots of the polynomial (either factor it, or use the quadratic equation if it's a quadratic).
 3. For each $\large \lambda$, solve $\large \left(A-\lambda I\right)\vec{v}=\vec{0}$ for $\large \vec{v}$.
 
-Let's see another example. Solve the eigenproblem for $large A$"
+Let's see another example. Solve the eigenproblem for $\large A$"
 
 $$\large A= \begin{bmatrix}
 1 & 0 &-1\\
@@ -219,4 +219,61 @@ $$\large A= \begin{bmatrix}
 4 & 0 & 5\\
 \end{bmatrix}
 $$
+
+Here's the solution:
+
+VIDEO
+
+>[!NOTE]
+>We will not ask you to deal with $\large 3\times 3$ matrices or larger by hand. We will deal with these in Python. But we wanted to show you an example, so you can see how things scale up.
+
+# Complex Eigenstuff
+
+We started this section looking for vectors that are only scaled by $\large A$. What about a rotation matrix? Every nonzero vector gets rotation by a rotation matrix! 
+
+IMAGE
+
+Does that mean rotation matrices have no eigenvectors? Well, let's try. For a simple rotation, 
+
+$$\large A = \begin{bmatrix}
+0 & -1 \\
+1 & 0 \\
+\end{bmatrix}
+$$
+
+We have $\large \text{det}\left(A-\lambda I\right)=\lambda^2+1$. This characteristic polynomial has no *real* roots, but it does have *complex* roots, $\large \lambda = \pm i$. 
+
+>[!NOTE]
+>Some matrices have complex eigenvalues and eigenvectors. These are associated with rotations and oscillations in many applications. 
+
+Let's see how this works in a full example. Solve the eigenproblem for $\large A$:
+
+$$\large A=\begin{bmatrix}
+1 & -2\\
+1 & 3\\
+\end{bmatrix}
+$$
+
+The solution is in the video:
+
+VIDEO
+
+>[!NOTE]
+>In $\large 2\times 2$ cases with real eigenvalues, it's usually easy to see that the two rows of $\large \left(A-\lambda I\right)$ are redundant (linearly dependent). It's much harder to see this with complex numbers, but we know it's true since $\large \text{det}\left(A-\lambda I\right)=0$.
+
+# Facts on Eigenstuff
+
+We've been looking at small matrices, but it's often large matrices we deal with in applications. In a lab, we will see how we can have Python do this for us. In the meantime, here are some facts to know:
+
+* If $\large A$ is $\large n\times n$, then the characteristic polynomial is an $\large n^{th}$ degree polynomial, so there are $\large n$ eigenvalues (including repeated eigenvalues). 
+* All complex eigenvalues and eigenvectors come in complex conjugate pairs. That is, if $\large \lambda = 3+2i$ is an eigenvalue, then so is $\large \lambda = 3-2i$.
+* If $\large A$ is diagonal or triangular, the eigenvalues are just the elements along the diagonal of $\large A$. 
+* If $\large \lambda=0$ is an eigenvalue, then $\large \text{det}(A)=0$, so $\large A$ is singular.
+* If an $\large n\times n$ matrix $\large A$ has $\large n$ distinct eigenvectors, then they are linearly independent (and therefore form a basis for $\large \mathbb{R}^n$).
+
+# Section Outcomes
+
+I can:
+* Determine if a given vector is an eigenvector of a given matrix.
+* Find the eigenvalues and eigenvectors of $\large A$ (by hand for $\large 2\times 2$ matrices, including real and complex eigenvalues).
 
