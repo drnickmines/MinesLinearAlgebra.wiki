@@ -12,18 +12,6 @@ $$\large A=\begin{bmatrix}
 \end{bmatrix}
 $$
 
-Check your understanding: Does this reflect across the $\large x$ or $\large y$ axis?
-
-<details>
-  <summary>Click to see the answer</summary>
-
-<p>&nbsp;</p>
-
-> We see that $\large A$ sends $\large \hat{\imath}$ to $\large \left<-1,0\right>$ and $\large \hat{\jmath}$ to $\large \left<0,1\right>$. This is a reflection across the $\large x$ axis.
-
-<p>&nbsp;</p>
-</details>
-
 This matrix reflects vectors. For example, we have 
 
 $$\large A\begin{bmatrix}
