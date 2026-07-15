@@ -144,6 +144,8 @@ We see that eigenvetors are precisely the directions that are only scaled (not r
 >[!WARNING]
 >Remember, the definition specifically mentions that the eigenvector must be nonzero (the eigenvalue, on the other hand, can be 0).
 
+ADD IMAGE?
+
 We can easily check if a given vector is an eigenvector. The video will show that $\large \vec{v}=\left<1,0,0\right>$ is an eigenvector of $\large A$:
 
 $$\large A=\begin{bmatrix}
@@ -162,6 +164,7 @@ Turns out, this special direction is useful in many places.
 * In differential equations, eigenstuff is necessary to solve systems of equations. The signs of eigenvalues also indicate stability of solutions.
 * In data science, eigenstuff is used to identify important dimensions of datasets, which allows us to reduce data problems to manageable size (we will see some of this when we discuss the SVD later in this class).
 * In structural engineering, eigenstuff is used to find the critical levels under which materials will buckle.
-* Many Mines studnets will take a Finite Element Analysis class (required for MechE!). This technique relies heavily on eigenstuff.
+* Many Mines students will take a Finite Element Analysis class (required for MechE!). This technique relies heavily on eigenstuff.
 
-# 
+# How to Find Eigenstuff?
+
