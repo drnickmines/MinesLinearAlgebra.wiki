@@ -253,7 +253,7 @@ VIDEO
 
 We've been looking at small matrices, but it's often large matrices we deal with in applications. In a lab, we will see how we can have Python do this for us. In the meantime, here are some facts to know:
 
-* If $\large A$ is $\large n\times n$, then the characteristic polynomial is an $\large n^{th}$ degree polynomial, so there are $\large n$ eigenvalues (including repeated eigenvalues). 
+* If $\large A$ is $\large n\times n$, then the characteristic polynomial is an $\large n^{th}$ degree polynomial, so there are $\large n$ eigenvalues (including repeated eigenvalues). If an eigenvalue is repeated $\large k$ times, we say it has *multiplicity* $\large k$.
 * All complex eigenvalues and eigenvectors come in complex conjugate pairs. That is, if $\large \lambda = 3+2i$ is an eigenvalue, then so is $\large \lambda = 3-2i$.
 * If $\large A$ is diagonal or triangular, the eigenvalues are just the elements along the diagonal of $\large A$. 
 * If $\large \lambda=0$ is an eigenvalue, then $\large \text{det}(A)=0$, so $\large A$ is singular.
