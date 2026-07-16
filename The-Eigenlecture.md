@@ -50,9 +50,12 @@ It seems anything along the $\large y$ axis doesn't get transformed by $\large A
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
-<img src="https://github.com/user-attachments/assets/c62f9556-d106-41c9-8d30-989df2a71825" alt="reflection" width="250">
-<img src="https://github.com/user-attachments/assets/0e498b84-7312-40d1-8491-7a65f1efcc88" alt="reflection" width="250">
+<img src="https://github.com/user-attachments/assets/3b94b4f9-79f8-4c5b-93e0-c1b081bb750f" alt="reflection" width="250">
+<img src="https://github.com/user-attachments/assets/5089e27a-4963-4e00-b6aa-114faaa1be90" alt="reflection" width="250">
 </div>
+
+
+
 
 * Now consider a shear matrix:
 
