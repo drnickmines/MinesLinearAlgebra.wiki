@@ -44,16 +44,16 @@ Here's an example. Let's solve
 $$\large \begin{bmatrix}
 3 & -1 & 2 \\
 6 & -1 & 1 \\
--9 & 5 & -2
+-9 & 5 & -11
 \end{bmatrix}\begin{bmatrix}
-1 &  \\
-2 &  \\
--3 & \\
+x &  \\
+y &  \\
+y & \\
 \end{bmatrix}
 =\begin{bmatrix}
--2 \\
+-5 \\
 1 \\
-4 \\
+34 \\
 \end{bmatrix}
 $$
 
@@ -62,7 +62,7 @@ Using the factorization
 $$\large \begin{bmatrix}
 3 & -1 & 2 \\
 6 & -1 & 1 \\
--9 & 5 & -2
+-9 & 5 & -11
 \end{bmatrix} = 
 \begin{bmatrix}
 1 & 0 & 0 \\
