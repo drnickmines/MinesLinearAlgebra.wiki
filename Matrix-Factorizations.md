@@ -179,7 +179,7 @@ Now, notice that if $\large A=PDP^{-1}$, then
 
 $$\large \begin{split}
 A^2 & = \left(PDP^{-1}\right)\left(PDP^{-1}\right)=PD\left(P^{-1}P\right)DP^{-1} = PDDP^{-1}=PD^2P^{-1}\\
-A^3 & =\left(PDP^{-1})A^2=\left(PDP^{-1})\left(PD^2P^{-1})=PD^3P^{-1}
+A^3 & =\left(PDP^{-1})A^2=\left(PDP^{-1})\left(PD^2P^{-1}\right)=PD^3P^{-1}\\
 \end{split}
 $$
 
