@@ -78,7 +78,14 @@ $$
 
 The process is illustrated in the video:
 
-VIDEO
+<div align="center">
+      <a href="https://youtu.be/tYPW1pbs14k">
+     <img 
+      src="https://img.youtube.com/vi/tYPW1pbs14k/0.jpg" 
+      alt="Directional Derivative" 
+      style="width:100%;">
+      </a>
+    </div>
 
 # QR Factorization
 
@@ -171,7 +178,14 @@ $$
 
 The solution is in the video:
 
-VIDEO
+<div align="center">
+      <a href="https://youtu.be/fs-c1UwVftA">
+     <img 
+      src="https://img.youtube.com/vi/fs-c1UwVftA/0.jpg" 
+      alt="Directional Derivative" 
+      style="width:100%;">
+      </a>
+    </div>
 
 >[!WARNING]
 >The theorem says $\large A$ is diagonalizable if and only if it has a full complement of linearly independent eigenvectors. When does this not happen? When an eigenvalue is repeated with multiplicity $\large k$, there *may or may not* be $\large k$ linearly independent eigenvectors for that eigenvalue. It depends on how many free variables are in the eigenvector equation $\large \left(A-\lambda I\right)\vec{v}=\vec{0}$.
@@ -191,6 +205,10 @@ In general, we have
 $$\large A^k=PD^kP^{-1}$$
 
 We will see an example in the next lesson where raising $\large A$ to a high power is necessary!
+
+# Other Factorizations?
+
+There are many other factorizations that are useful in verious situations. We've highlighted three of them here as examples of the entire idea. As you can see, they are used for fairly different purposes.
 
 # Section Outcomes
 
