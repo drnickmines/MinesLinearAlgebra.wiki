@@ -153,12 +153,12 @@ $$\large A\vec{v}=\lambda\vec{v}$$
 >[!WARNING]
 >Remember, the definition specifically mentions that the eigenvector must be nonzero (the eigenvalue, on the other hand, can be 0).
 
-We can easily check if a given vector is an eigenvector. The video will show that $\large \vec{v}=\left<1,0,0\right>$ is an eigenvector of $\large A$:
+We can easily check if a given vector is an eigenvector. The video will show that $\large \vec{v}=\left<2,-3,-1\right>$ is an eigenvector of $\large A$:
 
 $$\large A=\begin{bmatrix}
-1 & -2 & 1\\
-0 & 0 & 0 \\
-0 & 1 & 1 \\
+-2 & -4 & 2\\
+-2 & 1 & 2 \\
+4 & 2 & 5 \\
 \end{bmatrix}
 $$
 
