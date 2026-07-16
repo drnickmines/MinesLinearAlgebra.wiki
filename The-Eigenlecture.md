@@ -148,7 +148,7 @@ $$\large A\vec{v}=\lambda\vec{v}$$
 >We see that eigenvetors are precisely the directions that are only scaled (not rotated, sheared, reflected, etc.) by $\large A$.
 
 >[!NOTE]
->The definition depends on $\large A$, every square $\large A$ has different eigenvectors.
+>The definition depends on $\large A$; every square $\large A$ has different eigenvectors.
 
 >[!WARNING]
 >Remember, the definition specifically mentions that the eigenvector must be nonzero (the eigenvalue, on the other hand, can be 0).
