@@ -173,6 +173,9 @@ The solution is in the video:
 
 VIDEO
 
+>[!WARNING]
+>The theorem says $\large A$ is diagonalizable if and only if it has a full complement of linearly independent eigenvectors. When does this not happen? When an eigenvalue is repeated with multiplicity $\large k$, there *may or may not* be $\large k$ linearly independent eigenvectors for that eigenvalue. It depends on how many free variables are in the eigenvector equation $\large \left(A-\lambda I\right)\vec{v}=\vec{0}$.
+
 ## Powers of $\large A$
 
 Now, notice that if $\large A=PDP^{-1}$, then 
