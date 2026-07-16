@@ -199,7 +199,7 @@ We see the steps for an eigenproblem:
 2. Find the roots of the polynomial (either factor it, or use the quadratic equation if it's a quadratic).
 3. For each $\large \lambda$, solve $\large \left(A-\lambda I\right)\vec{v}=\vec{0}$ for $\large \vec{v}$.
 
-Let's see another example. Solve the eigenproblem for $\large A$"
+Let's see another example. Solve the eigenproblem for $\large A$:
 
 $$\large A= \begin{bmatrix}
 1 & 0 &-1\\
