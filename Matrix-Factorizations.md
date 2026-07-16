@@ -107,5 +107,44 @@ $$\large A=QR \quad \rightarrow \quad
 \end{bmatrix}
 $$
 
+>[!NOTE]
+>The $\large QR$ factorization of a matrix is found using the Gram-Schmidt process (to generate the orthogonal columns of $\large Q$). We won't do this by hand!
+
+What does this have to do with eigenvalues? With the $\large A=QR$ factorization, we can find the eigenvalues of $\large A$ in the following way:
+
+1. Start with $\large A_0=A$.
+2. In a loop, factor $\large A_k=Q_kR_k$.
+3. Define our next $\large A$ by reversing the order of multiplication: $\large A_{k+1}=R_kQ_K$.
+
+If we repeat this enough, the $\large A_k$ matrices will approach an upper triangular matrix with the eigenvalues of $\large A$ along the diagonal. 
+
+>[!NOTE]
+>There is a mysterious "reverse the order to RQ" step in the middle of this process. This is actually something called a "similarity transformation", and it results in a matrix $\large A_{k+1}$ that has the same eigenvalues as $\large A_k$. So, as we generate new $\large A_k$'s, we keep the same eigenvalues. When we finally get to an upper triangular matrix, we can just read the eigenvalues off the diagonal. It's clever!
+
+Below, we have a matrix $\large A$ as well as $\large A_5$, $\large A_{10}$, and $\large A_{20}$. We can see the upper triangular matrix forming, and we have our approximation of the eigenvalues (-2,-2, and 1):
+
+$$\large A=\begin{bmatrix}
+1 & 3 & 3 \\
+-3 & -5 & -3\\
+3 & 3 & 1\\
+\end{bmatrix}\quad \rightarrow \quad A_5=\begin{bmatrix}
+-1.91 & -0.06 & -7.46 \\
+0.05 & -2.03 & -4.09\\
+-0.04 & 0.02 & 0.94\\
+\end{bmatrix}\quad \rightarrow \quad A_{10}=\begin{bmatrix}
+-2.0029 & 0.0017 & 7.3449 \\
+-0.0017 & -1.999 & 4.2475\\
+-0.0012 & 0.0007 & 1.0020\\
+\end{bmatrix}\quad \rightarrow \quad A_{20}=\begin{bmatrix}
+-2 & 0 & 7.35 \\
+0 & -2 & 4.24\\
+0 & 0 & 1\\
+\end{bmatrix}\quad \rightarrow \quad
+$$
+
+We can get as close to the actual eigenvalues as we like by iterating sufficiently far in this process!
+
+# Diagonalization
+
 
 
