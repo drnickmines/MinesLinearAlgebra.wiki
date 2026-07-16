@@ -48,6 +48,12 @@ $$
 
 It seems anything along the $\large y$ axis doesn't get transformed by $\large A$.
 
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/c62f9556-d106-41c9-8d30-989df2a71825" alt="reflection" width="200">
+<img src="https://github.com/user-attachments/assets/0e498b84-7312-40d1-8491-7a65f1efcc88" alt="reflection" width="200">
+</div>
+
 * Now consider a shear matrix:
 
 $$\large A=\begin{bmatrix}
