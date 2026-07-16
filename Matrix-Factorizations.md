@@ -46,9 +46,9 @@ $$\large \begin{bmatrix}
 6 & -1 & 1 \\
 -9 & 5 & -11
 \end{bmatrix}\begin{bmatrix}
-x &  \\
-y &  \\
-y & \\
+x  \\
+y  \\
+z \\
 \end{bmatrix}
 =\begin{bmatrix}
 -5 \\
