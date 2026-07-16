@@ -277,6 +277,7 @@ We've been looking at small matrices, but it's often large matrices we deal with
 * If $\large A$ is diagonal or triangular, the eigenvalues are just the elements along the diagonal of $\large A$. 
 * If $\large \lambda=0$ is an eigenvalue, then $\large \text{det}(A)=0$, so $\large A$ is singular.
 * If an $\large n\times n$ matrix $\large A$ has $\large n$ distinct eigenvectors, then they are linearly independent (and therefore form a basis for $\large \mathbb{R}^n$).
+* For a repeated eigenvalue of multiplity $\large k$, there may be anywhere from 1 though $\large k$ linearly independent eigenvectors. The number of linearly independent eigenvectors is the dimension of the nullspace of $\large \left(A-\lambda I\right)$ (the nullity, which is also number of free variables in the solution).
 
 # Section Outcomes
 
