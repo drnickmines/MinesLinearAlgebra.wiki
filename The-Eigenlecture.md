@@ -127,7 +127,7 @@ It seems anything in the $\large \left<3,1\right>$ direction just gets scaled by
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
-<img src="https://github.com/user-attachments/assets/70fb5138-9044-429b-9f1e-6f1578e5629c" alt="evector" width="300">
+<img src="https://github.com/user-attachments/assets/8fc5e752-0da0-4522-8a6f-2ac4fdb46251" alt="evector" width="300">
 </div>
 
 >[!NOTE]
