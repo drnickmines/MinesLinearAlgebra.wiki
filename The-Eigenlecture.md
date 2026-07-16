@@ -162,7 +162,14 @@ $$\large A=\begin{bmatrix}
 \end{bmatrix}
 $$
 
-VIDEO
+<div align="center">
+      <a href="https://youtu.be/5cuREOpGLEo">
+     <img 
+      src="https://img.youtube.com/vi/5cuREOpGLEo/0.jpg" 
+      alt="Directional Derivative" 
+      style="width:100%;">
+      </a>
+    </div>
 
 # Why Eigenstuff?
 
@@ -210,7 +217,14 @@ $$
 
 The solution is in the video:
 
-VIDEO
+<div align="center">
+      <a href="https://youtu.be/95opR-YkgZ4">
+     <img 
+      src="https://img.youtube.com/vi/95opR-YkgZ4/0.jpg" 
+      alt="Directional Derivative" 
+      style="width:100%;">
+      </a>
+    </div>
 
 We see the steps for an eigenproblem:
 
@@ -229,7 +243,14 @@ $$
 
 Here's the solution:
 
-VIDEO
+<div align="center">
+      <a href="https://youtu.be/cXi0OSak530">
+     <img 
+      src="https://img.youtube.com/vi/cXi0OSak530/0.jpg" 
+      alt="Directional Derivative" 
+      style="width:100%;">
+      </a>
+    </div>
 
 >[!NOTE]
 >We will not ask you to deal with $\large 3\times 3$ matrices or larger by hand. We will deal with these in Python. But we wanted to show you an example, so you can see how things scale up.
