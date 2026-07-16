@@ -55,8 +55,6 @@ It seems anything along the $\large y$ axis doesn't get transformed by $\large A
 </div>
 
 
-
-
 * Now consider a shear matrix:
 
 $$\large A=\begin{bmatrix}
@@ -91,7 +89,7 @@ Here we see the action of $\large A$ on $\large \left<2,3\right>$ and on $\large
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
-<img src="https://github.com/user-attachments/assets/e1497efa-54e5-4ddc-b02f-aef9bebba0fb" alt="shear" width="250">
+<img src="https://github.com/user-attachments/assets/e14972a1-9446-446a-80d7-066e316dff44" alt="shear" width="250">
 <img src="https://github.com/user-attachments/assets/bebcb13b-a524-42ad-8e0d-c1aeae70031a" alt="shear" width="250">
 </div>
 
@@ -126,7 +124,7 @@ $$\large A\begin{bmatrix}
 \end{bmatrix}
 $$
 
-It seems anything in the $\large \left<3,1\right>$ direction just gets scaled by $\large A$ but stays along that same line. Here we see the vector $\large \left<3,1\right>$ and the action of $\large A$ on both $\large\left<3,1\right>$ (blue) and on $\large \left<5,1\right>$ (green):
+It seems anything in the $\large \left<3,1\right>$ direction just gets scaled by $\large A$ but stays along that same line. Here we see the vector $\large \left<3,1\right>$ and the action of $\large A$ on both $\large\left<3,1\right>$ (blue) and on $\large \left<5,1\right>$ (green). We see that the blue vector is along the same line as $\large \left<3,1\right>$, but the green vector is not:
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
