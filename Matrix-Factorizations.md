@@ -166,7 +166,7 @@ As an example, find the diagonalization of $\large A$:
 $$\large A=\begin{bmatrix}
 7 & 2\\
 -4 & 1\\
-end{bmatrix}
+\end{bmatrix}
 $$
 
 The solution is in the video:
