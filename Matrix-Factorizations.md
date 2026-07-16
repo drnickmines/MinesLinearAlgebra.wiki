@@ -32,7 +32,7 @@ $$
 
 $\large LU$ factorization is primarily used to speed up the process of using Gaussian elimination to solve $\large A\vec{x}=\vec{b}$. If we have the $\large LU$ factorization of $\large A$, then we can write $\large A\vec{x}=\vec{b}$ as:
 
-$$\large LU\vec{x\vec{b}$$
+$$\large LU\vec{x}=\vec{b}$$
 
 We can quickly solve this system in two steps:
 
@@ -41,7 +41,7 @@ We can quickly solve this system in two steps:
 
 Here's an example. Let's solve
 
-$$\begin{bmatrix}
+$$\large \begin{bmatrix}
 3 & -1 & 2 \\
 6 & -1 & 1 \\
 -9 & 5 & -2
@@ -51,15 +51,15 @@ $$\begin{bmatrix}
 -3 & \\
 \end{bmatrix}
 =\begin{bmatrix}
--2 
-1 
-4 
+-2 \\
+1 \\
+4 \\
 \end{bmatrix}
 $$
 
 Using the factorization 
 
-$$\begin{bmatrix}
+$$\large \begin{bmatrix}
 3 & -1 & 2 \\
 6 & -1 & 1 \\
 -9 & 5 & -2
