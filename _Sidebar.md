@@ -49,4 +49,6 @@
 
 [The Eigenlecture](https://github.com/drnickmines/MinesLinearAlgebra/wiki/The-Eigenlecture)
 
+[Matrix Factorizations](https://github.com/drnickmines/MinesLinearAlgebra/wiki/Matrix-Factorizations)
+
 # Matrices as Data
