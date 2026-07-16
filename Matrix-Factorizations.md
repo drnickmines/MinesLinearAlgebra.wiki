@@ -88,22 +88,22 @@ So how does Python quickly give us the eigenvalues and eigenvectors for large ma
 
 $$\large A=QR \quad \rightarrow \quad
 \begin{bmatrix}
-1 & \frac{3}{2} & \frac{1}{2} & \frac{7}{2} \\
-1 & -\frac{1}{2} & \frac{3}{2} & \frac{1}{2} \\
-1 & \frac{3}{2} & -\frac{3}{2} & -\frac{3}{2} \\
-1 & -\frac{1}{2} & -\frac{1}{2} & -\frac{1}{2}
+1 & 1 & 1 & 1 \\
+1 & 2 & 1 & 1 \\
+1 & 1 & 0 & 1 \\
+1 & 2 & 2 & 3
 \end{bmatrix} = 
 \begin{bmatrix}
-\frac{1}{2} & \frac{1}{2} & \frac{1}{2} & \frac{1}{2} \\
 \frac{1}{2} & -\frac{1}{2} & \frac{1}{2} & -\frac{1}{2} \\
 \frac{1}{2} & \frac{1}{2} & -\frac{1}{2} & -\frac{1}{2} \\
-\frac{1}{2} & -\frac{1}{2} & -\frac{1}{2} & \frac{1}{2}
+\frac{1}{2} & -\frac{1}{2} & -\frac{1}{2} & \frac{1}{2} \\
+\frac{1}{2} & \frac{1}{2} & \frac{1}{2} & \frac{1}{2}
 \end{bmatrix}
 \begin{bmatrix}
-2 & 1 & 0 & 1 \\
-0 & 2 & -1 & 1 \\
-0 & 0 & 2 & 3 \\
-0 & 0 & 0 & 2
+2 & 3 & 2 & 3 \\
+0 & 1 & 1 & 1 \\
+0 & 0 & 1 & 1 \\
+0 & 0 & 0 & 1
 \end{bmatrix}
 $$
 
