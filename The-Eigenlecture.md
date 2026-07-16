@@ -132,7 +132,7 @@ It seems anything in the $\large \left<3,1\right>$ direction just gets scaled by
 </div>
 
 >[!NOTE]
->This little game - what vectors just get scaled by $\large A$ instead of transformed more dramatically - ends up leading to a little pot of math gold!
+>This little game - what vectors just get scaled by $\large A$ instead of transformed more dramatically? - ends up leading to a little pot of math gold!
 
 # Eigenvectors and Eigenvalues
 
@@ -151,8 +151,6 @@ We see that eigenvetors are precisely the directions that are only scaled (not r
 
 >[!WARNING]
 >Remember, the definition specifically mentions that the eigenvector must be nonzero (the eigenvalue, on the other hand, can be 0).
-
-ADD IMAGE?
 
 We can easily check if a given vector is an eigenvector. The video will show that $\large \vec{v}=\left<1,0,0\right>$ is an eigenvector of $\large A$:
 
