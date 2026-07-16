@@ -144,7 +144,7 @@ We can get as close to the actual eigenvalues as we like by iterating sufficient
 
 On occasion, we want to compute $\large A^k$ for large $\large k$. This can be a computationally intensive process in general, but it's quite easy if $\large A$ is diagonal:
 
-$$\large \begin{bamtrix}
+$$\large \begin{bmatrix}
 2 & 0 & 0\\
 0 & -3 & 0 \\
 0 & 0 & -1\\
@@ -152,7 +152,7 @@ $$\large \begin{bamtrix}
 2^{10}& 0 & 0\\
 0 & 3^{10} & 0 \\
 0 & 0 & (-1)^{10}\\
-\end{bamtrix}
+\end{bmatrix}
 $$
 
 Our final factorization today allows us to write a matrix in terms of a diagonal matrix.
@@ -163,7 +163,7 @@ Our final factorization today allows us to write a matrix in terms of a diagonal
 
 As an example, find the diagonalization of $\large A$:
 
-$$\large A=\begin{bamtrix}
+$$\large A=\begin{bmatrix}
 7 & 2\\
 -4 & 1\\
 end{bmatrix}
