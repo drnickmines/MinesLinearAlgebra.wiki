@@ -121,7 +121,7 @@ If we repeat this enough, the $\large A_k$ matrices will approach an upper trian
 >[!NOTE]
 >There is a mysterious "reverse the order to RQ" step in the middle of this process. This is actually something called a "similarity transformation", and it results in a matrix $\large A_{k+1}$ that has the same eigenvalues as $\large A_k$. So, as we generate new $\large A_k$'s, we keep the same eigenvalues. When we finally get to an upper triangular matrix, we can just read the eigenvalues off the diagonal. It's clever!
 
-Below, we have a matrix $\large A$ as well as $\large A_5$, $\large A_{10}$, and $\large A_{20}$. We can see the upper triangular matrix forming, and we have our approximation of the eigenvalues (-2,-2, and 1):
+Below, we have a matrix $\large A$ as well as $\large A_5$, and $\large A_{10}$. We can see the upper triangular matrix forming, and we have our approximation of the eigenvalues (-2,-2, and 1):
 
 $$\large A=\begin{bmatrix}
 1 & 3 & 3 \\
@@ -132,14 +132,10 @@ $$\large A=\begin{bmatrix}
 0.05 & -2.03 & -4.09\\
 -0.04 & 0.02 & 0.94\\
 \end{bmatrix}\quad \rightarrow \quad A_{10}=\begin{bmatrix}
--2.0029 & 0.0017 & 7.3449 \\
--0.0017 & -1.999 & 4.2475\\
--0.0012 & 0.0007 & 1.0020\\
-\end{bmatrix}\quad \rightarrow \quad A_{20}=\begin{bmatrix}
--2 & 0 & 7.35 \\
-0 & -2 & 4.24\\
-0 & 0 & 1\\
-\end{bmatrix}\quad \rightarrow \quad
+-2.00 & 0.00 & 7.34 \\
+0.00 & -2.00 & 4.25\\
+0.00 & 0.00 & 1.00\\
+\end{bmatrix}
 $$
 
 We can get as close to the actual eigenvalues as we like by iterating sufficiently far in this process!
