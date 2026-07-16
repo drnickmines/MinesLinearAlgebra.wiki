@@ -47,4 +47,6 @@
 
 # Eigenstuff
 
+[The Eigenlecture](https://github.com/drnickmines/MinesLinearAlgebra/wiki/The-Eigenlecture)
+
 # Matrices as Data
