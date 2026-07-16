@@ -48,7 +48,7 @@ What we want is the vector in $\large \text{Col}(A)$ that is closest to $\large 
 
 $$\large A\vec{x}=\hat{b}=\text{proj}_{\text{Col}(A)}\vec{b}$$
 
-This system is guaranteed to be consistent, because $\large \hat{b}$ is in the column space of $\large A$. Wooo! We have a consistent system! But how do we solve it? There is a slick way to do it without calculating $\large \hat{b}$ or worrying about $\large \text{Col}(A)$. We need the [*Four Subpace Theorem*](https://github.com/drnickmines/MinesLinearAlgebra/wiki/Orthogonality-in-Linear-Algebra#the-four-subspace-theorem) we learned in our lecture on orthogonality. The video shows this slick approach:
+This system is guaranteed to be consistent, because $\large \hat{b}$ is in the column space of $\large A$. Wooo! We have a consistent system! But how do we solve it? There is a slick way to do it without calculating $\large \hat{b}$ or worrying about $\large \text{Col}(A)$. We need the [*Four Subspace Theorem*](https://github.com/drnickmines/MinesLinearAlgebra/wiki/Orthogonality-in-Linear-Algebra#the-four-subspace-theorem) we learned in our lecture on orthogonality. The video shows this slick approach:
 
 <div align="center">
       <a href="https://youtu.be/pBerQz5YtNs">
