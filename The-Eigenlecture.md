@@ -1,6 +1,6 @@
 We've seen that matrices act on vectors with some combination of reflection, shear, and rotation. We think of $\large A$ as a way to transform vectors. For any matrix $\large A$, however, there is a certain direction that is impervious to the transformation! These directions, different for every $\large A$, end up being quite useful in differential equations and other engineering applications.
 
-# Directions that are only Scaled by $\large A$ 
+# Special Directions
 
 Let's look at a few specific matrices:
 
