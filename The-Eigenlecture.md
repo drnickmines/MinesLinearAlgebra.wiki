@@ -63,7 +63,7 @@ $$\large A=\begin{bmatrix}
 \end{bmatrix}
 $$
 
-This will stretch things out in the direction of the $\large x$ axis. For example, 
+This will shear space parallel to the $\large x$ axis. For example, 
 
 $$\large A\begin{bmatrix}
 2\\
@@ -118,7 +118,7 @@ $$\large A\begin{bmatrix}
 \end{bmatrix} = \begin{bmatrix}
 18\\
 6\\
-\end{bmatrix}= 3\begin{bmatrix}
+\end{bmatrix}= -2\begin{bmatrix}
 3\\
 1\\
 \end{bmatrix}
@@ -145,7 +145,7 @@ $$\large A\vec{v}=\lambda\vec{v}$$
 > The vector $\large \vec{v}$ in this case is called an *eigenvector* of $\large A$.
 
 >[!IMPORTANT]
->We see that eigenvetors are precisely the directions that are only scaled (not rotated, sheared, reflected, etc.) by $\large A$.
+>We see that eigenvectors are precisely the directions that are only scaled (not rotated, sheared, reflected, etc.) by $\large A$.
 
 >[!NOTE]
 >The definition depends on $\large A$; every square $\large A$ has different eigenvectors.
@@ -166,7 +166,7 @@ $$
       <a href="https://youtu.be/5cuREOpGLEo">
      <img 
       src="https://img.youtube.com/vi/5cuREOpGLEo/0.jpg" 
-      alt="Directional Derivative" 
+      alt="Verify Eigenvector" 
       style="width:100%;">
       </a>
     </div>
@@ -177,7 +177,7 @@ Turns out, this special direction is useful in many places.
 
 * In differential equations, eigenstuff is necessary to solve systems of equations. The signs of eigenvalues also indicate stability of solutions.
 * In data science, eigenstuff is used to identify important dimensions of datasets, which allows us to reduce data problems to manageable size (we will see some of this when we discuss the SVD later in this class).
-* Eigenvectors are at the heart of Page Rank, an algorithm used to rank results of an internet search to give the most relevant results first.
+* Eigenvectors are at the heart of PageRank, an algorithm used to rank results of an internet search to give the most relevant results first.
 * In structural engineering, eigenstuff is used to find the critical levels under which materials will buckle.
 * Many Mines students will take a Finite Element Analysis class (required for MechE's). This technique relies heavily on eigenstuff.
 
@@ -200,14 +200,14 @@ $$\large \text{det}\left(A-\lambda I\right)=0$$
 
 Once we have the eigenvalues from the equation above, we can go back to the definition to get the eigenvectors:
 
-$$\large \text{det}\left(A-\lambda I\right)\vec{v}=\vec{0}$$
+$$\large \left(A-\lambda I\right)\vec{v}=\vec{0}$$
 
 This is a system of equations that we solve with Gaussian elimination.
 
 >[!NOTE]
 >Since $\large \text{det}\left(A-\lambda I\right)=0$, there will be infinitely many solutions to the eigenvector equation. These will all be multiples of a single vector. Essentially, the solution is a *direction* - all the vectors in a given direction. We can choose any vector in this direction and use it as our eigenvector.
 
-Let's see how this is done on an actual example. Find the eigenvalues and eigenvctors for $\large A$:
+Let's see how this is done on an actual example. Find the eigenvalues and eigenvectors for $\large A$:
 
 $$\large A= \begin{bmatrix}
 2 & -12\\
@@ -221,7 +221,7 @@ The solution is in the video:
       <a href="https://youtu.be/95opR-YkgZ4">
      <img 
       src="https://img.youtube.com/vi/95opR-YkgZ4/0.jpg" 
-      alt="Directional Derivative" 
+      alt="Eigenproblem" 
       style="width:100%;">
       </a>
     </div>
@@ -247,7 +247,7 @@ Here's the solution:
       <a href="https://youtu.be/JxaHkRDOOl4">
      <img 
       src="https://img.youtube.com/vi/JxaHkRDOOl4/0.jpg" 
-      alt="Directional Derivative" 
+      alt="Eigenproblem 3x3" 
       style="width:100%;">
       </a>
     </div>
@@ -288,7 +288,7 @@ The solution is in the video:
       <a href="https://youtu.be/gS05r6PaDoo">
      <img 
       src="https://img.youtube.com/vi/gS05r6PaDoo/0.jpg" 
-      alt="Directional Derivative" 
+      alt="Eigenproblem Complex" 
       style="width:100%;">
       </a>
     </div>
@@ -305,7 +305,7 @@ We've been looking at small matrices, but it's often large matrices we deal with
 * If $\large A$ is diagonal or triangular, the eigenvalues are just the elements along the diagonal of $\large A$. 
 * If $\large \lambda=0$ is an eigenvalue, then $\large \text{det}(A)=0$, so $\large A$ is singular.
 * If an $\large n\times n$ matrix $\large A$ has $\large n$ distinct eigenvectors, then they are linearly independent (and therefore form a basis for $\large \mathbb{R}^n$).
-* For a repeated eigenvalue of multiplity $\large k$, there may be anywhere from 1 though $\large k$ linearly independent eigenvectors. The number of linearly independent eigenvectors is the dimension of the nullspace of $\large \left(A-\lambda I\right)$ (the nullity, which is also number of free variables in the solution).
+* For a repeated eigenvalue of multiplicity $\large k$, there may be anywhere from 1 through $\large k$ linearly independent eigenvectors. The number of linearly independent eigenvectors is the dimension of the nullspace of $\large \left(A-\lambda I\right)$ (the nullity, which is also number of free variables in the solution).
 
 # Section Outcomes
 
