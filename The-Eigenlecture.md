@@ -284,7 +284,14 @@ $$
 
 The solution is in the video:
 
-VIDEO
+<div align="center">
+      <a href="https://youtu.be/gS05r6PaDoo">
+     <img 
+      src="https://img.youtube.com/vi/gS05r6PaDoo/0.jpg" 
+      alt="Directional Derivative" 
+      style="width:100%;">
+      </a>
+    </div>
 
 >[!NOTE]
 >In $\large 2\times 2$ cases with real eigenvalues, it's usually easy to see that the two rows of $\large \left(A-\lambda I\right)$ are redundant (linearly dependent). It's much harder to see this with complex numbers, but we know it's true since $\large \text{det}\left(A-\lambda I\right)=0$.
