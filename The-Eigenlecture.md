@@ -244,9 +244,9 @@ $$
 Here's the solution:
 
 <div align="center">
-      <a href="https://youtu.be/cXi0OSak530">
+      <a href="https://youtu.be/JxaHkRDOOl4">
      <img 
-      src="https://img.youtube.com/vi/cXi0OSak530/0.jpg" 
+      src="https://img.youtube.com/vi/JxaHkRDOOl4/0.jpg" 
       alt="Directional Derivative" 
       style="width:100%;">
       </a>
