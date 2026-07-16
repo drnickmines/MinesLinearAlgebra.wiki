@@ -123,7 +123,12 @@ $$\large A\begin{bmatrix}
 \end{bmatrix}
 $$
 
-It seems anything in the $\large \left<3,1\right>$ direction just gets scaled by $\large A$ but stays along that same line.
+It seems anything in the $\large \left<3,1\right>$ direction just gets scaled by $\large A$ but stays along that same line. Here we see the vector $\large \left<3,1\right>$ and the action of $\large A$ on both $\large\left<3,1\right>$ (blue) and on $\large \left<5,1\right>$ (green):
+
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/70fb5138-9044-429b-9f1e-6f1578e5629c" alt="evector" width="300">
+</div>
 
 >[!NOTE]
 >This little game - what vectors just get scaled by $\large A$ instead of transformed more dramatically - ends up leading to a little pot of math gold!
