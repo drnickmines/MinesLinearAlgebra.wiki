@@ -2,13 +2,13 @@ Factoring is always fun and sometimes useful. We factor numbers and polynomials:
 
 $$\large 312 = 2^3\cdot 3 \cdot 13 \quad \quad x^5-5x^3+4x=x(x-1)(x+1)(x-2)(x+2)$$
 
-Turns out, we can sometimes factor matrices as well. There are many matrix factorizations serving various purposes. In 2000, the Institute of Electrial and Electronics Engineers (IEEE) made a list of the top 10 algorithms of the 20th century. One of the top 10 is the general idea of Matrix Factorization because of the many applications and advances due to these factorizations.
+Turns out, we can sometimes factor matrices as well. There are many matrix factorizations serving various purposes. In 2000, the Institute of Electrical and Electronics Engineers (IEEE) made a list of the top 10 algorithms of the 20th century. One of the top 10 is the general idea of Matrix Factorization because of the many applications and advances due to these factorizations.
 
 We will introduce three matrix factorizations today. The algorithm to compute each is different, but they are all built-in functions in Python, which is where we'll turn to actually use them.
 
 # LU Factorization
 
-Many square matrices can be factored into the product of a lower triangular matrix times and upper triangular matrix: $\large A=LU$. For example:
+Many square matrices can be factored into the product of a lower triangular matrix times an upper triangular matrix: $\large A=LU$. For example:
 
 $$\large \begin{bmatrix}
 2 & 1 & -1 & 3 \\
@@ -82,7 +82,7 @@ The process is illustrated in the video:
       <a href="https://youtu.be/tYPW1pbs14k">
      <img 
       src="https://img.youtube.com/vi/tYPW1pbs14k/0.jpg" 
-      alt="Directional Derivative" 
+      alt="LU Solve" 
       style="width:100%;">
       </a>
     </div>
@@ -121,7 +121,7 @@ What does this have to do with eigenvalues? With the $\large A=QR$ factorization
 
 1. Start with $\large A_0=A$.
 2. In a loop, factor $\large A_k=Q_kR_k$.
-3. Define our next $\large A$ by reversing the order of multiplication: $\large A_{k+1}=R_kQ_K$.
+3. Define our next $\large A$ by reversing the order of multiplication: $\large A_{k+1}=R_kQ_k$.
 
 If we repeat this enough, the $\large A_k$ matrices will approach an upper triangular matrix with the eigenvalues of $\large A$ along the diagonal. 
 
@@ -157,7 +157,7 @@ $$\large \begin{bmatrix}
 0 & 0 & -1\\
 \end{bmatrix}^{10}=\begin{bmatrix}
 2^{10}& 0 & 0\\
-0 & 3^{10} & 0 \\
+0 & (-3)^{10} & 0 \\
 0 & 0 & (-1)^{10}\\
 \end{bmatrix}
 $$
@@ -166,7 +166,7 @@ Our final factorization today allows us to write a matrix in terms of a diagonal
 
 >**Definition:** A square matrix $\large A$ is *diagonalizable* if $\large A$ can be factored to $\large A=PDP^{-1}$ for a diagonal matrix $\large D$ and an invertible matrix $\large P$.
 
->**Theorem:** An $\large n\times n$ matrix $\large A$ is diagonalizable if and only if $\large A$ has $\large n$ linearly independent eigenvectors. Then the column's of $\large P$ are the eigenvectors of $\large A$, and the diagonal entries of $\large D$ are the corresponding eigenvalues.
+>**Theorem:** An $\large n\times n$ matrix $\large A$ is diagonalizable if and only if $\large A$ has $\large n$ linearly independent eigenvectors. Then the columns of $\large P$ are the eigenvectors of $\large A$, and the diagonal entries of $\large D$ are the corresponding eigenvalues.
 
 As an example, find the diagonalization of $\large A$:
 
@@ -182,7 +182,7 @@ The solution is in the video:
       <a href="https://youtu.be/fs-c1UwVftA">
      <img 
       src="https://img.youtube.com/vi/fs-c1UwVftA/0.jpg" 
-      alt="Directional Derivative" 
+      alt="Diagonalization" 
       style="width:100%;">
       </a>
     </div>
@@ -208,7 +208,7 @@ We will see an example in the next lesson where raising $\large A$ to a high pow
 
 # Other Factorizations?
 
-There are many other factorizations that are useful in verious situations. We've highlighted three of them here as examples of the entire idea. As you can see, they are used for fairly different purposes.
+There are many other factorizations that are useful in various situations. We've highlighted three of them here as examples of the entire idea. As you can see, they are used for fairly different purposes.
 
 # Section Outcomes
 
