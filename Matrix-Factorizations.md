@@ -190,4 +190,12 @@ In general, we have
 
 $$\large A^k=PD^kP^{-1}$$
 
+We will see an example in the next lesson where raising $\large A$ to a high power is necessary!
 
+# Section Outcomes
+
+I can:
+* Solve a small system given its $\large LU$ factorization.
+* Find the approximate eigenvalues of $\large A$ from the output of a $\large QR$ algorithm.
+* Find the diagonalization of a square matrix $\large A$. 
+* Raise $\large A$ to a high power given the diagonalization of $\large A$. 
