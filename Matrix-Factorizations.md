@@ -142,5 +142,49 @@ We can get as close to the actual eigenvalues as we like by iterating sufficient
 
 # Diagonalization
 
+On occasion, we want to compute $\large A^k$ for large $\large k$. This can be a computationally intensive process in general, but it's quite easy if $\large A$ is diagonal:
+
+$$\large \begin{bamtrix}
+2 & 0 & 0\\
+0 & -3 & 0 \\
+0 & 0 & -1\\
+\end{bmatrix}^{10}=\begin{bmatrix}
+2^{10}& 0 & 0\\
+0 & 3^{10} & 0 \\
+0 & 0 & (-1)^{10}\\
+\end{bamtrix}
+$$
+
+Our final factorization today allows us to write a matrix in terms of a diagonal matrix.
+
+>**Definition:** A square matrix $\large A$ is *diagonalizable* if $\large A$ can be factored to $\large A=PDP^{-1}$ for a diagonal matrix $\large D$ and an invertible matrix $\large P$.
+
+>**Theorem:** An $\large n\times n$ matrix $\large A$ is diagonalizable if and only if $\large A$ has $\large n$ linearly independent eigenvectors. Then the column's of $\large P$ are the eigenvectors of $\large A$, and the diagonal entries of $\large D$ are the corresponding eigenvalues.
+
+As an example, find the diagonalization of $\large A$:
+
+$$\large A=\begin{bamtrix}
+7 & 2\\
+-4 & 1\\
+end{bmatrix}
+$$
+
+The solution is in the video:
+
+VIDEO
+
+## Powers of $\large A$
+
+Now, notice that if $\large A=PDP^{-1}$, then 
+
+$$\large \begin{split}
+A^2 & = \left(PDP^{-1}\right)\left(PDP^{-1}\right)=PD\left(P^{-1}P\right)DP^{-1} = PDDP^{-1}=PD^2P^{-1}\\
+A^3 & =\left(PDP^{-1})A^2=\left(PDP^{-1})\left(PD^2P^{-1})=PD^3P^{-1}
+\end{split}
+$$
+
+In general, we have
+
+$$\large A^k=PD^kP^{-1}$$
 
 
