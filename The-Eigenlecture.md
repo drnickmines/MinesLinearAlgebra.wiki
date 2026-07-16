@@ -257,9 +257,12 @@ Here's the solution:
 
 # Complex Eigenstuff
 
-We started this section looking for vectors that are only scaled by $\large A$. What about a rotation matrix? Every nonzero vector gets rotation by a rotation matrix! 
+We started this section looking for vectors that are only scaled by $\large A$. What about a rotation matrix? Every nonzero vector gets rotated by a rotation matrix:
 
-IMAGE
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/cf3a225d-4b83-43ca-896f-267f958f2449" alt="rotation" width="300">
+</div>
 
 Does that mean rotation matrices have no eigenvectors? Well, let's try. For a simple rotation, 
 
