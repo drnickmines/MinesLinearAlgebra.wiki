@@ -155,7 +155,7 @@ Turns out, this special direction is useful in many places.
 * In structural engineering, eigenstuff is used to find the critical levels under which materials will buckle.
 * Many Mines students will take a Finite Element Analysis class (required for MechE's). This technique relies heavily on eigenstuff.
 
-# How to Find Eigenstuff?
+# Solving Eigenproblems
 
 Given that these are important quantities, how do we find the eigenvectors and eigenvalues for $\large A$? We call this *solving the eigenproblem*. So, how do we solve an eigenproblem for a given $\large A$? Let's start with the definition:
 
