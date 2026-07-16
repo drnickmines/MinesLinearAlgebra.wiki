@@ -46,12 +46,12 @@ $$\large A\begin{bmatrix}
 \end{bmatrix}
 $$
 
-It seems anything along the $\large y$ axis doesn't get transformed by $\large A$.
+It seems anything along the $\large y$ axis doesn't get transformed by $\large A$. Here we see the action of $\large A$ on $\large \left<2,3\right>$ and on $\large \left<0,1\right>$:
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
-<img src="https://github.com/user-attachments/assets/c62f9556-d106-41c9-8d30-989df2a71825" alt="reflection" width="200">
-<img src="https://github.com/user-attachments/assets/0e498b84-7312-40d1-8491-7a65f1efcc88" alt="reflection" width="200">
+<img src="https://github.com/user-attachments/assets/c62f9556-d106-41c9-8d30-989df2a71825" alt="reflection" width="250">
+<img src="https://github.com/user-attachments/assets/0e498b84-7312-40d1-8491-7a65f1efcc88" alt="reflection" width="250">
 </div>
 
 * Now consider a shear matrix:
@@ -83,6 +83,14 @@ $$\large A\begin{bmatrix}
 0\\
 \end{bmatrix}
 $$
+
+Here we see the action of $\large A$ on $\large \left<2,3\right>$ and on $\large \left<4,0\right>$:
+
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/e1497efa-54e5-4ddc-b02f-aef9bebba0fb" alt="shear" width="250">
+<img src="https://github.com/user-attachments/assets/bebcb13b-a524-42ad-8e0d-c1aeae70031a" alt="shear" width="250">
+</div>
 
 * Let's think about a less obvious matrix:
 
