@@ -144,7 +144,8 @@ $$\large A\vec{v}=\lambda\vec{v}$$
 
 > The vector $\large \vec{v}$ in this case is called an *eigenvector* of $\large A$.
 
-We see that eigenvetors are precisely the directions that are only scaled (not rotated, sheared, reflected, etc.) by $\large A$.
+>[!IMPORTANT]
+>We see that eigenvetors are precisely the directions that are only scaled (not rotated, sheared, reflected, etc.) by $\large A$.
 
 >[!NOTE]
 >The definition depends on $\large A$, every square $\large A$ has different eigenvectors.
