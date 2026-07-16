@@ -119,7 +119,7 @@ What does this have to do with eigenvalues? With the $\large A=QR$ factorization
 If we repeat this enough, the $\large A_k$ matrices will approach an upper triangular matrix with the eigenvalues of $\large A$ along the diagonal. 
 
 >[!NOTE]
->There is a mysterious "reverse the order to RQ" step in the middle of this process. This is actually something called a "similarity transformation", and it results in a matrix $\large A_{k+1}$ that has the same eigenvalues as $\large A_k$. So, as we generate new $\large A_k$'s, we keep the same eigenvalues. When we finally get to an upper triangular matrix, we can just read the eigenvalues off the diagonal. It's clever!
+>There is a mysterious "reverse the order to RQ" step in the middle of this process. This is actually something called a "similarity transformation" because $\large A_{k+1|$ really equals $\large Q_k^{-1}A_kQ_k$, and it results in a matrix $\large A_{k+1}$ that has the same eigenvalues as $\large A_k$. So, as we generate new $\large A_k$'s, we keep the same eigenvalues. When we finally get to an upper triangular matrix, we can just read the eigenvalues off the diagonal. It's clever!
 
 Below, we have a matrix $\large A$ as well as $\large A_5$, and $\large A_{10}$. We can see the upper triangular matrix forming, and we have our approximation of the eigenvalues (-2,-2, and 1):
 
