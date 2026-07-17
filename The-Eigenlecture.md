@@ -312,7 +312,7 @@ We've been looking at small matrices, but it's often large matrices we deal with
 
 # Bigger Matrices
 
-The last bullet point above is worth expanding a bit. The eigenvectors of $A$ are the solutions of $\p{A-\lambda I}\vec{v}=\vec{0}$. We know there will be infinitely many solutions. We've seen examples where these all lie along a single line (where is one free variable in the solution).
+The last bullet point above is worth expanding a bit. The eigenvectors of $A$ are the solutions of $\large \left(A-\lambda I\right)\vec{v}=\vec{0}$. We know there will be infinitely many solutions. We've seen examples where these all lie along a single line (where is one free variable in the solution).
 
 But the solution space can be larger (there can be more than one free variable in the solution). We call the solution space the \textit{eigenspace}. When the dimension of the eigenspace is greater than 1 (when there is more than 1 free variable in the solution), there is more than 1 linearly independent eigenvector for the repeated eigenvalue.
 
@@ -325,4 +325,5 @@ Based on the above, let's make a definition:
 I can:
 * Determine if a given vector is an eigenvector of a given matrix.
 * Find the eigenvalues and eigenvectors of $\large A$ (by hand for $\large 2\times 2$ matrices, including real and complex eigenvalues).
+* Find the eigenspace for a given $\large A$ and $\large \lambda$.
 
