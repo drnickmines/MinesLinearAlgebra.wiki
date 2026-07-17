@@ -310,15 +310,21 @@ We've been looking at small matrices, but it's often large matrices we deal with
 * If an $\large n\times n$ matrix $\large A$ has $\large n$ distinct eigenvectors, then they are linearly independent (and therefore form a basis for $\large \mathbb{R}^n$).
 * For a repeated eigenvalue of multiplicity $\large k$, there may be anywhere from 1 through $\large k$ linearly independent eigenvectors. The number of linearly independent eigenvectors is the dimension of the nullspace of $\large \left(A-\lambda I\right)$ (the nullity, which is also number of free variables in the solution).
 
-# Bigger Matrices
+# Repeated Eigenvalues and Eigenspaces
 
 The last bullet point above is worth expanding a bit. The eigenvectors of $A$ are the solutions of $\large \left(A-\lambda I\right)\vec{v}=\vec{0}$. We know there will be infinitely many solutions. We've seen examples where these all lie along a single line (where is one free variable in the solution).
 
-But the solution space can be larger (there can be more than one free variable in the solution). We call the solution space the \textit{eigenspace}. When the dimension of the eigenspace is greater than 1 (when there is more than 1 free variable in the solution), there is more than 1 linearly independent eigenvector for the repeated eigenvalue.
-
-Based on the above, let's make a definition:
+But the solution space can be larger (there can be more than one free variable in the solution). We call the solution space the \textit{eigenspace}:
 
 >**Defnition:** The *eigenspace* for $\lambda$ is the null space of $\large \left(A-\lambda I\right)$.
+
+Let's say a $\large 7\times$ matrix $\large A$ has an eigenvalue $\large \lambda=4$ repeated with multiplicity 3. Here's what can happen with the eigenvectors:
+
+* If $\large \left(A-3I\right)$ has rank 6, then it has nullity 1, and there is one free variable in the solution of the eigenvector equation. There is only one linearly independent eigenvector for $\large \lambda=4$.
+* If $\large \left(A-3I\right)$ has rank 5, then it has nullity 2, and there are two free variables. There are two linearly independent eigenvectors for $\large \lambda=4$.
+* If $\large \left(A-3I\right)$ has rank 4, then it has nullity 3, and there are three free variables. There are three linearly independent eigenvectors for $\large \lambda=4$.
+
+
 
 # Section Outcomes
 
