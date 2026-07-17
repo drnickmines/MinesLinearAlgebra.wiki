@@ -318,7 +318,7 @@ But the solution space can be larger (there can be more than one free variable i
 
 Based on the above, let's make a definition:
 
->**Defnition:** The *eigenspace* for $\lambda$ is the null space of $\p{A-\lambda I}$.
+>**Defnition:** The *eigenspace* for $\lambda$ is the null space of $\large \left(A-\lambda I\right)$.
 
 # Section Outcomes
 
