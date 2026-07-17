@@ -318,7 +318,7 @@ But the solution space can be larger (there can be more than one free variable i
 
 >**Defnition:** The *eigenspace* for $\lambda$ is the null space of $\large \left(A-\lambda I\right)$.
 
-Let's say a $\large 7\times$ matrix $\large A$ has an eigenvalue $\large \lambda=4$ repeated with multiplicity 3. Here's what can happen with the eigenvectors:
+Let's say a $\large 7\times 7$ matrix $\large A$ has an eigenvalue $\large \lambda=4$ repeated with multiplicity 3. Here's what can happen with the eigenvectors:
 
 * If $\large \left(A-3I\right)$ has rank 6, then it has nullity 1, and there is one free variable in the solution of the eigenvector equation. There is only one linearly independent eigenvector for $\large \lambda=4$.
 * If $\large \left(A-3I\right)$ has rank 5, then it has nullity 2, and there are two free variables. There are two linearly independent eigenvectors for $\large \lambda=4$.
