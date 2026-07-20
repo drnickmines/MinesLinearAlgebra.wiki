@@ -136,6 +136,18 @@ VIDEO
 >[!WARNING]
 >In the video, we are reminded that our process of finding an eigenvector doesn't naturally generate probability vectors. We normalize the vector to make sure the terms add up to 1.
 
+## Finding the Steady State
+
+We've seen that we can find the steady state as the eigenvector of $\large P$. There is another way. Let's go back to the weather model for a moment. Look at the following matrix:
+
+$$\large P^{100}=\begin{bmatrix}
+0.8333 & 0.8333\\
+0.1667 & 0.1667\\
+\end{bmatrix}
+$$
+
+We see that if we raise $\large P$ to increasingly large powers, we will arrive at a matrix where every column is the steady state probability vector.
+
 # PageRank
 
 Perhaps the most impactful application of Markov Chains in the Google PageRank algorith. This is the alogirthm that decides how to rank the millions of pages that turn up when we put "Linear Algebra" in the search bar. We really wouldn't have a useful internet without it, and we'll see a very simplified version here.
