@@ -136,4 +136,43 @@ VIDEO
 >[!WARNING]
 >In the video, we are reminded that our process of finding an eigenvector doesn't naturally generate probability vectors. We normalize the vector to make sure the terms add up to 1.
 
+# PageRank
+
+Perhaps the most impactful application of Markov Chains in the Google PageRank algorith. This is the alogirthm that decides how to rank the millions of pages that turn up when we put "Linear Algebra" in the search bar. We really wouldn't have a useful internet without it, and we'll see a very simplified version here.
+
+Consider a small internet consisting of 7 pages as shown:
+
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/7a15671a-b6af-49ab-9e7e-94346495b222" alt="PageRank" width="600">
+</div>
+
+The 7 pages are labeled, and the arrows indicate links between pages. We see, for example, that Page 2 contains links to Page 1 and to Page 5. Page 4 is linked to only by Page 3, and it doesn't have any outgoing links. We can turn this into a stochastic matrix, where $\large P_{i,j}$ represents the fraction of Page i's outgoing links that go to Page j:
+
+$$\large P =\begin{bmatrix}
+0 & 1/2 & 0   & 0 & 0   & 0   & 0\\
+0 & 0   & 1/3 & 0 & 1/2 & 0   & 0\\
+1 & 0   & 0   & 0 & 0   & 1/3 & 0\\ 
+0 & 0   & 1/3 & 1 & 0   & 0   & 0\\
+0 & 1/2 & 0   & 0 & 0   & 1/3 & 0\\
+0 & 0   & 1/3 & 0 & 1/2 & 0   & 0\\
+0 & 0   & 0   & 0 & 0   & 1/3 & 1\\
+\end{bmatrix}
+$$
+
+Two problems arise if we try to just use $\large P$:
+
+* The "dead end" pages (Pages 4 and 7 have no outgoing links) are a problem mathematically. We replace them with even odds to all pages: a column of all $\large 1/7$. 
+* It's possible to have little disconnected islands of pages. To fix this, Google defines the "Google Matrix" $\large G$:
+
+$$\large G = cP+(1-c)K$$
+
+where $\large c$ is a number in $\large (0,1)$, and $\large K$ is a matrix full of $\large 1/7$'s. 
+
+>[!NOTE]
+>The Google Matrix is *huge*, where each column has over a billion entries. 
+
+
+
+
 
