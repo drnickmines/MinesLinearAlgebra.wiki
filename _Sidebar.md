@@ -51,4 +51,6 @@
 
 [Matrix Factorizations](https://github.com/drnickmines/MinesLinearAlgebra/wiki/Matrix-Factorizations)
 
+[Markov Chains](https://github.com/drnickmines/MinesLinearAlgebra/wiki/Markov-Chains)
+
 # Matrices as Data
