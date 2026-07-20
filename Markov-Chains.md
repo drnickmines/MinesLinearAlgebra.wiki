@@ -71,7 +71,8 @@ $$
 
 If we iterate, we'll get the following chain:
 
-$$\large \vec{x}_1=P\vec{x}_0=\begin{bmatrix}
+$$\large \begin{split}
+\vec{x}_1=P\vec{x}_0&=\begin{bmatrix}
 0.7\\
 0.3\\
 \end{bmatrix},\quad \vec{x}_2=P\vec{x}_1=\begin{bmatrix}
@@ -80,13 +81,25 @@ $$\large \vec{x}_1=P\vec{x}_0=\begin{bmatrix}
 \end{bmatrix}, \quad \vec{x}_3=P\vec{x}_2=\begin{bmatrix}
 0.8120\\
 0.1880\\
-\end{bmatrix},\dots \vec{x}_{100}=P\vec{x}_{99}=\begin{bmatrix}
-0.8333\\
-0.1667\\
-\end{bmatrix}, \quad \dots \vec{x}_{101}=P\vec{x}_{100}=\begin{bmatrix}
+\end{bmatrix}\\
+\dots \vec{x}_{5}&=P\vec{x}_{4}=\begin{bmatrix}
+0.8299\\
+0.1701\\
+\end{bmatrix}\dots \vec{x}_{8}=P\vec{x}_{7}=\begin{bmatrix}
+0.8331\\
+0.1669\\
+\end{bmatrix}\dots \vec{x}_{10}=P\vec{x}_{9}=\begin{bmatrix}
 0.8333\\
 0.1667\\
 \end{bmatrix}
+\end{split}
 $$
+
+We see that the process is converging to something. There appears to be a limit involved in these iterations. Just to make sure, let's really ramp it up:
+
+$$\large \vec{x}_{100}=P\vec{x}_{99}=\begin{bmatrix}
+0.8333\\
+0.1667\\
+\end{bmatrix}
 
 
