@@ -172,7 +172,41 @@ where $\large c$ is a number in $\large (0,1)$, and $\large K$ is a matrix full 
 >[!NOTE]
 >The Google Matrix is *huge*, where each column has over a billion entries. 
 
+If we choose $\large c=0.85$, we get the following Google Matrix in our example:
 
+$$\large G = \begin{bmatrix}
+    0.0214 & 0.4464 & 0.0214 & 0.1429 & 0.0214 & 0.0214 & 0.1429 \\
+    0.0214 & 0.0214 & 0.3048 & 0.1429 & 0.4464 & 0.0214 & 0.1429 \\
+    0.8714 & 0.0214 & 0.0214 & 0.1429 & 0.0214 & 0.3048 & 0.1429 \\
+    0.0214 & 0.0214 & 0.3048 & 0.1429 & 0.0214 & 0.0214 & 0.1429 \\
+    0.0214 & 0.4464 & 0.0214 & 0.1429 & 0.0214 & 0.3048 & 0.1429 \\
+    0.0214 & 0.0214 & 0.3048 & 0.1429 & 0.4464 & 0.0214 & 0.1429 \\
+    0.0214 & 0.0214 & 0.0214 & 0.1429 & 0.0214 & 0.3048 & 0.1429
+\end{bamtrix}
+$$
 
+If we raise this to a large power, we get the following, which contains the steady state probability vector in each column:
 
+$$\large G^{100}=\begin{bmatrix}
+    0.1163 & 0.1163 & 0.1163 & 0.1163 & 0.1163 & 0.1163 & 0.1163 \\
+    0.1686 & 0.1686 & 0.1686 & 0.1686 & 0.1686 & 0.1686 & 0.1686 \\
+    0.1913 & 0.1913 & 0.1913 & 0.1913 & 0.1913 & 0.1913 & 0.1913 \\
+    0.0988 & 0.0988 & 0.0988 & 0.0988 & 0.0988 & 0.0988 & 0.0988 \\
+    0.1641 & 0.1641 & 0.1641 & 0.1641 & 0.1641 & 0.1641 & 0.1641 \\
+    0.1686 & 0.1686 & 0.1686 & 0.1686 & 0.1686 & 0.1686 & 0.1686 \\
+    0.0924 & 0.0924 & 0.0924 & 0.0924 & 0.0924 & 0.0924 & 0.0924
+\end{bmatrix}
+$$
 
+We see that every column is the same, as expected. The steady state vector gives us our ranking. The pages, in order, are: 3, 2 and 6 (tied), 5, 1, 4, 7.
+
+>[!NOTE]
+>As mentioned, we've outlined the basic idea of PageRank. Google has added much to this since it was invented in 1996. Some of the additions include a way to weigh links differently if they get clicked more often, anti-spam efforts, and the addition of both AI outputs and advertised pages among the displayed results.
+
+# Section Outcomes
+
+I can:
+* Identify probability vectors and stochastic matrices.
+* Generate a Markov chain from a stochastic matrix.
+* Find the steady state probability vector for a stochastic matrix (either by finding eigenvectors or by raising $\large P$ to a large power).
+* Interpret steady state vectors probabilistically.
