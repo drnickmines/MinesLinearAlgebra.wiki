@@ -23,3 +23,70 @@ $$\large \begin{split}
 \end{split}
 $$
 
+>[!NOTE]
+>It is a fact that if $\large P$ is a stochastic matrix, and $\large \vec{x}$ is a probability vector, then $\large P\vec{x}$ will also be a probability vector. Essentially, the columns in the stochastic matrix redistribute the values in $\large \vec{x}$, but the total quantity in $\large \vec{x}$ remains 1.
+
+Markov chains are used to model probabilities in dynamic situation where the probability of an event depents only on the current state. Here are two small examples:
+
+### Weather Prediction
+
+We will make a simple model. If today is sunny, there's a 90% chance that tomorrow will be sunny (leaving a 10% chance that tomorrow will be rainy). If today is rainy, there's a 50% chance that tomorrow will be rainy too. We can visualize this chain with the following graph:
+
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/82bc5bc2-1492-4b50-b6fb-d97c84ff6ade" alt="Markov Weather" width="400">
+</div>
+
+Our stochastic matrix is:
+
+$$\large P = \begin{bmatrix}
+0.9 & 0.5\\
+0.1 & 0.5\\
+\end{bmatrix}
+$$
+
+Note that each column is a probability vector (it adds up to 1).
+
+### Language Model
+
+Markov himself chose 20,000 letters from a Russian novel (Alexander Pushkin's Yevgeniy Onegin). He counted how many vowels were followed by a consonant and how many consonants were followed by vowels. He arrived at the following stochastic matrix:
+
+$$\large P = \begin{bmatrix}
+0.128 & 0.663\\
+0.872 & 0.337\\
+\end{bmatrix}
+$$
+
+The first column includes the probability that a vowel is followed by another vowel (0.128) or a consonant (0.872). The second column is for consonants.
+
+# Steady State (Equilibrium)
+
+Let's use the weather example above and actually build a Markov Chain. Let's start with a 50/50 split:
+
+$$\large \vec{x}_0=\begin{bmatrix}
+0.5\\
+0.5\\
+\end{bmatrix}
+$$
+
+If we iterate, we'll get the following chain:
+
+$$\large \vec{x}_1=P\vec{x}_0=\begin{bmatrix}
+0.7\\
+0.3\\
+\end{bmatrix},\quad \vec{x}_2=P\vec{x}_1=\begin{bmatrix}
+0.78\\
+0.22\\
+\end{bmatrix}, \quad \vec{x}_3=P\vec{x}_2=\begin{bmatrix}
+0.8120\\
+0.1880\\
+\end{bmatrix},\dots \vec{x}_{100}=P\vec{x}_{99}=\begin{bmatrix}
+0.8333\\
+0.1667\\
+\end{bmatrix}, \quad \dots \vec{x}_{101}=P\vec{x}_{100}=\begin{bmatrix}
+0.8333\\
+0.1667\\
+\end{bmatrix}
+$$
+
+
