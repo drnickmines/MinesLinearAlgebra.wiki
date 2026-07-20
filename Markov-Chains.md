@@ -82,13 +82,13 @@ $$\large \begin{split}
 0.8120\\
 0.1880\\
 \end{bmatrix}\\
-\dots \vec{x}_{5}&=P\vec{x}_{4}=\begin{bmatrix}
+,\dots, \vec{x}_{5}=P\vec{x}_{4}&=\begin{bmatrix}
 0.8299\\
 0.1701\\
-\end{bmatrix}\dots \vec{x}_{8}=P\vec{x}_{7}=\begin{bmatrix}
+\end{bmatrix},\dots, \vec{x}_{8}=P\vec{x}_{7}=\begin{bmatrix}
 0.8331\\
 0.1669\\
-\end{bmatrix}\dots \vec{x}_{10}=P\vec{x}_{9}=\begin{bmatrix}
+\end{bmatrix},\dots, \vec{x}_{10}=P\vec{x}_{9}=\begin{bmatrix}
 0.8333\\
 0.1667\\
 \end{bmatrix}
@@ -101,5 +101,6 @@ $$\large \vec{x}_{100}=P\vec{x}_{99}=\begin{bmatrix}
 0.8333\\
 0.1667\\
 \end{bmatrix}
+$$
 
 
