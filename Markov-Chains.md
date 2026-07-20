@@ -49,7 +49,7 @@ Note that each column is a probability vector (it adds up to 1).
 
 ### Language Model
 
-Markov himself chose 20,000 letters from a Russian novel (Alexander Pushkin's Yevgeniy Onegin). He counted how many vowels were followed by a consonant and how many consonants were followed by vowels. He arrived at the following stochastic matrix:
+Markov himself chose 20,000 letters from a Russian novel (Alexander Pushkin's *Yevgeniy Onegin*). He counted how many vowels were followed by a consonant and how many consonants were followed by vowels. He arrived at the following stochastic matrix:
 
 $$\large P = \begin{bmatrix}
 0.128 & 0.663\\
