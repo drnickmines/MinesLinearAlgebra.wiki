@@ -72,23 +72,23 @@ $$
 If we iterate, we'll get the following chain:
 
 $$\large \begin{split}
-\vec{x}_1=P\vec{x}_0&=\begin{bmatrix}
+\vec{x}_1&=\begin{bmatrix}
 0.7\\
 0.3\\
-\end{bmatrix},\quad \vec{x}_2=P\vec{x}_1=\begin{bmatrix}
+\end{bmatrix},\quad \vec{x}_2=\begin{bmatrix}
 0.78\\
 0.22\\
-\end{bmatrix}, \quad \vec{x}_3=P\vec{x}_2=\begin{bmatrix}
+\end{bmatrix}, \quad \vec{x}_3=\begin{bmatrix}
 0.8120\\
 0.1880\\
 \end{bmatrix}\\
-,\dots, \vec{x}_{5}=P\vec{x}_{4}&=\begin{bmatrix}
+,\dots, \vec{x}_{5}&=\begin{bmatrix}
 0.8299\\
 0.1701\\
-\end{bmatrix},\dots, \vec{x}_{8}=P\vec{x}_{7}=\begin{bmatrix}
+\end{bmatrix},\dots, \vec{x}_{8}=\begin{bmatrix}
 0.8331\\
 0.1669\\
-\end{bmatrix},\dots, \vec{x}_{10}=P\vec{x}_{9}=\begin{bmatrix}
+\end{bmatrix},\dots, \vec{x}_{10}=\begin{bmatrix}
 0.8333\\
 0.1667\\
 \end{bmatrix}
