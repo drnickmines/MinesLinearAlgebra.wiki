@@ -2,7 +2,7 @@ The game of Monopoly is the worst board game ever. After you go around the board
 
 Here's another thing about Monopoly...the probabilities for any individual turn (where your little top hat will end up) depend only on your current location. It doesn't matter where I was last turn; it only matters where I am now. This is the defining characteristic of a technique in probability called *Markov Chains*.
 
-Appications of Markoc Chains go well beyond board games. This is one of the engines that allow us to search the internet! Let's look into it.
+Appications of Markov Chains go well beyond board games. This is one of the engines that allow us to search the internet! Let's look into it.
 
 # Markov Chains
 
