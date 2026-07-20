@@ -19,12 +19,15 @@ We will start with a few definitions:
 
 $$\large \begin{split}
 \vec{x}_1&=P\vec{x}_0 \\
-\vec{x}_2&=P\vec{x}_1 \\
-\vec{x}_3&=P\vec{x}_2 \\
+\vec{x}_2&=P\vec{x}_1=P^2\vec{x}_0 \\
+\vec{x}_3&=P\vec{x}_2=P^3\vec{x}_0 \\
 \vdots &\vdots \quad \vdots\\
-\vec{x}_{k+1}&=P\vec{x}_k \\
+\vec{x}_{k+1}&=P\vec{x}_k=P^k\vec{x}_0 \\
 \end{split}
 $$
+
+>[!NOTE]
+>We see that we are computing $\large P^k$ for large $\large k$. Remember, this is easiest and fastest if we have the diagonalization of $\large P$!
 
 >[!NOTE]
 >It is a fact that if $\large P$ is a stochastic matrix, and $\large \vec{x}$ is a probability vector, then $\large P\vec{x}$ will also be a probability vector. Essentially, the columns in the stochastic matrix redistribute the values in $\large \vec{x}$, but the total quantity in $\large \vec{x}$ remains 1.
@@ -121,4 +124,16 @@ $$
 >**Definition:** This process will often (*not always*!) have a limit: $\large \displaystyle \lim_{k\to\infty}\vec{x}_k=\vec{q}$. When the limit does exist, we call it a *steady state vector* or *equilibrium vector*. The equilibrium vector is characterized by the equation $\large P\vec{q}=\vec{q}$. 
 
 >[!NOTE]
->The equation for the equilibrium vector is an eigenvector equation with eigenvalue 0.
+>The equation for the equilibrium vector is an eigenvector equation with eigenvalue 1. It is a fact that any stochastic matrix has $\large \lambda=1$ as an eigenvalue.
+
+>[!NOTE]
+>What does it mean for $\large \left<.8333,.1667\right>$ to be an equilibrium vector for our weather model? It means in the long term, 83% of the days will be sunny. 
+
+Now that we know the steady state probability vector is an eigenvector with $\large \lambda=1$, we can find it directly. Here's how we do that for the weather model example:
+
+VIDEO
+
+>[!WARNING]
+>In the video, we are reminded that our process of finding an eigenvector doesn't naturally generate probability vectors. We normalize the vector to make sure the terms add up to 1.
+
+
