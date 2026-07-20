@@ -76,11 +76,11 @@ If we iterate, we'll get the following chain:
 
 $$\large \begin{split}
 \vec{x}_1&=\begin{bmatrix}
-0.7\\
-0.3\\
+0.7000\\
+0.3000\\
 \end{bmatrix},\quad \vec{x}_2=\begin{bmatrix}
-0.78\\
-0.22\\
+0.7800\\
+0.2200\\
 \end{bmatrix}, \quad \vec{x}_3=\begin{bmatrix}
 0.8120\\
 0.1880\\
