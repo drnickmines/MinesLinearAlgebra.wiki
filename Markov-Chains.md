@@ -26,7 +26,7 @@ $$
 >[!NOTE]
 >It is a fact that if $\large P$ is a stochastic matrix, and $\large \vec{x}$ is a probability vector, then $\large P\vec{x}$ will also be a probability vector. Essentially, the columns in the stochastic matrix redistribute the values in $\large \vec{x}$, but the total quantity in $\large \vec{x}$ remains 1.
 
-Markov chains are used to model probabilities in dynamic situation where the probability of an event depents only on the current state. Here are two small examples:
+Markov chains are used to model probabilities in dynamic situations where the probability of an event depents only on the current state. Here are two small examples:
 
 ### Weather Prediction
 
