@@ -103,4 +103,7 @@ $$\large \vec{x}_{100}=P\vec{x}_{99}=\begin{bmatrix}
 \end{bmatrix}
 $$
 
+>**Definition:** This process will often (*not always*!) have a limit: $\large \displaystyle \lim_{k\to\infty}\vec{x}_k=\vec{q}$. When the limit does exist, we call it a *steady state vector* or *equilibrium vector*. The equilibrium vector is characterized by the equation $\large P\vec{q}=\vec{q}$. 
 
+>[!NOTE]
+>The equation for the equilibrium vector is an eigenvector equation with eigenvalue 0.
