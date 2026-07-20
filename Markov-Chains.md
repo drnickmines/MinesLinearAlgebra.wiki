@@ -182,7 +182,7 @@ $$\large G = \begin{bmatrix}
     0.0214 & 0.4464 & 0.0214 & 0.1429 & 0.0214 & 0.3048 & 0.1429 \\
     0.0214 & 0.0214 & 0.3048 & 0.1429 & 0.4464 & 0.0214 & 0.1429 \\
     0.0214 & 0.0214 & 0.0214 & 0.1429 & 0.0214 & 0.3048 & 0.1429
-\end{bamtrix}
+\end{bmatrix}
 $$
 
 If we raise this to a large power, we get the following, which contains the steady state probability vector in each column:
