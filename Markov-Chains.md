@@ -131,7 +131,14 @@ $$
 
 Now that we know the steady state probability vector is an eigenvector with $\large \lambda=1$, we can find it directly. Here's how we do that for the weather model example:
 
-VIDEO
+<div align="center">
+      <a href="https://youtu.be/VSU1zAsq6Rc">
+     <img 
+      src="https://img.youtube.com/vi/VSU1zAsq6Rc/0.jpg" 
+      alt="Markov Chain Steady State Vector" 
+      style="width:100%;">
+      </a>
+    </div>
 
 >[!WARNING]
 >In the video, we are reminded that our process of finding an eigenvector doesn't naturally generate probability vectors. We normalize the vector to make sure the terms add up to 1.
