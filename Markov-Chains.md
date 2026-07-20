@@ -144,7 +144,7 @@ Consider a small internet consisting of 7 pages as shown:
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
-<img src="https://github.com/user-attachments/assets/7a15671a-b6af-49ab-9e7e-94346495b222" alt="PageRank" width="600">
+<img src="https://github.com/user-attachments/assets/7a15671a-b6af-49ab-9e7e-94346495b222" alt="PageRank" width="200">
 </div>
 
 The 7 pages are labeled, and the arrows indicate links between pages. We see, for example, that Page 2 contains links to Page 1 and to Page 5. Page 4 is linked to only by Page 3, and it doesn't have any outgoing links. We can turn this into a stochastic matrix, where $\large P_{i,j}$ represents the fraction of Page i's outgoing links that go to Page j:
