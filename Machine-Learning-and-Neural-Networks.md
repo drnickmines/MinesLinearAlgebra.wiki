@@ -224,7 +224,7 @@ We have here a relatively brief introduction to a large subject. We've encourage
 
 For hands on experience, we will implement some aspects of this in an upcoming Lab.
 
-You now know more than the vast majority of people about machine learning. If you are interested in knowing more, we recommend CSCI470: Intro to Machine Learning (and, if you like that class, there are follow up courses in Deep Learning and Advanced Machine Learning). 
+You now know more than the vast majority of people about machine learning. If you are interested in knowing more, we recommend CSCI470: Intro to Machine Learning (and, if you like that class, there are follow up courses in Deep Learning and Advanced Machine Learning). This campus also offers various other courses in optimization, data science, statistics, and artificial intelligence. 
 
 # Section Outcomes
 
