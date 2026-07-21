@@ -54,3 +54,5 @@
 [Markov Chains](https://github.com/drnickmines/MinesLinearAlgebra/wiki/Markov-Chains)
 
 # Matrices as Data
+
+[Machine Learning and Neural Networks](https://github.com/drnickmines/MinesLinearAlgebra/wiki/Machine-Learning-and-Neural-Networks)
