@@ -95,11 +95,9 @@ Here's an idea: instead of trying to go directly from an image to a digit, let's
 
 Our intermediate layer could focus on these features. The function of the neural network could then be mapped out like this:
 
-<img src="https://github.com/user-attachments/assets/18882461-53b4-4d54-b787-44a8a8a7ab9a" alt="Digit 8" width="100">
-
 $$\large \begin{array}{lcccr}
 \text{Input} & &\text{Intermediate} & &\text{Output}\\
-\vec{v}\in\mathbb{R}^{784} & \longrightarrow & \begin{bmatrix}
+\vec{v} & \xrightarrow{A} & \begin{bmatrix}
 0.92\\
 0.04\\
 0.11\\
@@ -107,14 +105,15 @@ $$\large \begin{array}{lcccr}
 \vdots\\
 0.01\\
 \end{bmatrix}
-&\longrightarrow & \begin{bmatrix}
-0.92\\
+&\xrightarrow{B} & \begin{bmatrix}
+0.12\\
 0.04\\
-0.11\\
-0.86\\
-\vdots\\
 0.01\\
-\end{bmatrix}
+\vdots\\
+0.86\\
+0.03\\
+\end{bmatrix}\\
+\vec{v}\in\mathbb{R}^{784} & & \vec{z}\in\mathbb{R}^{128} & & \\vec{p}\in\mathbb{R}^{10}\\
 \end{array}
 $$
 
