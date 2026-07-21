@@ -33,7 +33,11 @@ We will attempt to answer these questions using a familiar example, the MNIST di
 
 Let's remember the scenario from Lab 1 in this class. We have images of handwritten digits from 0 to 9:
 
-IMAGE
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/2491e434-f6fe-4668-8cb3-f02c91193ca3" alt="Digit 9" width="400">
+</div>
+
 
 The images consists of 784 pixels, each of which is a grayscale number from 0 (black) to 1 (white). We put this information in a single $\large 784\times 1$ vector. We have a large set of these digits we can use to "train" a machine learning method, and then we hope the method will accurately identify any other handwritten digit we give it.
 
@@ -45,8 +49,15 @@ So we want to transform a vector in $\large \mathbb{R}^{784}$ to a vector in $\l
 
 Here's an idea: instead of trying to go directly from an image to a digit, let's try to identify parts or features of digits and try to recognize those. For example:
 
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/2491e434-f6fe-4668-8cb3-f02c91193ca3" alt="Digit 9" width="400">
+<img src="https://github.com/user-attachments/assets/a3c8f74c-1173-4c7c-97f7-810d201d19a5" alt="Digit Upper Loop" width="400">
+<img src="https://github.com/user-attachments/assets/b4ea0d50-aaad-4bd1-bf70-9bfe8ae88cb1" alt="Digit Line" width="400">
+</div>
 
+# Caveat on Interpretability, Intermediate Layers, and Features
 
-# Caveat on Interpretability
+Think of it more as a metaphor!
 
 
