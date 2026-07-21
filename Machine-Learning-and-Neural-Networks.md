@@ -115,6 +115,7 @@ $$\large \begin{array}{lcccr}
 \vdots\\
 0.01\\
 \end{bmatrix}
+\end{array}
 $$
 
 
