@@ -97,7 +97,17 @@ Our intermediate layer could focus on these features. The function of the neural
 
 <img src="https://github.com/user-attachments/assets/18882461-53b4-4d54-b787-44a8a8a7ab9a" alt="Digit 8" width="100">
 
-$$\large \rightarrow\begin{bmatrix}
+$$\large \begin{array}{lcccr}
+\text{Input} & &\text{Intermediate} & &\text{Output}\\
+\vec{v}\in\mathbb{R}^{784} & \longrightarrow & \begin{bmatrix}
+0.92\\
+0.04\\
+0.11\\
+0.86\\
+\vdots\\
+0.01\\
+\end{bmatrix}
+&\longrightarrow & \begin{bmatrix}
 0.92\\
 0.04\\
 0.11\\
