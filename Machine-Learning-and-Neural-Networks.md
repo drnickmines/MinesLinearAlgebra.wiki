@@ -97,20 +97,31 @@ Our intermediate layer could focus on these features. The function of the neural
 
 $$\large \begin{array}{lcccr}
 \text{Input} & &\text{Intermediate} & &\text{Output}\\
-\vec{v} & \xrightarrow{A} & \begin{bmatrix}
-0.92\\
+\begin{bmatrix}
+0.98\\
+0.98\\
+0.96\\
+0.94\\
+\vdots\\
+0.12\\
+0.07\\
+0.08\\
+0.03\\
+\vdots\\
+0.99\\
+0.97\\
+\end{bmatrix} & \xrightarrow{A} & \begin{bmatrix}
+0.92 \text{ (upper loop) }\\
 0.04\\
-0.11\\
-0.86\\
+0.86 \text{ (lower loop) }\\
 \vdots\\
 0.01\\
 \end{bmatrix}
 &\xrightarrow{B} & \begin{bmatrix}
 0.12\\
-0.04\\
 0.01\\
 \vdots\\
-0.86\\
+0.86 (\text{ digit 8 })\\
 0.03\\
 \end{bmatrix}\\
 \vec{v}\in\mathbb{R}^{784} & & \vec{z}\in\mathbb{R}^{128} & & \\vec{p}\in\mathbb{R}^{10}\\
