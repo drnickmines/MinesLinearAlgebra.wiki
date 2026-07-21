@@ -136,7 +136,7 @@ $$
 We see a transformation $\large A:\mathbb{R}^{784}\Rightarrow\mathbb{R}^{128}$ ($\large A$ is a $128\times 784$ matrix) that takes our input image and returns an intermediate vector focused on different features. Then a transformation $\large B:\mathbb{R}^{128}\Rightarrow\mathbb{R}^{10}$ ($\large B$ is a $10\times 128$ matrix) takes those features and computes an output vector containing probabilities for each digit. Our overall transformation can be represented as $\large T=BA$. 
 
 >[!NOTE]
->We will see shortly that the actual transformations are nonlinear, which means we aren't only doing linear algebra here!
+>We will see shortly that the actual transformations are nonlinear, which means there is more than just matrix multiplication at play.
 
 >[!NOTE]
 >The length of 128 nodes for the intermediate layer is an arbitrary choice, one of many choices we can make in this process.
