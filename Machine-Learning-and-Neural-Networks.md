@@ -140,9 +140,9 @@ We see a transformation $\large A:\mathbb{R}^{784}\Rightarrow\mathbb{R}^{128}$ (
 With a layer in between the input and output, we have some hope of dealing with some of the variety in handwriting. We can do even better if we add another intermediate layer! What if our structure is the following:
 
 | Input | Intermediate 1 | Intermediate 2 | Output |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | 
-| Digit | Little Features (curls, edges, corners)| Larger Features (loops, lines) | Output|
-|$\large \vec{v}\in\mathbb{R}^{784}|$\large \vec{v}_1\in\mathbb{R}^{128}|$\large \vec{z}_2\in\mathbb{R}^{128}|$\large \vec{p}\in\mathbb{R}^{10}|
+| :---: | :---: | :---: | :---: |
+| Digit | Little Features (curls, edges, corners) | Larger Features (loops, lines) | Output |
+| $\large \vec{v}\in\mathbb{R}^{784}$ | $\large \vec{v}_1\in\mathbb{R}^{128}$ | $\large \vec{z}_2\in\mathbb{R}^{128}$ | $\large \vec{p}\in\mathbb{R}^{10}$ |
 
 The idea here is to use the first layer to identify many small features and to use those small features to identify larger identifying markers. An individual number in a node in Layer 2 is a linear combination of all the numbers in Layer 1.
 
