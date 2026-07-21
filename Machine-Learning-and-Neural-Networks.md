@@ -41,7 +41,7 @@ Let's remember the scenario from Lab 1 in this class. We have images of handwrit
 
 The images consists of 784 pixels, each of which is a grayscale number from 0 (black) to 1 (white). We put this information in a single $\large 784\times 1$ vector. We have a large set of these digits we can use to "train" a machine learning method, and then we hope the method will accurately identify any other handwritten digit we give it.
 
-To say this another way, we hope to give an input a vector $\large \vec{v}\in\mathbb{R}^{784}$ and get as an output a vector $\large \vec{p}\in\mathbb{R}^{10}$ containing probabilities (10% chance this is a 4, 80% chance this is a 9, 2% chance it is a 6).
+To say this another way, we hope to give an input a vector $\large \vec{v}\in\mathbb{R}^{784}$ and get as an output a vector $\large \vec{p}\in\mathbb{R}^{10}$ containing probabilities (such as: 10% chance this is a 4, 80% chance this is a 9, 2% chance it is a 6).
 
 So we want to transform a vector in $\large \mathbb{R}^{784}$ to a vector in $\large \mathbb{R}^{10}$. This could be done with a single linear tranformation matrix with size $\large 10\times 784$. There's no way this will work! Everyone's handwriting is different, so there can't be a single linear transformation to map an image to a number.
 
@@ -92,6 +92,20 @@ Here's an idea: instead of trying to go directly from an image to a digit, let's
     </tr>
   </table>
 </div>
+
+Our intermediate layer could focus on these features. The function of the neural network could then be mapped out like this:
+
+<img src="https://github.com/user-attachments/assets/18882461-53b4-4d54-b787-44a8a8a7ab9a" alt="Digit 8" width="100">
+$$\large \rightarrow\begin{bmatrix}
+0.92\\
+0.04\\
+0.11\\
+0.86\\
+\vdots\\
+0.01\\
+\end{bmatrix}
+$$
+
 
 # Caveat on Interpretability, Intermediate Layers, and Features
 
