@@ -130,10 +130,13 @@ $$\large \begin{array}{lcccr}
 \end{array}
 $$
 
-We see a transformation $\large A:\mathbb{R}^{784}\Rightarrow\mathbb{R}^{128}$ ($\large A is a $128\times 784$ matrix) that takes our input image and returns an intermediate vector focused on different features. Then a transformation $\large B:\mathbb{R}^{128}\Rightarrow\mathbb{R}^{10}$ ($\large B is a $10\times 128$ matrix) takes those features and computes an output vector containing probabilities for each digit. Our overall transformation can be represented as $\large T=BA$. 
+We see a transformation $\large A:\mathbb{R}^{784}\Rightarrow\mathbb{R}^{128}$ ($\large A$ is a $128\times 784$ matrix) that takes our input image and returns an intermediate vector focused on different features. Then a transformation $\large B:\mathbb{R}^{128}\Rightarrow\mathbb{R}^{10}$ ($\large B$ is a $10\times 128$ matrix) takes those features and computes an output vector containing probabilities for each digit. Our overall transformation can be represented as $\large T=BA$. 
 
 >[!NOTE]
 >We will see shortly that the actual transformations are nonlinear, which means we aren't only doing linear algebra here!
+
+>[!NOTE]
+>The length of 128 nodes for the intermediate layer is an arbitrary choice, one of many choices we can make in this process.
 
 ## More Layers
 
@@ -172,7 +175,33 @@ Two things here are nonlinear:
 
 ## The Transformations
 
-We have three transformations in our neural network.
+We have three transformations in our neural network:
+
+* Layer 1: $\large \vec{z}_1=\sigma\left(W_1\vec{v}+\vec{b}_1\right)$
+* Layer 2: $\large \vec{z}_2=\sigma\left(W_2\vec{z}_1+\vec{b}_2\right)$
+* Layer 3: $\large \vec{p}=\sigma\left(W_3\vec{z}_2+\vec{b}_3\right)$
+
+Remember, the transformation $\large W\vec{v}$ is just a bunch of linear combinations of the nodes in $\large \vec{v}$, so we call the numbers in $\large W$ the *weights*. They are the coefficients in the linear combinations of the nodes. We need to actually pick a bunch of numbers for weights and our bias vectors. How many numbers do we need to pick?
+
+* In Layer 1, we have: $\large 784\times 128 (\text{ for }W_1)  +128 (\text{ for the bias })=100,480$.
+* In Layer 2, we have: $\large 128\times 128 + 128 =16,582$.
+* In Layer 3, we have: $\large 128\times 10 + 10 =1,290$.
+
+In total, there are 118,282 parameters for us to choose. (This would be considered a "small" neural network.) How do we choose all these numbers? 
+
+## Optimizing the Network
+
+Making the best choice for our 118,282 parameters in an exercise in optimization. We have a large set of already known digits we use for training our network. We want to choose the parameters so that the network correctly classifies as much of the training set as possible.
+
+There are many approaches to optimization:
+
+* We could just pick parameters and random and then test the network. Keep the best set of random parameters. This is a poor approach!
+* We could start at random and make small changes. If the small change results in a better network, we keep it. If not, we abandon it. This is known as a genetic algorithm, and it tends to slowly drift towards an optimal set of parameters.
+* What we actually do is use Calculus! Remember from Calc III that the gradient always points in the steepest uphill direction. We use this fact to always move towards a better set of parameters. The optimization technique is known as *gradient descent*, and it is the machine we use to get our network in operating order.
+
+If you are interested, check out these notes on the gradient descent optimization algorithm: [Calc III Gradient Descent Notes](https://github.com/drnickmines/MinesCalc3/wiki/19.-Gradient-Descent-Optimization). You will not be tested on this algorithm, but it's a cool idea that's worth checking out!
+
+
 
 # Caveat on Interpretability, Intermediate Layers, and Features
 
