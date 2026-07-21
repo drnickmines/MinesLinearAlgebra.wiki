@@ -1,4 +1,4 @@
-Today, we move into the last module of the semester: Linear Algebra and Data! Data is all around us. Those who can analyze it have a leg up in almost every field. Data science is held up by the four pillars shown in this AI generated image:
+Today, we move into the last module of the semester: Linear Algebra and Data! Data is all around us. Those who can analyze it have a leg up in almost every field. Data science is held up by the four pillars shown in this AI-generated image:
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
@@ -42,11 +42,11 @@ Let's remember the scenario from Lab 1 in this class. We have images of handwrit
 </div>
 
 
-The images consists of 784 pixels, each of which is a grayscale number from 0 (black) to 1 (white). We put this information in a single $\large 784\times 1$ vector. We have a large set of these digits we can use to "train" a machine learning method, and then we hope the method will accurately identify any other handwritten digit we give it.
+The images consist of 784 pixels, each of which is a grayscale number from 0 (black) to 1 (white). We put this information in a single $\large 784\times 1$ vector. We have a large set of these digits we can use to "train" a machine learning method, and then we hope the method will accurately identify any other handwritten digit we give it.
 
-To say this another way, we hope to give an input a vector $\large \vec{v}\in\mathbb{R}^{784}$ and get as an output a vector $\large \vec{p}\in\mathbb{R}^{10}$ containing probabilities (such as: 10% chance this is a 4, 80% chance this is a 9, 2% chance it is a 6).
+To say this another way, we hope to give a vector $\large \vec{v}\in\mathbb{R}^{784}$ as an input and get a vector $\large \vec{p}\in\mathbb{R}^{10}$ containing probabilities (such as: 10% chance this is a 4, 80% chance this is a 9, 2% chance it is a 6) as an output.
 
-So we want to transform a vector in $\large \mathbb{R}^{784}$ to a vector in $\large \mathbb{R}^{10}$. This could be done with a single linear tranformation matrix with size $\large 10\times 784$. There's no way this will work! Everyone's handwriting is different, so there can't be a single linear transformation to map an image to a number.
+So we want to transform a vector in $\large \mathbb{R}^{784}$ to a vector in $\large \mathbb{R}^{10}$. This could be done with a single linear transformation matrix with size $\large 10\times 784$. There's no way this will work! Everyone's handwriting is different, so there can't be a single linear transformation to map an image to a number.
 
 ## An Intermediate Layer
 
@@ -129,7 +129,7 @@ $$\large \begin{array}{lcccr}
 0.86 (\text{ digit 8 })\\
 0.03 (\text{ digit 9 })\\
 \end{bmatrix}\\
-\vec{v}\in\mathbb{R}^{784} & & \vec{z}\in\mathbb{R}^{128} & & \\vec{p}\in\mathbb{R}^{10}\\
+\vec{v}\in\mathbb{R}^{784} & & \vec{z}\in\mathbb{R}^{128} & & \vec{p}\in\mathbb{R}^{10}\\
 \end{array}
 $$
 
@@ -148,7 +148,7 @@ With a layer in between the input and output, we have some hope of dealing with 
 | Input | Intermediate 1 | Intermediate 2 | Output |
 | :---: | :---: | :---: | :---: |
 | Digit | Little Features (curls, edges, corners) | Larger Features (loops, lines) | Output |
-| $\large \vec{v}\in\mathbb{R}^{784}$ | $\large \vec{v}_1\in\mathbb{R}^{128}$ | $\large \vec{z}_2\in\mathbb{R}^{128}$ | $\large \vec{p}\in\mathbb{R}^{10}$ |
+| $\large \vec{v}\in\mathbb{R}^{784}$ | $\large \vec{z}_1\in\mathbb{R}^{128}$ | $\large \vec{z}_2\in\mathbb{R}^{128}$ | $\large \vec{p}\in\mathbb{R}^{10}$ |
 
 The idea here is to use the first layer to identify many small features and to use those small features to identify larger identifying markers. An individual number in a node in Layer 2 is a linear combination of all the numbers in Layer 1.
 
@@ -187,7 +187,7 @@ We have three transformations in our neural network:
 Remember, the transformation $\large W\vec{v}$ is just a bunch of linear combinations of the nodes in $\large \vec{v}$, so we call the numbers in $\large W$ the *weights*. They are the coefficients in the linear combinations of the nodes. We need to actually pick a bunch of numbers for weights and our bias vectors. How many numbers do we need to pick?
 
 * In Layer 1, we have: $\large 784\times 128 (\text{ for }W_1)  +128 (\text{ for the bias })=100,480$.
-* In Layer 2, we have: $\large 128\times 128 + 128 =16,582$.
+* In Layer 2, we have: $\large 128\times 128 + 128 =16,512$.
 * In Layer 3, we have: $\large 128\times 10 + 10 =1,290$.
 
 In total, there are 118,282 parameters for us to choose. (This would be considered a "small" neural network.) How do we choose all these numbers? 
@@ -197,11 +197,11 @@ In total, there are 118,282 parameters for us to choose. (This would be consider
 
 ## Optimizing the Network
 
-Making the best choice for our 118,282 parameters in an exercise in optimization. We have a large set of already known digits we use for training our network. We want to choose the parameters so that the network correctly classifies as much of the training set as possible.
+Making the best choice for our 118,282 parameters is an exercise in optimization. We have a large set of already known digits we use for training our network. We want to choose the parameters so that the network correctly classifies as much of the training set as possible.
 
 There are many approaches to optimization:
 
-* We could just pick parameters and random and then test the network. Keep the best set of random parameters. This is a poor approach!
+* We could just pick parameters at random and then test the network. Keep the best set of random parameters. This is a poor approach!
 * We could start at random and make small changes. If the small change results in a better network, we keep it. If not, we abandon it. This is known as a genetic algorithm, and it tends to slowly drift towards an optimal set of parameters.
 * What we actually do is use Calculus! Remember from Calc III that the gradient always points in the steepest uphill direction. We use this fact to always move towards a better set of parameters. The optimization technique is known as *gradient descent*, and it is the machine we use to get our network in operating order.
 
@@ -222,7 +222,7 @@ Why did we present the layers in terms of small/large features? Two reasons:
 
 We have here a relatively brief introduction to a large subject. We've encouraged the responsible and intelligent use of AI throughout this class in both HW and in the Labs. We feel it's important for people to know what happens under the hood with data science, artificial intelligence, machine learning, and large language models.
 
-For hands on experience, we will implement some aspects of this in an upcoming Lab.
+For hands-on experience, we will implement some aspects of this in an upcoming Lab.
 
 You now know more than the vast majority of people about machine learning. If you are interested in knowing more, we recommend CSCI470: Intro to Machine Learning (and, if you like that class, there are follow up courses in Deep Learning and Advanced Machine Learning). This campus also offers various other courses in optimization, data science, statistics, and artificial intelligence. 
 
