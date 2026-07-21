@@ -18,5 +18,15 @@ A neural network is a mathematical attempt to mimic the amazing complexity of bi
 <sup><sup>Image from: https://www.ibm.com/think/topics/neural-networks</sub></sub>
 </div>
 
+>**Definition**: the circles in this image are called *nodes* (or *neurons*), and the lines are called *edges*.
+
+This giant, messy picture is really just representing a function (or, a composition of functions). Data goes in on the left (the input layer). From there, the number in each node of the subsequent layers is just a function of all the nodes from the previous layer. The edges show how the nodes become inputs for subsequent nodes. At the end, we have an output layer consisting of nodes, each containing a number. 
+
+So, yeah, this thing is a function. Data goes in on the left, and we have a bunch of numbers coming out on the right. That's a very big overhead view, and it should raise a million questions: What data goes in? Why are there layers? What functions are used to compute values in the nodes? What do the numbers in the output layer represent? How does any of this lead to machine learning?
+
+We will attempt to answer these questions using a familiar example, the MNIST digit handwriting recognition dataset. 
+
+# Handwriting Recognition
+
 
 
