@@ -57,11 +57,25 @@ Here's an idea: instead of trying to go directly from an image to a digit, let's
   <img src="https://github.com/user-attachments/assets/b4ea0d50-aaad-4bd1-bf70-9bfe8ae88cb1" alt="Digit Line" width="100">
 </p>
 
+
+
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
 <img src="https://github.com/user-attachments/assets/2491e434-f6fe-4668-8cb3-f02c91193ca3" alt="Digit 9" width="100"> =
 <img src="https://github.com/user-attachments/assets/a3c8f74c-1173-4c7c-97f7-810d201d19a5" alt="Digit Upper Loop" width="100"> +
 <img src="https://github.com/user-attachments/assets/b4ea0d50-aaad-4bd1-bf70-9bfe8ae88cb1" alt="Digit Line" width="100">
+</div>
+
+<div style="display: flex; justify-content: center; align-items: center; gap: 20px;">
+  <img src="https://github.com/user-attachments/assets/2491e434-f6fe-4668-8cb3-f02c91193ca3" alt="Digit 9" width="100">
+  
+  <span style="font-size: 32px; font-weight: bold;">=</span>
+  
+  <img src="https://github.com/user-attachments/assets/a3c8f74c-1173-4c7c-97f7-810d201d19a5" alt="Digit Upper Loop" width="100">
+  
+  <span style="font-size: 32px; font-weight: bold;">+</span>
+  
+  <img src="https://github.com/user-attachments/assets/b4ea0d50-aaad-4bd1-bf70-9bfe8ae88cb1" alt="Digit Line" width="100">
 </div>
 
 # Caveat on Interpretability, Intermediate Layers, and Features
