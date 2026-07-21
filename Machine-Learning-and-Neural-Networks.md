@@ -177,9 +177,9 @@ Two things here are nonlinear:
 
 We have three transformations in our neural network:
 
-* Layer 1: $\large \vec{z}_1=\sigma\left(W_1\vec{v}+\vec{b}_1\right)$
-* Layer 2: $\large \vec{z}_2=\sigma\left(W_2\vec{z}_1+\vec{b}_2\right)$
-* Layer 3: $\large \vec{p}=\sigma\left(W_3\vec{z}_2+\vec{b}_3\right)$
+* Layer 1: $\large \quad\vec{z}_1=\sigma\left(W_1\vec{v}+\vec{b}_1\right)$
+* Layer 2: $\large \quad\vec{z}_2=\sigma\left(W_2\vec{z}_1+\vec{b}_2\right)$
+* Layer 3: $\large \quad\vec{p}=\sigma\left(W_3\vec{z}_2+\vec{b}_3\right)$
 
 Remember, the transformation $\large W\vec{v}$ is just a bunch of linear combinations of the nodes in $\large \vec{v}$, so we call the numbers in $\large W$ the *weights*. They are the coefficients in the linear combinations of the nodes. We need to actually pick a bunch of numbers for weights and our bias vectors. How many numbers do we need to pick?
 
