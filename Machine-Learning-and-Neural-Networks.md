@@ -87,7 +87,7 @@ Here's an idea: instead of trying to go directly from an image to a digit, let's
         <h1>+</h1>
       </td>
       <td>
-        <img src="https://github.com/user-attachments/assets/f1a59899-c7ad-4862-bec0-21ec8efe3594" alt="Lower Loop" width="100">
+        <img src="https://github.com/user-attachments/assets/3b4c7d06-4361-4cc2-9c97-5ad8fcf8ec49" alt="Lower Loop" width="100">
       </td>
     </tr>
   </table>
