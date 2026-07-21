@@ -96,6 +96,7 @@ Here's an idea: instead of trying to go directly from an image to a digit, let's
 Our intermediate layer could focus on these features. The function of the neural network could then be mapped out like this:
 
 <img src="https://github.com/user-attachments/assets/18882461-53b4-4d54-b787-44a8a8a7ab9a" alt="Digit 8" width="100">
+
 $$\large \rightarrow\begin{bmatrix}
 0.92\\
 0.04\\
