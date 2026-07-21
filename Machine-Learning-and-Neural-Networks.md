@@ -31,6 +31,22 @@ We will attempt to answer these questions using a familiar example, the MNIST di
 
 # Handwriting Recognition
 
+Let's remember the scenario from Lab 1 in this class. We have images of handwritten digits from 0 to 9:
 
+IMAGE
+
+The images consists of 784 pixels, each of which is a grayscale number from 0 (black) to 1 (white). We put this information in a single $\large 784\times 1$ vector. We have a large set of these digits we can use to "train" a machine learning method, and then we hope the method will accurately identify any other handwritten digit we give it.
+
+To say this another way, we hope to give an input a vector $\large \vec{v}\in\mathbb{R}^{784}$ and get as an output a vector $\large \vec{p}\in\mathbb{R}^{10}$ containing probabilities (10% chance this is a 4, 80% chance this is a 9, 2% chance it is a 6).
+
+So we want to transform a vector in $\large \mathbb{R}^{784}$ to a vector in $\large \mathbb{R}^{10}$. This could be done with a single linear tranformation matrix with size $\large 10\times 784$. There's no way this will work! Everyone's handwriting is different, so there can't be a single linear transformation to map an image to a number.
+
+## An Intermediate Layer
+
+Here's an idea: instead of trying to go directly from an image to a digit, let's try to identify parts or features of digits and try to recognize those. For example:
+
+
+
+# Caveat on Interpretability
 
 
