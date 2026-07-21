@@ -113,16 +113,18 @@ $$\large \begin{array}{lcccr}
 \end{bmatrix} & \xrightarrow{A} & \begin{bmatrix}
 0.92 \text{ (upper loop) }\\
 0.04\\
+0.08\\
 0.86 \text{ (lower loop) }\\
+0.04 \\
 \vdots\\
 0.01\\
 \end{bmatrix}
 &\xrightarrow{B} & \begin{bmatrix}
-0.12\\
-0.01\\
+0.12 (\text{ digit 0 })\\
+0.01 (\text{ digit 1 })\\
 \vdots\\
 0.86 (\text{ digit 8 })\\
-0.03\\
+0.03 (\text{ digit 9 })\\
 \end{bmatrix}\\
 \vec{v}\in\mathbb{R}^{784} & & \vec{z}\in\mathbb{R}^{128} & & \\vec{p}\in\mathbb{R}^{10}\\
 \end{array}
