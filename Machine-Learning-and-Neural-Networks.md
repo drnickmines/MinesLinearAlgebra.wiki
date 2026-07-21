@@ -47,7 +47,7 @@ So we want to transform a vector in $\large \mathbb{R}^{784}$ to a vector in $\l
 
 ## An Intermediate Layer
 
-Here's an idea: instead of trying to go directly from an image to a digit, let's try to identify parts or features of digits and try to recognize those. For example:
+Here's an idea: instead of trying to go directly from an image to a digit, let's try to identify parts or features of digits and try to recognize those. For example, here we break down a few digits into features such as "line", "upper loop", and "lower loop":
 
 <div align="center">
   <table border="0">
@@ -66,6 +66,28 @@ Here's an idea: instead of trying to go directly from an image to a digit, let's
       </td>
       <td>
         <img src="https://github.com/user-attachments/assets/b4ea0d50-aaad-4bd1-bf70-9bfe8ae88cb1" alt="Digit Line" width="100">
+      </td>
+    </tr>
+  </table>
+</div>
+
+<div align="center">
+  <table border="0">
+    <tr align="center">
+      <td>
+        <img src="https://github.com/user-attachments/assets/18882461-53b4-4d54-b787-44a8a8a7ab9a" alt="Digit 8" width="100">
+      </td>
+      <td valign="middle">
+        <h1>=</h1>
+      </td>
+      <td>
+        <img src="https://github.com/user-attachments/assets/a3c8f74c-1173-4c7c-97f7-810d201d19a5" alt="Digit Upper Loop" width="100">
+      </td>
+      <td valign="middle">
+        <h1>+</h1>
+      </td>
+      <td>
+        <img src="https://github.com/user-attachments/assets/f1a59899-c7ad-4862-bec0-21ec8efe3594" alt="Lower Loop" width="100">
       </td>
     </tr>
   </table>
