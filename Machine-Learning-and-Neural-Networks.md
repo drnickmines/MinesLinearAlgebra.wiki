@@ -130,6 +130,31 @@ $$\large \begin{array}{lcccr}
 \end{array}
 $$
 
+We see a transformation $\large A:\mathbb{R}^{784}\Rightarrow\mathbb{R}^{128}$ ($\large A is a $128\times 784$ matrix) that takes our input image and returns an intermediate vector focused on different features. Then a transformation $\large B:\mathbb{R}^{128}\Rightarrow\mathbb{R}^{10}$ ($\large B is a $10\times 128$ matrix) takes those features and computes an output vector containing probabilities for each digit. Our overall transformation can be represented as $\large T=BA$. 
+
+>[!NOTE]
+>We will see shortly that the actual transformations are nonlinear, which means we aren't only doing linear algebra here!
+
+# More Layers
+
+With a layer in between the input and output, we have some hope of dealing with some of the variety in handwriting. We can do even better if we add another intermediate layer! What if our structure is the following:
+
+| Input | Intermediate 1 | Intermediate 2 | Output |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | 
+| Digit | Little Features (curls, edges, corners)| Larger Features (loops, lines) | Output|
+|$\large \vec{v}\in\mathbb{R}^{784}|$\large \vec{v}_1\in\mathbb{R}^{128}|$\large \vec{z}_2\in\mathbb{R}^{128}|$\large \vec{p}\in\mathbb{R}^{10}|
+
+The idea here is to use the first layer to identify many small features and to use those small features to identify larger identifying markers. An individual number in a node in Layer 2 is a linear combination of all the numbers in Layer 1.
+
+## The Neural Network
+
+We put 
+
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/2617bc7e-45d4-4895-b8b1-6cbcae97e0fd" alt="Our Network" width="400">
+</div>
+
 
 # Caveat on Interpretability, Intermediate Layers, and Features
 
