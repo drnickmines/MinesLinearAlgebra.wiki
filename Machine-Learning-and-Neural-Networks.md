@@ -49,26 +49,26 @@ So we want to transform a vector in $\large \mathbb{R}^{784}$ to a vector in $\l
 
 Here's an idea: instead of trying to go directly from an image to a digit, let's try to identify parts or features of digits and try to recognize those. For example:
 
-<p align="center"
-<table border="0">
-  <tr align="center">
-    <td>
-      <img src="https://github.com/user-attachments/assets/2491e434-f6fe-4668-8cb3-f02c91193ca3" alt="Digit 9" width="100">
-    </td>
-    <td valign="middle">
-      <h1>=</h1>
-    </td>
-    <td>
-      <img src="https://github.com/user-attachments/assets/a3c8f74c-1173-4c7c-97f7-810d201d19a5" alt="Digit Upper Loop" width="100">
-    </td>
-    <td valign="middle">
-      <h1>+</h1>
-    </td>
-    <td>
-      <img src="https://github.com/user-attachments/assets/b4ea0d50-aaad-4bd1-bf70-9bfe8ae88cb1" alt="Digit Line" width="100">
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <table border="0">
+    <tr align="center">
+      <td>
+        <img src="https://github.com/user-attachments/assets/2491e434-f6fe-4668-8cb3-f02c91193ca3" alt="Digit 9" width="100">
+      </td>
+      <td valign="middle">
+        <h1>=</h1>
+      </td>
+      <td>
+        <img src="https://github.com/user-attachments/assets/a3c8f74c-1173-4c7c-97f7-810d201d19a5" alt="Digit Upper Loop" width="100">
+      </td>
+      <td valign="middle">
+        <h1>+</h1>
+      </td>
+      <td>
+        <img src="https://github.com/user-attachments/assets/b4ea0d50-aaad-4bd1-bf70-9bfe8ae88cb1" alt="Digit Line" width="100">
+      </td>
+    </tr>
+  </table>
 </div>
 
 # Caveat on Interpretability, Intermediate Layers, and Features
