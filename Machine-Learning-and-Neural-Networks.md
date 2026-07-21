@@ -192,6 +192,9 @@ Remember, the transformation $\large W\vec{v}$ is just a bunch of linear combina
 
 In total, there are 118,282 parameters for us to choose. (This would be considered a "small" neural network.) How do we choose all these numbers? 
 
+>[!NOTE]
+>A network with fewer than 50 million parameters is considered to be in the small to medium range. Up to a billion parameters is considered large, and a network with over a billion parameters is massive. The LLMs we use to help us code involve massive neural networks. The linear algebra (matrix multiplication) and the nonlinear aspects (optimization) in these massive networks require a huge amount of computing, which is why data centers are popping up all over the world.
+
 ## Optimizing the Network
 
 Making the best choice for our 118,282 parameters in an exercise in optimization. We have a large set of already known digits we use for training our network. We want to choose the parameters so that the network correctly classifies as much of the training set as possible.
@@ -204,10 +207,28 @@ There are many approaches to optimization:
 
 If you are interested, check out these notes on the gradient descent optimization algorithm: [Calc III Gradient Descent Notes](https://github.com/drnickmines/MinesCalc3/wiki/19.-Gradient-Descent-Optimization). You will not be tested on this algorithm, but it's a cool idea that's worth checking out!
 
-
-
 # Caveat on Interpretability, Intermediate Layers, and Features
 
-Think of it more as a metaphor!
+We presented a neural network with two intermediate layers, and we gave the layers an interpretation in terms of the problem (Layer 1 for small features, and Layer 2 for larger features). Think of this as more of a metaphor than a concrete description! In reality, we have over 100,000 parameters, and we optimize to make the best network possible. 
 
+We are throwing a huge number of degrees of freedom at a large pile of data, and we are letting the mathematics work out the best possible structure for the intermediate layers. These layers may end up with some recognizable structure, but they usually don't! 
 
+Why did we present the layers in terms of small/large features? Two reasons:
+
+1. It's cope. As mathematicians, we are uncomfortable with things that are not fully explainable. Neural networks are big and messy, and we can't always explain why parameters and layers end up with the structure they have. There is a field of AI known as "interpretable AI" that focuses on making machine learning tractable, and we have experts in that field right here at Mines in Applied Mathematics and Statistics. 
+2. It's still a good metaphor. Our network layers may not correspond perfectly to the upper loop of an 8 or the lower corner of a 2, but this is a good way to think about the layers. Layer 1 combines all the input data in ways that end up being the most useful or successful. Layer 2 combines all the Layer 1 data in ways that end up being the most useful or successful.
+
+# Where to Go From Here
+
+We have here a relatively brief introduction to a large subject. We've encouraged the responsible and intelligent use of AI throughout this class in both HW and in the Labs. We feel it's important for people to know what happens under the hood with data science, artificial intelligence, machine learning, and large language models.
+
+For hands on experience, we will implement some aspects of this in an upcoming Lab.
+
+You now know more than the vast majority of people about machine learning. If you are interested in knowing more, we recommend CSCI470: Intro to Machine Learning (and, if you like that class, there are follow up courses in Deep Learning and Advanced Machine Learning). 
+
+# Section Outcomes
+
+I can:
+* Recall definitions of nodes and edges in a neural network. 
+* Determine the nature of the linear transformations involved from an image of a neural network.
+* Count the number of parameters involved in a neural network.
