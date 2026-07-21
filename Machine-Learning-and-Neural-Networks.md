@@ -11,5 +11,12 @@ Machine learning is the subfield of data science concerned with the creation of 
 
 A neural network is a mathematical attempt to mimic the amazing complexity of biological systems of neurons. Nothing we can create mathematically compares in complexity and scale to the human brain, but our artificial networks are still very complex! Here's a representation of a neural network:
 
+<p align="center"
+<div style="display: flex; justify-content: center; gap: 20px;">
+<img src="https://github.com/user-attachments/assets/25fba514-8aa8-4660-b07f-fe2d061e5a0b" alt="IBM neural net" width="450">
+
+<sup><sup>Image from: https://www.ibm.com/think/topics/neural-networks</sub></sub>
+</div>
+
 
 
