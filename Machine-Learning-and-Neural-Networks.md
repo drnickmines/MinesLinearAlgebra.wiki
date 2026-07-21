@@ -188,7 +188,7 @@ Remember, the transformation $\large W_1\vec{v}$ is just a bunch of sums like th
 
 $$\large W_{1,1}v_1+W_{1,2}v_2+\dots+W_{1,784}v_{784}$$
 
-We call the numbers $\large W_{i,j}$ the *weights*. They are the coefficients in the linear combinations of the nodes. We need to actually pick a bunch of numbers for weights and our bias vectors. How many numbers do we need to pick?
+We call the numbers $\large W_{i,j}$ the *weights*. They are the coefficients on the nodes. We need to actually pick a bunch of numbers for weights and our bias vectors. How many numbers do we need to pick?
 
 * In Layer 1, we have: $\large 784\times 128 (\text{ for }W_1)  +128 (\text{ for the bias })=100,480$.
 * In Layer 2, we have: $\large 128\times 128 + 128 =16,512$.
