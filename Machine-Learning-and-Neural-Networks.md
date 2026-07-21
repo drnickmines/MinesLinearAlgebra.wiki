@@ -25,6 +25,9 @@ This giant, messy picture is really just representing a function (or, a composit
 So, yeah, this thing is a function. Data goes in on the left, and we have a bunch of numbers coming out on the right. 
 
 >[!NOTE]
+>Some of the "data in/data out" process in Neural Networks is *nonlinear*, which feels a bit out of place for a class in linear algebra. We like the application for many reasons, including the fact that it shows how linear and nonlinear phenomena may interact. This is the only nonlinear mathematics we'll see in this class!
+
+>[!NOTE]
 >The description of a neural network as a function is correct but vague. It should raise many questions: What data goes in? Why are there layers? What functions are used to compute values in the nodes? What do the numbers in the output layer represent? How does any of this lead to machine learning?
 
 We will attempt to answer these questions using a familiar example, the MNIST digit handwriting recognition dataset. 
