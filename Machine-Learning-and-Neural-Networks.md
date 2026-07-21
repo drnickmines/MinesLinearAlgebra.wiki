@@ -135,7 +135,7 @@ We see a transformation $\large A:\mathbb{R}^{784}\Rightarrow\mathbb{R}^{128}$ (
 >[!NOTE]
 >We will see shortly that the actual transformations are nonlinear, which means we aren't only doing linear algebra here!
 
-# More Layers
+## More Layers
 
 With a layer in between the input and output, we have some hope of dealing with some of the variety in handwriting. We can do even better if we add another intermediate layer! What if our structure is the following:
 
@@ -148,12 +148,19 @@ The idea here is to use the first layer to identify many small features and to u
 
 ## The Neural Network
 
-We put 
+We put this together and have our neural network. 
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
 <img src="https://github.com/user-attachments/assets/2617bc7e-45d4-4895-b8b1-6cbcae97e0fd" alt="Our Network" width="400">
 </div>
+
+We now have a structure for our neural network: $\large W_1$ is a $\large 128\times 784$ matrix, $\large W_2$ is a $\large 128 \times 128$ matrix, and $\large W_3$ is a $\large 10\times 128$ matrix. Overall, the network is a transformation $\large W=W_3W_2W_1$. 
+
+You probably have noticed that we haven't given any information about how we actually make these matrices...it's time to talk about what these look like.
+
+## The Transformations
+
 
 
 # Caveat on Interpretability, Intermediate Layers, and Features
