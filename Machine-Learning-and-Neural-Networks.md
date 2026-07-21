@@ -152,16 +152,27 @@ We put this together and have our neural network.
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
-<img src="https://github.com/user-attachments/assets/2617bc7e-45d4-4895-b8b1-6cbcae97e0fd" alt="Our Network" width="400">
+<img src="https://github.com/user-attachments/assets/34a84280-8dd8-4232-ba20-055f641be74e" alt="Our Network" width="600">
 </div>
 
-We now have a structure for our neural network: $\large W_1$ is a $\large 128\times 784$ matrix, $\large W_2$ is a $\large 128 \times 128$ matrix, and $\large W_3$ is a $\large 10\times 128$ matrix. Overall, the network is a transformation $\large W=W_3W_2W_1$. 
+We now have a structure for our neural network: $\large W_1$ is a $\large 128\times 784$ matrix, $\large W_2$ is a $\large 128 \times 128$ matrix, and $\large W_3$ is a $\large 10\times 128$ matrix. Overall, the network is a transformation $\large W=W_3W_2W_1$. Kind of...we hinted above at the fact that the transformations are actually nonlinear. 
 
-You probably have noticed that we haven't given any information about how we actually make these matrices...it's time to talk about what these look like.
+>[!NOTE]
+>Some nonlinearity is essential in the neural network because it introduces complexity, and that gives us more power to identify complex patterns.
+
+Here's what each transformation actually looks like:
+
+$$\large \sigma\left(W\vec{v}+\vec{b}\right)$$
+
+Two things here are nonlinear:
+
+1. The function $\large \sigma$ is a nonlinear transformation of the form $\large \sigma = \frac{1}{1+e^{-x}}$. In addition to adding complexity, it also forces all node values to lie between 0 and 1, so we can interpret them as probabilities.
+
+2. The vector $\large \vec{b}$ is called the "bias". Remember, a linear transformation must have the property that $\large T\left(\vec{0}\right)=\vec{0}$. Adding the bias means we no longer satisfy that property. The bias allows for some features to be considered more (or less) than others.
 
 ## The Transformations
 
-
+We have three transformations in our neural network.
 
 # Caveat on Interpretability, Intermediate Layers, and Features
 
