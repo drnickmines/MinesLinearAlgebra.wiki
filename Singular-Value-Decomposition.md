@@ -77,6 +77,42 @@ Looking back at the proof in the video, we can see that $\large \sigma_i=\lVert 
 
 With this background, we can state today's main result:
 
->**Theorem:** If $\large A$ has $\large r$ singular values, then $\large \text{rank}(A)=r$, and $\large A = U\Sigma V^T$, where $\large U$ is an $\large m\times m$ orthogonal matrix, $\large \Sigma$ is a matrix that is mostly diagonal (padded with some rows and columns of zeros), and $\large V$ is an $\large n\times n$ orthogonal matrix.
+>**Theorem:** If $\large A$ has $\large r$ singular values, then $\large \text{rank}(A)=r$, and $\large A = U\Sigma V^T$, where $\large U$ is an $\large m\times m$ orthogonal matrix, $\large \Sigma$ is a matrix that is mostly diagonal (padded with some rows and columns of zeros), and $\large V$ is an $\large n\times n$ orthogonal matrix. This fectorization of $\large A$ is called the Singular Value Decomposition (SVD).
+
+The matrix $\large \Sigma$ in the SVD has the form:
+
+$$\large \Sigma = \begin{bmatrix}
+\sigma_1 & 0 & \dots & 0 & 0 & 0 \\
+0 & \sigma_2 & \dots & 0 & 0 & 0\\
+\vdots & \vdots & \ddots & \vdots & 0 & 0\\
+0 & 0 & \dots & \sigma_n & 0 & 0\\
+0 & 0 & \dots & 0 & 0 & 0\\
+0 & 0 & \dots & 0 & 0 & 0\\
+0 & 0 & \dots & 0 & 0 & 0\\
+\end{bmatrix}
+$$
+
+This is a diagonal matrix in the upper left (with the singular values in the diagonal) with rows and columns of zeros padded on the bottom and right. There are $\large m-r$ rows of 0's at the bottom and $\large n-r$ columns of 0's on the right.
+
+>[!NOTE]
+>$\large A = U\Sigma V^T$ in sizes is: $\large (m\times n) = (m\times m)(m\times n)(n\times n)$. All we need to remember is that $\large A$ and $\large \Sigma$ are the same size, and then we can easily get the sizes for $\large U$ and $\large V$.
+
+>**Definition:** The columns of $\large U$ are called the *left singular vectors* of $\large A$. The columns of $\large V$ are called the *right singular vectors* of $\large A$. 
+
+>[!IMPORTANT]
+>The singular values and singular vectors of $\large A$ are the rectangular analogues of eigenvalues and eigenvectors for a square matrix.
+
+This is a lot of new stuff. Let's see an example. Find the SVD of $\large A$:
+
+$$\large A = \begin{bmatrix}
+4 & 11 & 14\\
+8 & 7  & -2\\
+\end{bmatrix}
+$$
+
+The solution is in the video:
+
+VIDEO
+
 
 
