@@ -46,7 +46,7 @@ $$
 
 VIDEO
 
-This decomposition breaks up $\large A$ according to it's eigenvalues. The $\vec{u}\vec{u}^T$ matrices project any vector onto the eigendirection of the eigenvector $\large \vec{u}$. The $\large \lambda$'s are scaling factors that show how important each eigendirection is to the overall makeup of $\large A$. 
+This decomposition breaks up $\large A$ according to it's eigenvalues. The $\large\vec{u}\vec{u}^T$ matrices project any vector onto the eigendirection of the eigenvector $\large \vec{u}$. The $\large \lambda$'s are scaling factors that show how important each eigendirection is to the overall makeup of $\large A$. 
 
 >[!NOTE]
 >This decomposition is *almost* useful. If we could just do this for all matrices instead of only square, symmetric matrices, we'd make data science very happy.
