@@ -88,6 +88,9 @@ The solution is in the video:
 
 VIDEO
 
+>[!NOTE]
+>We're just going to emphasize again that, unlike eigenvalues for square matrices, any matrix of any size has singular values!
+
 ## The Singular Value Decomposition
 
 With this background, we can state today's main result:
