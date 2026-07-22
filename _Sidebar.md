@@ -56,3 +56,5 @@
 # Matrices as Data
 
 [Machine Learning and Neural Networks](https://github.com/drnickmines/MinesLinearAlgebra/wiki/Machine-Learning-and-Neural-Networks)
+
+[The Singular Value Decomposition](https://github.com/drnickmines/MinesLinearAlgebra/wiki/Singular-Value-Decomposition)
