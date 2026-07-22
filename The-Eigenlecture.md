@@ -312,7 +312,8 @@ We've been looking at small matrices, but it's often large matrices we deal with
 
 Let's throw in a new term as well:
 
-**Definition:** the word *spectral* refers to anything related to eigenstuff. A *spectral method* in differential equations is a method that relies on finding eigenstuff. The *spectrum* of $\large A$ is just the set of eigenvalues for $\large A$.
+>[!NOTE]
+>The word *spectral* refers to anything related to eigenstuff. A *spectral method* in differential equations is a method that relies on finding eigenstuff. The *spectrum* of $\large A$ is just the set of eigenvalues for $\large A$.
 
 # Repeated Eigenvalues and Eigenspaces
 
