@@ -45,9 +45,9 @@ $$\large A = \begin{bmatrix}
 $$
 
 <div align="center">
-      <a href="https://youtu.be/VWUGBt9_0t8">
+      <a href="https://youtu.be/aUUAbGbOE_8">
      <img 
-      src="https://img.youtube.com/vi/VWUGBt9_0t8/0.jpg" 
+      src="https://img.youtube.com/vi/aUUAbGbOE_8/0.jpg" 
       alt="Spectral Decomp" 
       style="width:100%;">
       </a>
