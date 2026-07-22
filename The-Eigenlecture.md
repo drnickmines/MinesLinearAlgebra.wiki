@@ -310,6 +310,10 @@ We've been looking at small matrices, but it's often large matrices we deal with
 * If an $\large n\times n$ matrix $\large A$ has $\large n$ distinct eigenvectors, then they are linearly independent (and therefore form a basis for $\large \mathbb{R}^n$).
 * For a repeated eigenvalue of multiplicity $\large k$, there may be anywhere from 1 through $\large k$ linearly independent eigenvectors. The number of linearly independent eigenvectors is the dimension of the nullspace of $\large \left(A-\lambda I\right)$ (the nullity, which is also number of free variables in the solution).
 
+Let's throw in a new term as well:
+
+**Definition:** the word *spectral* refers to anything related to eigenstuff. A *spectral method* in differential equations is a method that relies on finding eigenstuff. The *spectrum* of $\large A$ is just the set of eigenvalues for $\large A$.
+
 # Repeated Eigenvalues and Eigenspaces
 
 The last bullet point above is worth expanding a bit. The eigenvectors of $A$ are the solutions of $\large \left(A-\lambda I\right)\vec{v}=\vec{0}$. We know there will be infinitely many solutions. We've seen examples where these all lie along a single line (where is one free variable in the solution).
