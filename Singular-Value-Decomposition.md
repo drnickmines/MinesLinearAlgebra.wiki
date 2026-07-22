@@ -4,11 +4,11 @@ We have a variety of recent ideas that are limited in scope (to square and/or sy
 * Diagonalization for square matrices.
 * Orthogonal diagonalization for symmetric matrices.
 
-We can do quite a lot with these things, but but the matrices we encounter in data are typically not square (let alone symmetric). That makes diagonalization limited in scope. We will see today the antidote: an analogue of eigenvalues and diagonalization that applied to *any* matrix!
+We can do quite a lot with these things, but the matrices we encounter in data are typically not square (let alone symmetric). That makes diagonalization limited in scope. We will see today the antidote: an analogue of eigenvalues and diagonalization that applies to *any* matrix!
 
 # Spectral Decomposition of $\large A$
 
-In Lab 6, we learned about the **Spetral Theorem for Symmetrix Matrices**:
+In Lab 6, we learned about the **Spectral Theorem for Symmetrix Matrices**:
 
 If $\large A$ is symmetric, then:
 
@@ -48,19 +48,19 @@ $$
       <a href="https://youtu.be/VWUGBt9_0t8">
      <img 
       src="https://img.youtube.com/vi/VWUGBt9_0t8/0.jpg" 
-      alt="Directional Derivative" 
+      alt="Spectral Decomp" 
       style="width:100%;">
       </a>
     </div>
 
-This decomposition breaks up $\large A$ according to it's eigenvalues. The $\large\vec{u}\vec{u}^T$ matrices project any vector onto the eigendirection of the eigenvector $\large \vec{u}$. The $\large \lambda$'s are scaling factors that show how important each eigendirection is to the overall makeup of $\large A$. 
+This decomposition breaks up $\large A$ according to its eigenvalues. The $\large\vec{u}\vec{u}^T$ matrices project any vector onto the eigendirection of the eigenvector $\large \vec{u}$. The $\large \lambda$'s are scaling factors that show how important each eigendirection is to the overall makeup of $\large A$. 
 
 >[!NOTE]
 >This decomposition is *almost* useful. If we could just do this for all matrices instead of only square, symmetric matrices, we'd make data science very happy.
 
 # The SVD
 
-We have a problem: our decomposition (and eigenvalues/vectors in general) are not possible for general matrices. Data in particular rarely comes in square, symmetric matrices. What do we do? There is a matrix factorization called the *Singular Value Decomposition* (or SVD) which comes to the rescue.
+We have a problem: our decomposition (and eigenvalues/vectors in general) is not possible for general matrices. Data in particular rarely comes in square, symmetric matrices. What do we do? There is a matrix factorization called the *Singular Value Decomposition* (or SVD) which comes to the rescue.
 
 
 ## Singular Values
@@ -73,7 +73,7 @@ $$\large A^TA=PDP^T$$
 
 The columns of $\large P$ are an orthonormal basis of $\large \mathbb{R}^n$ consisting of the eigenvectors of $\large A^TA$, and $\large D$ is a diagonal matrix with the eigenvalues $\large \lambda_1, \lambda_2,\dots,\lambda_n$ of $\large A^TA$ along the diagonal. 
 
->**Fact:** The eigenvalues $\large \lambda_i$ are all positive.
+>**Fact:** The eigenvalues $\large \lambda_i$ are all nonnegative.
 
 We can prove this, and it's clever and cool, so let's prove it in the video:
 
@@ -81,7 +81,7 @@ We can prove this, and it's clever and cool, so let's prove it in the video:
       <a href="https://youtu.be/VWUGBt9_0t8">
      <img 
       src="https://img.youtube.com/vi/VWUGBt9_0t8/0.jpg" 
-      alt="Directional Derivative" 
+      alt="Proof that singular values are positive" 
       style="width:100%;">
       </a>
     </div>
@@ -90,7 +90,7 @@ We can prove this, and it's clever and cool, so let's prove it in the video:
 
 $$ \large \sigma_i=\sqrt{\lambda_i}$$
 
-Looking back at the proof in the video, we can see that $\large \sigma_i=\lVert A\vec{u}_i\rVert$. Let's see an example. Find the singular values of $\large A$:
+Let's see an example. Find the singular values of $\large A$:
 
 $$\large A = \begin{bmatrix}
 4 & 11 & 14\\
@@ -104,7 +104,7 @@ The solution is in the video:
       <a href="https://youtu.be/VWUGBt9_0t8">
      <img 
       src="https://img.youtube.com/vi/VWUGBt9_0t8/0.jpg" 
-      alt="Directional Derivative" 
+      alt="Find singular values" 
       style="width:100%;">
       </a>
     </div>
@@ -192,7 +192,7 @@ The solution is in the video:
       <a href="https://youtu.be/VWUGBt9_0t8">
      <img 
       src="https://img.youtube.com/vi/VWUGBt9_0t8/0.jpg" 
-      alt="Directional Derivative" 
+      alt="Singular Value Decomp" 
       style="width:100%;">
       </a>
     </div>
