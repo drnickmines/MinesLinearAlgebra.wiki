@@ -78,9 +78,9 @@ The columns of $\large P$ are an orthonormal basis of $\large \mathbb{R}^n$ cons
 We can prove this, and it's clever and cool, so let's prove it in the video:
 
 <div align="center">
-      <a href="https://youtu.be/VWUGBt9_0t8">
+      <a href="https://youtu.be/jRNVCQad5Fw">
      <img 
-      src="https://img.youtube.com/vi/VWUGBt9_0t8/0.jpg" 
+      src="https://img.youtube.com/vi/jRNVCQad5Fw/0.jpg" 
       alt="Proof that singular values are positive" 
       style="width:100%;">
       </a>
@@ -101,9 +101,9 @@ $$
 The solution is in the video:
 
 <div align="center">
-      <a href="https://youtu.be/VWUGBt9_0t8">
+      <a href="https://youtu.be/sSEU741CxJg">
      <img 
-      src="https://img.youtube.com/vi/VWUGBt9_0t8/0.jpg" 
+      src="https://img.youtube.com/vi/sSEU741CxJg/0.jpg" 
       alt="Find singular values" 
       style="width:100%;">
       </a>
@@ -189,9 +189,9 @@ $$
 The solution is in the video:
 
 <div align="center">
-      <a href="https://youtu.be/VWUGBt9_0t8">
+      <a href="https://youtu.be/gdvfiGlFnNw">
      <img 
-      src="https://img.youtube.com/vi/VWUGBt9_0t8/0.jpg" 
+      src="https://img.youtube.com/vi/gdvfiGlFnNw/0.jpg" 
       alt="Singular Value Decomp" 
       style="width:100%;">
       </a>
