@@ -16,7 +16,7 @@ If $\large A$ is symmetric, then:
 2. The eigenvectors for different eigenvalues are orthogonal.
 3. $\large A$ is *orthogonally diagonalizable*, meaning $\large A=PDP^T$ for an orthogonal matrix $\large P$. Remember that for an orthogonal matrix $\large P$, we have $\large PP^T=I$ and that the columns of an orthogonal matrix form an orthonormal set.
 
-The orthogonal diagonalization of $\large A$ is here, where the $\large \vec{u}$ vectors are mutually orthogonal:
+The orthogonal diagonalization of $\large A$ is here, where the $\large \vec{u}$ vectors are mutually orthonormal:
 
 $$\large A=PDP^T, \quad P = \begin{bmatrix}
 \vdots & \vdots & \dots & \vdots \\
