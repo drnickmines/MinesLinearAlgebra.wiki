@@ -16,7 +16,7 @@ If $\large A$ is symmetric, then:
 2. The eigenvectors for different eigenvalues are orthogonal.
 3. $\large A$ is *orthogonally diagonalizable*, meaning $\large A=PDP^T$ for an orthogonal matrix $\large P$.
 
-This orthogonal diagonalization of $\large A$ leads to something called the *spectral decomposition of $\large A$*:
+The orthogonal diagonalization of $\large A$ is here, where the $\large \vec{u}$ vectors are mutually orthogonal:
 
 $$\large A=PDP^T, \quad P = \begin{bmatrix}
 \vdots & \vdots & \dots & \vdots \\
@@ -29,18 +29,48 @@ $$\large A=PDP^T, \quad P = \begin{bmatrix}
 0 & 0 & \dots & \lambda_n
 \end{bmatrix}$$
 
+With this factorization, we can break up A in a way called a *spectral decomposition*:
 
-
-Like eigenstuff and diagonalization, this theorem is limited in scope (to symmetrix matrices). 
-
-We'd like to be more inclusive and get some cool stuff for the non-square, non-symmetric matrices. We
-
-This theorem allows
+$$\large A = \lambda_1\vec{u}_1\vec{u}_1^T+\lambda_2\vec{u}_2\vec{u}_2^T+\dots+\lambda_n\vec{u}_n\vec{u}_n^T$$
 
 >[!NOTE]
->This theorem is almost extremely useful! How is 
+>Since $\large {u}$ is $\large n\times 1$, the product $\vec{u}\vec{u}^T$ is an $\large n\times n$ matrix (a symmetric one, at that).
 
+Let's see an example of this. The video shows the spectral decomposition of the matrix:
 
-We've recently learned two things about *square* matrices: eigenstuff and diagonalization. These things have a variety of uses (some of which we've seen already, some of which we won't see until we take other courses), but they leave out every matrix that is not square. This makes the other matrices feel a little bit sad.
+$$\large A = \begin{bmatrix}
+7 & 2 \\
+2 & 4\\
+\end{bmatrix}
+$$
+
+This decomposition breaks up $\large A$ according to it's eigenvalues. The $\vec{u}\vec{u}^T$ matrices project any vector onto the eigendirection of the eigenvector $\large \vec{u}$. The $\large \lambda$'s are scaling factors that show how important each eigendirection is to the overall makeup of $\large A$. 
+
+>[!NOTE]
+>This decomposition is *almost* useful. If we could just do this for all matrices instead of only square, symmetric matrices, we'd make data science very happy.
+
+# The SVD
+
+We have a problem: our decomposition (and eigenvalues/vectors in general) are not possible for general matrices. Data in particular rarely comes in square, symmetric matrices. What do we do? There is a matrix factorization called the *Singular Value Decomposition* (or SVD) which comes to the rescue.
+
+Let $\large A$ be an $\large m\times n$ matrix. Since $\large A$ is not square, it has no eigenvalues or eigenvectors. Since it's not symmetric (only square matrices can be symmetric!), it has no orthogonal diagonalization. 
+
+But look at $\large A^TA$. This is an $\large n\times n$, symmetric matrix, so it *is* orthogonally diagonalizable. In other words, we can write:
+
+$$A^TA=PDP^T$$
+
+The columns of $\large P$ are an orthonormal basis of $\large \mathbb{R}^n$ consisting of the eigenvectors of $\large A^TA$, and $\large D$ is a diagonal matrix with the eigenvalues $\large \lambda_1, \lambda_2,\dots,\lambda_n$ of $\large A^TA$ along the diagonal. 
+
+>**Fact:** The eigenvalues $\large \lambda_i$ are all positive.
+
+We can prove this, and it's clever and cool, so let's prove it in the video:
+
+VIDEO
+
+>**Definition:** The *singular values* $\large \sigma_i$ of $\large A$ are the square roots of the eigenvalues of $\large A^TA$:
+
+$$ \sigma_i=\sqrt{\lambda_i}$$
+
+Looking back at the proof in the video, we can see that $\large \sigma_i=\lVertA\vec{u}_i\rVert$.
 
 
