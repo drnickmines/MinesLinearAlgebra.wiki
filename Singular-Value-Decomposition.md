@@ -14,7 +14,7 @@ If $\large A$ is symmetric, then:
 
 1. $\large A$ has only real eigenvalues.
 2. The eigenvectors for different eigenvalues are orthogonal.
-3. $\large A$ is *orthogonally diagonalizable*, meaning $\large A=PDP^T$ for an orthogonal matrix $\large P$.
+3. $\large A$ is *orthogonally diagonalizable*, meaning $\large A=PDP^T$ for an orthogonal matrix $\large P$. Remember that for an orthogonal matrix $\large P$, we have $\large PP^T=I$ and that the columns of an orthogonal matrix form an orthonormal set.
 
 The orthogonal diagonalization of $\large A$ is here, where the $\large \vec{u}$ vectors are mutually orthogonal:
 
@@ -55,6 +55,9 @@ This decomposition breaks up $\large A$ according to it's eigenvalues. The $\vec
 
 We have a problem: our decomposition (and eigenvalues/vectors in general) are not possible for general matrices. Data in particular rarely comes in square, symmetric matrices. What do we do? There is a matrix factorization called the *Singular Value Decomposition* (or SVD) which comes to the rescue.
 
+
+## Singular Values
+
 Let $\large A$ be an $\large m\times n$ matrix. Since $\large A$ is not square, it has no eigenvalues or eigenvectors. Since it's not symmetric (only square matrices can be symmetric!), it has no orthogonal diagonalization. 
 
 But look at $\large A^TA$. This is an $\large n\times n$, symmetric matrix, so it *is* orthogonally diagonalizable. In other words, we can write:
@@ -73,11 +76,23 @@ VIDEO
 
 $$ \sigma_i=\sqrt{\lambda_i}$$
 
-Looking back at the proof in the video, we can see that $\large \sigma_i=\lVert A\vec{u}_i\rVert$. 
+Looking back at the proof in the video, we can see that $\large \sigma_i=\lVert A\vec{u}_i\rVert$. Let's see an example. Find the singular values of $\large A$:
+
+$$\large A = \begin{bmatrix}
+4 & 11 & 14\\
+8 & 7  & -2\\
+\end{bmatrix}
+$$
+
+The solution is in the video:
+
+VIDEO
+
+## The Singular Value Decomposition
 
 With this background, we can state today's main result:
 
->**Theorem:** If $\large A$ has $\large r$ singular values, then $\large \text{rank}(A)=r$, and $\large A = U\Sigma V^T$, where $\large U$ is an $\large m\times m$ orthogonal matrix, $\large \Sigma$ is a matrix that is mostly diagonal (padded with some rows and columns of zeros), and $\large V$ is an $\large n\times n$ orthogonal matrix. This fectorization of $\large A$ is called the Singular Value Decomposition (SVD).
+>**Theorem:** If $\large A$ has $\large r$ singular values, then $\large \text{rank}(A)=r$, and $\large A = U\Sigma V^T$, where $\large U$ is an $\large m\times m$ orthogonal matrix, $\large \Sigma$ is a matrix that is mostly diagonal (padded with some rows and columns of zeros), and $\large V$ is an $\large n\times n$ orthogonal matrix. This factorization of $\large A$ is called the Singular Value Decomposition (SVD).
 
 The matrix $\large \Sigma$ in the SVD has the form:
 
@@ -101,6 +116,10 @@ This is a diagonal matrix in the upper left (with the singular values in the dia
 
 >[!IMPORTANT]
 >The singular values and singular vectors of $\large A$ are the rectangular analogues of eigenvalues and eigenvectors for a square matrix.
+
+## Computing the SVD
+
+We will not outline the steps for computing the SVD by hand. No one should be computing these by hand! Instead, we will use Python to compute SVDs
 
 This is a lot of new stuff. Let's see an example. Find the SVD of $\large A$:
 
