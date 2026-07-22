@@ -44,6 +44,8 @@ $$\large A = \begin{bmatrix}
 \end{bmatrix}
 $$
 
+VIDEO
+
 This decomposition breaks up $\large A$ according to it's eigenvalues. The $\vec{u}\vec{u}^T$ matrices project any vector onto the eigendirection of the eigenvector $\large \vec{u}$. The $\large \lambda$'s are scaling factors that show how important each eigendirection is to the overall makeup of $\large A$. 
 
 >[!NOTE]
@@ -57,7 +59,7 @@ Let $\large A$ be an $\large m\times n$ matrix. Since $\large A$ is not square, 
 
 But look at $\large A^TA$. This is an $\large n\times n$, symmetric matrix, so it *is* orthogonally diagonalizable. In other words, we can write:
 
-$$A^TA=PDP^T$$
+$$\large A^TA=PDP^T$$
 
 The columns of $\large P$ are an orthonormal basis of $\large \mathbb{R}^n$ consisting of the eigenvectors of $\large A^TA$, and $\large D$ is a diagonal matrix with the eigenvalues $\large \lambda_1, \lambda_2,\dots,\lambda_n$ of $\large A^TA$ along the diagonal. 
 
