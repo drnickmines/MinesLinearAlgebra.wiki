@@ -88,7 +88,7 @@ We can prove this, and it's clever and cool, so let's prove it in the video:
 
 >**Definition:** The *singular values* $\large \sigma_i$ of $\large A$ are the square roots of the eigenvalues of $\large A^TA$:
 
-$$ \sigma_i=\sqrt{\lambda_i}$$
+$$ \large \sigma_i=\sqrt{\lambda_i}$$
 
 Looking back at the proof in the video, we can see that $\large \sigma_i=\lVert A\vec{u}_i\rVert$. Let's see an example. Find the singular values of $\large A$:
 
