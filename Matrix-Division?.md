@@ -36,7 +36,7 @@ The following are true:
 * $\large \left(A^{-1}\right)^{-1}=A$
 * $\large \left(kA\right)^{-1}=\frac{1}{k}A^{-1}$
 * $\large \left(A^T\right)^{-1}=\left(A^{-1}\right)^T$
-* If $\large A$ is orthogonal, $A^{-1}=A^T$.
+* If $\large A$ is orthogonal, $\large A^{-1}=A^T$.
 
 At this point, there are three natural questions to ask:
 
