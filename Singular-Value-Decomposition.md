@@ -73,6 +73,10 @@ VIDEO
 
 $$ \sigma_i=\sqrt{\lambda_i}$$
 
-Looking back at the proof in the video, we can see that $\large \sigma_i=\lVertA\vec{u}_i\rVert$.
+Looking back at the proof in the video, we can see that $\large \sigma_i=\lVert A\vec{u}_i\rVert$. 
+
+With this background, we can state today's main result:
+
+>**Theorem:** If $\large A$ has $\large r$ singular values, then $\large \text{rank}(A)=r$, and $\large A = U\Sigma V^T$, where $\large U$ is an $\large m\times m$ orthogonal matrix, $\large \Sigma$ is a matrix that is mostly diagonal (padded with some rows and columns of zeros), and $\large V$ is an $\large n\times n$ orthogonal matrix.
 
 
