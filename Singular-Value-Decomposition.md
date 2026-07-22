@@ -85,7 +85,7 @@ $$\large \Sigma = \begin{bmatrix}
 \sigma_1 & 0 & \dots & 0 & 0 & 0 \\
 0 & \sigma_2 & \dots & 0 & 0 & 0\\
 \vdots & \vdots & \ddots & \vdots & 0 & 0\\
-0 & 0 & \dots & \sigma_n & 0 & 0\\
+0 & 0 & \dots & \sigma_r & 0 & 0\\
 0 & 0 & \dots & 0 & 0 & 0\\
 0 & 0 & \dots & 0 & 0 & 0\\
 0 & 0 & \dots & 0 & 0 & 0\\
