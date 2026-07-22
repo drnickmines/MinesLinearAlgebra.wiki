@@ -122,15 +122,25 @@ This is a diagonal matrix in the upper left (with the singular values in the dia
 
 ## Computing the SVD
 
-We will not outline the steps for computing the SVD by hand. No one should be computing these by hand! Instead, we will use Python to compute SVDs
-
-This is a lot of new stuff. Let's see an example. Find the SVD of $\large A$:
+We will not outline the steps for computing the SVD by hand. No one should be computing these by hand! Instead, we will use Python to compute SVDs. But we will show you a few examples here. For the matrix we were working with earlier, the SVD is:
 
 $$\large A = \begin{bmatrix}
 4 & 11 & 14\\
 8 & 7  & -2\\
+\end{bmatrix}=\begin{bmatrix}
+\frac{18}{\sqrt{360}} & \frac{3}{\sqrt{90}}\\
+\frac{6}{\sqrt{360}} & -\frac{9}{\sqrt{90}}\\
+\end{bmatrix}\begin{bmatrix}
+\sqrt{360} & 0 & 0\\
+0 & \sqrt{90} & 0 \\
+\end{bmatrix}\begin{bmatrix}
+\frac{1}{3} & frac{2}{3} & \frac{2}{3}\\
+-\frac{2}{3} & -frac{1}{3} & \frac{2}{3}\\
+\frac{2}{3} & -frac{2}{3} & \frac{1}{3}\\
 \end{bmatrix}
 $$
+
+
 
 The solution is in the video:
 
