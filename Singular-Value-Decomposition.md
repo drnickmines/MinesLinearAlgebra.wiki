@@ -4,7 +4,7 @@ We have a variety of recent ideas that are limited in scope (to square and/or sy
 * Diagonalization for square matrices.
 * Orthogonal diagonalization for symmetric matrices.
 
-We can do quite a lot with these things, but the matrices we encounter in data are typically not square (let alone symmetric). That makes diagonalization limited in scope. We will see today the antidote: an analogue of eigenvalues and diagonalization that applies to *any* matrix!
+We can do quite a lot with these things, but the matrices we encounter in data are typically not square (let alone symmetric). That makes diagonalization limited in scope. We will see today the antidote: an analogue of eigenvalues and diagonalization that applies to *any* matrix! 
 
 # Spectral Decomposition of $\large A$
 
@@ -139,7 +139,7 @@ This is a diagonal matrix in the upper left (with the singular values in the dia
 >**Definition:** The columns of $\large U$ are called the *left singular vectors* of $\large A$. The columns of $\large V$ are called the *right singular vectors* of $\large A$. Since $\large U$ and $\large V$ are orthogonal matrices, the left/right singular vectors form orthonormal sets.
 
 >[!IMPORTANT]
->The singular values and singular vectors of $\large A$ are the rectangular analogues of eigenvalues and eigenvectors for a square matrix.
+>The singular values and singular vectors of $\large A$ are the rectangular analogues of eigenvalues and eigenvectors for a square matrix, and the SVD is analogous to diagonalization.
 
 ## Computing the SVD
 
