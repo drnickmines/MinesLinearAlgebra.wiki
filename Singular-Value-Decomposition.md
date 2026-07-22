@@ -34,7 +34,7 @@ With this factorization, we can break up A in a way called a *spectral decomposi
 $$\large A = \lambda_1\vec{u}_1\vec{u}_1^T+\lambda_2\vec{u}_2\vec{u}_2^T+\dots+\lambda_n\vec{u}_n\vec{u}_n^T$$
 
 >[!NOTE]
->Since $\large {u}$ is $\large n\times 1$, the product $\large \vec{u}\vec{u}^T$ is an $\large n\times n$ matrix (a symmetric one, at that).
+>Since $\large \vec{u}$ is $\large n\times 1$, the product $\large \vec{u}\vec{u}^T$ is an $\large n\times n$ matrix (a symmetric one, at that).
 
 Let's see an example of this. The video shows the spectral decomposition of the matrix:
 
