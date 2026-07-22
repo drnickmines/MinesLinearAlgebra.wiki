@@ -44,7 +44,14 @@ $$\large A = \begin{bmatrix}
 \end{bmatrix}
 $$
 
-VIDEO
+<div align="center">
+      <a href="https://youtu.be/VWUGBt9_0t8">
+     <img 
+      src="https://img.youtube.com/vi/VWUGBt9_0t8/0.jpg" 
+      alt="Directional Derivative" 
+      style="width:100%;">
+      </a>
+    </div>
 
 This decomposition breaks up $\large A$ according to it's eigenvalues. The $\large\vec{u}\vec{u}^T$ matrices project any vector onto the eigendirection of the eigenvector $\large \vec{u}$. The $\large \lambda$'s are scaling factors that show how important each eigendirection is to the overall makeup of $\large A$. 
 
@@ -70,7 +77,14 @@ The columns of $\large P$ are an orthonormal basis of $\large \mathbb{R}^n$ cons
 
 We can prove this, and it's clever and cool, so let's prove it in the video:
 
-VIDEO
+<div align="center">
+      <a href="https://youtu.be/VWUGBt9_0t8">
+     <img 
+      src="https://img.youtube.com/vi/VWUGBt9_0t8/0.jpg" 
+      alt="Directional Derivative" 
+      style="width:100%;">
+      </a>
+    </div>
 
 >**Definition:** The *singular values* $\large \sigma_i$ of $\large A$ are the square roots of the eigenvalues of $\large A^TA$:
 
@@ -86,7 +100,14 @@ $$
 
 The solution is in the video:
 
-VIDEO
+<div align="center">
+      <a href="https://youtu.be/VWUGBt9_0t8">
+     <img 
+      src="https://img.youtube.com/vi/VWUGBt9_0t8/0.jpg" 
+      alt="Directional Derivative" 
+      style="width:100%;">
+      </a>
+    </div>
 
 >[!NOTE]
 >We're just going to emphasize again that, unlike eigenvalues for square matrices, any matrix of any size has singular values!
@@ -122,7 +143,9 @@ This is a diagonal matrix in the upper left (with the singular values in the dia
 
 ## Computing the SVD
 
-We will not outline the steps for computing the SVD by hand. No one should be computing these by hand! Instead, we will use Python to compute SVDs. But we will show you a few examples here. For the matrix we were working with earlier, the SVD is:
+We will not outline the steps for computing the SVD by hand. They get messy, they are hard to remember, and they often involve Gram-Schmidt orthogonalization. Furthermore, we can only do it by hand for small matrices, but the real uses of the SVD are almost always for large matrices. 
+
+No one should be computing these by hand! Instead, we will use Python to compute SVDs. But we will show a completed example here. For the matrix we were working with earlier, the SVD is:
 
 $$\large A = \begin{bmatrix}
 4 & 11 & 14\\
@@ -134,17 +157,55 @@ $$\large A = \begin{bmatrix}
 \sqrt{360} & 0 & 0\\
 0 & \sqrt{90} & 0 \\
 \end{bmatrix}\begin{bmatrix}
-\frac{1}{3} & frac{2}{3} & \frac{2}{3}\\
--\frac{2}{3} & -frac{1}{3} & \frac{2}{3}\\
-\frac{2}{3} & -frac{2}{3} & \frac{1}{3}\\
+\frac{1}{3} & \frac{2}{3} & \frac{2}{3}\\
+-\frac{2}{3} & -\frac{1}{3} & \frac{2}{3}\\
+\frac{2}{3} & -\frac{2}{3} & \frac{1}{3}\\
 \end{bmatrix}
 $$
 
+* Take a quick look at $\large U$ and $\large V$ in the example (remember, what we see above is not $\large V$, it's $\large V^T$). Verify that the columns are orthogonal to each other. Verify that they are unit vectors.
+* Take a quick look at $\large \Sigma$. We see the singular values we computed earlier. We see the extra column of 0's that is necessary to make $\large \Sigma$ the same size as $\large A$.
+* Note that $\large \text{rank}(A)=2$ since $\large A$ has two nonzero singular values.
 
+>[!NOTE]
+>We learned to find the rank of a matrix at the very beginning of class, using Gaussian elimination. Turns out, when we use the built-in rank command in Python, it uses the SVD rather than Gaussian elimination!
+
+## The Singular Value Decomposition
+
+Recall from the beginning of this lesson that we can break a symmetric matrix down into its spectral decomposition. We now have something similar for rectangular and other non-symmetric matrices. The singular value decomposition of $\large A$ is:
+
+$$\large A=\sigma_1\vec{u}_1\vec{v}_1^T+\sigma_2\vec{u}_2\vec{v}_2^T+\dots+\sigma_r\vec{u}_r\vec{v}_r^T$$
+
+In our next lesson, we will look at applications of the SVD. We will see why this factorization is so important to linear algebra and especially to data science. Most of the applications are centered on this singular value decomposition!
+
+Find the singular value decomposition for: 
+
+$$\large A = \begin{bmatrix}
+4 & 11 & 14\\
+8 & 7  & -2\\
+\end{bmatrix}
+$$
 
 The solution is in the video:
 
-VIDEO
+<div align="center">
+      <a href="https://youtu.be/VWUGBt9_0t8">
+     <img 
+      src="https://img.youtube.com/vi/VWUGBt9_0t8/0.jpg" 
+      alt="Directional Derivative" 
+      style="width:100%;">
+      </a>
+    </div>
 
+Again, today we are just introducing this big new thing. Tomorrow, we will take a look at why this is useful.
+
+# Section Outcomes
+
+I can:
+* Find the spectral decomposition of a symmetric matrix.
+* Find the singular values of any matrix by finding the eigenvalues of $\large A^TA$.
+* Find the rank of a matrix using the singular values or the SVD.
+* Find the singular values of a matrix from the SVD. 
+* Find the singular value decomposition of a matrix from the SVD.
 
 
