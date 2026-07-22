@@ -115,7 +115,7 @@ This is a diagonal matrix in the upper left (with the singular values in the dia
 >[!NOTE]
 >$\large A = U\Sigma V^T$ in sizes is: $\large (m\times n) = (m\times m)(m\times n)(n\times n)$. All we need to remember is that $\large A$ and $\large \Sigma$ are the same size, and then we can easily get the sizes for $\large U$ and $\large V$.
 
->**Definition:** The columns of $\large U$ are called the *left singular vectors* of $\large A$. The columns of $\large V$ are called the *right singular vectors* of $\large A$. 
+>**Definition:** The columns of $\large U$ are called the *left singular vectors* of $\large A$. The columns of $\large V$ are called the *right singular vectors* of $\large A$. Since $\large U$ and $\large V$ are orthogonal matrices, the left/right singular vectors form orthonormal sets.
 
 >[!IMPORTANT]
 >The singular values and singular vectors of $\large A$ are the rectangular analogues of eigenvalues and eigenvectors for a square matrix.
