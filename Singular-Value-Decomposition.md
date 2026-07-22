@@ -139,7 +139,7 @@ This is a diagonal matrix in the upper left (with the singular values in the dia
 >**Definition:** The columns of $\large U$ are called the *left singular vectors* of $\large A$. The columns of $\large V$ are called the *right singular vectors* of $\large A$. Since $\large U$ and $\large V$ are orthogonal matrices, the left/right singular vectors form orthonormal sets.
 
 >[!IMPORTANT]
->The singular values and singular vectors of $\large A$ are the rectangular analogues of eigenvalues and eigenvectors for a square matrix, and the SVD is analogous to diagonalization.
+>The singular values and singular vectors of $\large A$ are the rectangular analogues of eigenvalues and eigenvectors for a square matrix, and the SVD is analogous to orthogonal diagonalization.
 
 ## Computing the SVD
 
@@ -170,13 +170,13 @@ $$
 >[!NOTE]
 >We learned to find the rank of a matrix at the very beginning of class, using Gaussian elimination. Turns out, when we use the built-in rank command in Python, it uses the SVD rather than Gaussian elimination!
 
-## The Singular Value Decomposition
+## Another form for the Decomposition
 
 Recall from the beginning of this lesson that we can break a symmetric matrix down into its spectral decomposition. We now have something similar for rectangular and other non-symmetric matrices. The singular value decomposition of $\large A$ is:
 
-$$\large A=\sigma_1\vec{u}_1\vec{v}_1^T+\sigma_2\vec{u}_2\vec{v}_2^T+\dots+\sigma_r\vec{u}_r\vec{v}_r^T$$
+$$\large A=\sum_{k=1}^{r}\sigma_k\vec{u}_k\vec{v}_k^T=\sigma_1\vec{u}_1\vec{v}_1^T+\sigma_2\vec{u}_2\vec{v}_2^T+\dots+\sigma_r\vec{u}_r\vec{v}_r^T$$
 
-In our next lesson, we will look at applications of the SVD. We will see why this factorization is so important to linear algebra and especially to data science. Most of the applications are centered on this singular value decomposition!
+Here we break $\large A$ down into a sum of rank 1 matrices. In our next lesson, we will look at applications of the SVD, and we will focus on this form of the SVD. 
 
 Find the singular value decomposition for: 
 
@@ -197,7 +197,7 @@ The solution is in the video:
       </a>
     </div>
 
-Again, today we are just introducing this big new thing. Tomorrow, we will take a look at why this is useful.
+Again, today we are just introducing this big new thing. Tomorrow, we will take a look at why this is so useful when dealing with data.
 
 # Section Outcomes
 
