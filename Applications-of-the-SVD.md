@@ -43,7 +43,7 @@ The following image is a matrix of size $\large 1192\times 1253$.
 <div align="center">
   <img src="https://github.com/user-attachments/assets/55756bc4-ba52-48f3-a0cf-a42fda348ba4" alt="Fab Four" width="400">
   <br>
-  <sub>Image from: <a href="https://www.holdenluntz.com/artists/harry-benson/the-beatles-pillow-fight-paris-1964/">
+  <sub>Image from: <a href="https://www.holdenluntz.com/artists/harry-benson/the-beatles-pillow-fight-paris-1964/">Holden Luntz Gallery (Harry Benson, 1964)</a></sub>
 </div>
 
 The maximum rank of such a matrix is 1192 (why is that?). The rank of this particular matrix is indeed 1192 (this makes sense, it's unlikely that any of the columns in an image are linearly dependent). 
@@ -66,7 +66,7 @@ It works pretty well! This will work best on images where the $\large \sigma_i$ 
   <br>
 </div>
 
-We see a sharp drop, giving us confidence that a low rank approximation will capture the image well. 
+We see a sharp drop until around rank 150, giving us confidence that a rank 200 approximation will capture the image well. And we see that it does!
 
 >[!NOTE]
 >There are better image compression algorithms than the SVD! We use it here because it illustrates well the idea of a low rank approximation to a matrix.
