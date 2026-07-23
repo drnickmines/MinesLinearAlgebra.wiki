@@ -9,9 +9,9 @@ $$
 The pieces and facts of the SVD we discussed in the previous lesson are summarized here:
 
 * $\large \sigma_i$ are the singular values of $\large A$; $\large \sigma_i=\sqrt{\lambda_i}$ where $\large \lambda_i$ are the eigenvalues of $\large A^TA$. These are all nonnegative. We rank them from largest $\large \sigma_1$ to smallest $\large \sigma_r$.
-* $\large r$ is the number of nonnegative singular values. It is also the rank of A, the number of linearly independent rows or columns of $\large A$, a measure of how much information in $\large A$ is not redundant.
+* $\large r$ is the number of positive singular values. It is also the rank of A, the number of linearly independent rows or columns of $\large A$, a measure of how much information in $\large A$ is not redundant.
 * $\large U$ and $\large V$ are orthogonal matrices (the columns form an orthonormal set of vectors, $\large U^TU=I$).
-* $\large \Sigma$ is a matrix with the singular values along the diagonal. It has $\large m-r$ rows of zeros at the bottom and $\large n-r$ columnns of zeros on the right.
+* $\large \Sigma$ is a matrix with the singular values along the diagonal. It has $\large m-r$ rows of zeros at the bottom and $\large n-r$ columns of zeros on the right.
 * $\large \vec{u}_i\vec{v}_i^T$ is an $\large m\times n$ matrix with rank 1.
 * $\large A$ and $\large \Sigma$ are both $\large m\times n$. 
 * The $\large \sigma_i$ are the rectangular analogue of eigenvalues. The SVD is more general version of the orthogonal diagonalization we can do for a symmetric matrix.
@@ -29,7 +29,7 @@ On the left, we have a rank $\large r$ matrix $\large A$. On the right, we have 
 
 Here's the fact that will make the SVD useful for us:
 
->**Theorem:** The best rank $\large k$ approximation to $\large A$ is $\large \displaystyle \sum_{i=0}^k \sigma_i\vec{u}_i\vec{v}_i^T$. 
+>**Theorem:** The best rank $\large k$ approximation to $\large A$ is $\large \displaystyle \sum_{i=1}^k \sigma_i\vec{u}_i\vec{v}_i^T$. 
 
 * $\large \sigma_1\vec{u}_1\vec{v}_1^T$ is the best possible rank 1 approximation to $\large A$.
 * $\large \sigma_1\vec{u}_1\vec{v}_1^T+\sigma_2\vec{u}_2\vec{v}_2^T$ is the best possible rank 2 approximation to $\large A$.
@@ -98,7 +98,7 @@ In other words, a low rank approximation of our data should capture most of the 
 
 # PCA
 
-A natural follow up to the SVD is a technique known as Principle Component Analysis (PCA). The PCA is often the first step in data analysis. It uses the ideas of the SVD to identify the directions in the data that are responsible for the most variation in the data. This allows us to identify and keep the most important features in a dataset. It's another form of dimension reduction. We do not have more room in MATH332 to include PCA! It's the next thing we'd include if we had more time. We wanted to point it out, though, for any who would like to investigate on their own. 
+A natural follow up to the SVD is a technique known as Principal Component Analysis (PCA). PCA is often the first step in data analysis. It uses the ideas of the SVD to identify the directions in the data that are responsible for the most variation in the data. This allows us to identify combinations of features that describe the data well (it's another form of dimension reduction). We do not have more room in MATH332 to include PCA! It's the next thing we'd include if we had more time. We wanted to highlight it, though, for any who would like to investigate on their own. 
 
 
 # Outcomes
