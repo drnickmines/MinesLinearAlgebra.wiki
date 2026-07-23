@@ -98,4 +98,13 @@ In other words, a low rank approximation of our data should capture most of the 
 
 # PCA
 
+A natural follow up to the SVD is a technique known as Principle Component Analysis (PCA). The PCA is often the first step in data analysis. It uses the ideas of the SVD to identify the directions in the data that are responsible for the most variation in the data. This allows us to identify and keep the most important features in a dataset. It's another form of dimension reduction. We do not have more room in MATH332 to include PCA! It's the next thing we'd include if we had more time. We wanted to point it out, though, for any who would like to investigate on their own. 
 
+
+# Outcomes
+
+I can:
+
+* Use the SVD to generate a low rank approximation to $\large A$.
+* Interpret a low rank approximation.
+* Use a plot of singular values to anticipate the necessary rank in a low rank approximation.
