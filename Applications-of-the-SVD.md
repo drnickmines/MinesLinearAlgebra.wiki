@@ -22,7 +22,8 @@ $$\large A=\sigma_1\vec{u}_1\vec{v}_1^T+\sigma_2\vec{u}_2\vec{v}_2^T+\dots+\sigm
 
 On the left, we have a rank $\large r$ matrix $\large A$. On the right, we have the sum of $\large r$ rank 1 matrices, arranged in an order from largest coefficient $\large \sigma_1$ to smallest coefficient $\large \sigma_r$. 
 
-From a data perspective, what does it mean for $\large A$ to have rank $\large r$? It means, in all the rows of our data, we have just $\large r$ rows of nonredundant information. The breakdown in the SVD splits those $\large r$ rows up in distinct directions and prioritizes them in importance.
+>[!NOTE]
+>From a data perspective, what does it mean for $\large A$ to have rank $\large r$? It means, in all the rows of our data, we have just $\large r$ rows of nonredundant information. The breakdown in the SVD splits those $\large r$ rows up in distinct directions and prioritizes them in importance.
 
 # The key fact for the SVD:
 
@@ -33,7 +34,45 @@ Here's the fact that will make the SVD useful for us:
 * $\large \sigma_1\vec{u}_1\vec{v}_1^T$ is the best possible rank 1 approximation to $\large A$.
 * $\large \sigma_1\vec{u}_1\vec{v}_1^T+\sigma_2\vec{u}_2\vec{v}_2^T$ is the best possible rank 2 approximation to $\large A$.
 
-This is about dimension reduction in our data. Our dataset, $\large A$, is large (has rank $\large M$), but we can approximate it well with a lower rank dataset.
+This is about dimension reduction in our data. Our dataset, $\large A$, is large, but we can approximate it well with a lower rank dataset. The SVD gives us a way to keep the most important data (or the most important directions for our data).
+
+## Example: Image Processing
+
+The following image is a matrix of size $\large 1192\times 1253$. 
+
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/55756bc4-ba52-48f3-a0cf-a42fda348ba4" alt="Fab Four" width="400">
+  <br>
+  <sub>Image from: <a href="https://www.holdenluntz.com/artists/harry-benson/the-beatles-pillow-fight-paris-1964/">
+</div>
+
+The maximum rank of such a matrix is 1192 (why is that?). The rank of this particular matrix is indeed 1192 (this makes sense, it's unlikely that any of the columns in an image are linearly dependent). 
+
+Let's approximate $\large A$ in the following way:
+
+$$\large A\approx\sigma_1\vec{u}_1\vec{v}_1^T+\sigma_2\vec{u}_2\vec{v}_2^T+\dots+\sigma_k\vec{u}_k\vec{v}_k^T$$
+
+Let's use our approximation with various values for $\large k$ and see the results:
+
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/49429990-93e7-4c14-9dea-d0d71377a6a6" alt="Fab Four" width="800">
+  <br>
+</div>
+
+It works pretty well! This will work best on images where the $\large \sigma_i$ get small quickly. Here's a plot of the singular values for our image:
+
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/ddc6ce85-fa2d-43bd-975b-55de73c53340" alt="Fab Four Plot" width="400">
+  <br>
+</div>
+
+We see a sharp drop, giving us confidence that a low rank approximation will capture the image well. 
 
 >[!NOTE]
->The idea is that we can approximate features of a large dataset well with a can use a smaller matrix capture the main features of the data 
+>There are better image compression algorithms than the SVD! We use it here because it illustrates well the idea of a low rank approximation to a matrix.
+
+## Noise Reduction
+
+# PCA
+
+
