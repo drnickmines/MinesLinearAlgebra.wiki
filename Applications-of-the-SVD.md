@@ -20,7 +20,7 @@ Let's look more closely at the following form of the SVD:
 
 $$\large A=\sigma_1\vec{u}_1\vec{v}_1^T+\sigma_2\vec{u}_2\vec{v}_2^T+\dots+\sigma_r\vec{u}_r\vec{v}_r^T $$
 
-In the equation above, we have a rank $\large r$ matrix $\large A$. On the right, we have the sum of $\large r$ rank 1 matrices, arranged in an order from largest coefficient $\large \sigma_1$ to smallest coefficient $\large \sigma_r$. 
+On the left, we have a rank $\large r$ matrix $\large A$. On the right, we have the sum of $\large r$ rank 1 matrices, arranged in an order from largest coefficient $\large \sigma_1$ to smallest coefficient $\large \sigma_r$. 
 
 From a data perspective, what does it mean for $\large A$ to have rank $\large r$? It means, in all the rows of our data, we have just $\large r$ rows of nonredundant information. The breakdown in the SVD splits those $\large r$ rows up in distinct directions and prioritizes them in importance.
 
