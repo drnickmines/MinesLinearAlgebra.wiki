@@ -73,6 +73,10 @@ We see a sharp drop until around rank 150, giving us confidence that a rank 200 
 
 ## Noise Reduction
 
+Little, random fluctuations in data are called noise. Noisy data can obscure what we actually want to evaluate. The SVD can be used for noise reduction. The idea is that noise consists of small details that will get lost if we keep only the most significant features captured by the large singular values.
+
+We will experiment with this in our SVD lab. 
+
 # PCA
 
 
