@@ -75,7 +75,26 @@ We see a sharp drop until around rank 150, giving us confidence that a rank 200 
 
 Little, random fluctuations in data are called noise. Noisy data can obscure what we actually want to evaluate. The SVD can be used for noise reduction. The idea is that noise consists of small details that will get lost if we keep only the most significant features captured by the large singular values.
 
-We will experiment with this in our SVD lab. 
+Here's a surface with some noisy data:
+
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/667af7d6-abc4-4108-b1b2-7433e20920b2" alt="Noisy Surface" width="400">
+  <br>
+</div>
+
+If we look at the singular values for the plotted data, we see that they drop sharply after just a few values:
+
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/0438000b-eccc-4261-9b38-1cf078c04b8e" alt="Sing Values Noise" width="400">
+  <br>
+</div>
+
+In other words, a low rank approximation of our data should capture most of the structure. Here's the low rank approximation if we take just 3 singular values (so, a rank 3 approximation):
+
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/9a66f16d-e5a0-4ade-928c-93207124423e" alt="Cleaned Noise" width="400">
+  <br>
+</div>
 
 # PCA
 
