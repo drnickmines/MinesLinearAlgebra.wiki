@@ -206,6 +206,6 @@ I can:
 * Find the singular values of any matrix by finding the eigenvalues of $\large A^TA$.
 * Find the rank of a matrix using the singular values or the SVD.
 * Find the singular values of a matrix from the SVD. 
-* Find the singular value decomposition of a matrix from the SVD.
+* From the SVD of $\large A$, write $\large A$ as a sum of rank 1 matrices.
 
 
