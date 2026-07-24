@@ -181,7 +181,7 @@ $$
 
 Two problems arise if we try to just use $\large P$:
 
-* The "dead end" pages (Pages 4 and 7 have no outgoing links) are a problem mathematically - these columns are not probability vectors! We replace them with even odds to all pages: a column of all $\large 1/7$. 
+* The "dead end" pages (Pages 4 and 7 have no outgoing links) are a problem mathematically - these columns are not probability vectors! We replace them with even odds to all pages: a column of all $\large 1/7$ (or $\large 1/n$ if there are $\large n$ web pages). 
 * It's possible to have little disconnected islands of pages. To fix this, Google defines the "Google Matrix" $\large G$:
 
 $$\large G = cP+(1-c)K$$
