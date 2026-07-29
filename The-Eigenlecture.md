@@ -319,7 +319,7 @@ Let's throw in a new term as well:
 
 The last bullet point above is worth expanding a bit. The eigenvectors of $A$ are the solutions of $\large \left(A-\lambda I\right)\vec{v}=\vec{0}$. We know there will be infinitely many solutions. We've seen examples where these all lie along a single line (where is one free variable in the solution).
 
-But the solution space can be larger (there can be more than one free variable in the solution). We call the solution space the \textit{eigenspace}:
+But the solution space can be larger (there can be more than one free variable in the solution). We call the solution space the *eigenspace*:
 
 >**Defnition:** The *eigenspace* for $\lambda$ is the null space of $\large \left(A-\lambda I\right)$.
 
