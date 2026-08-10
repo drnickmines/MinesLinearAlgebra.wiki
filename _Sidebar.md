@@ -9,6 +9,10 @@
 
 [Matrix Basics](https://github.com/drnickmines/MinesLinearAlgebra/wiki/Matrix-Basics)
 
+[Matrices: Functions and Geometry](https://github.com/drnickmines/MinesLinearAlgebra/wiki/Matrices:-Functions-and-Geometry)
+
+[Matrix Division?](https://github.com/drnickmines/MinesLinearAlgebra/wiki/Matrix-Division%3F)
+
 # Matrices as Systems of Linear Equations
 
 [Linear Systems and Gaussian Elimination](https://github.com/drnickmines/MinesLinearAlgebra/wiki/Linear-Systems-and-Gaussian-Elimination)
@@ -38,12 +42,6 @@
 [Least Squares Minimization](https://github.com/drnickmines/MinesLinearAlgebra/wiki/Least-Squares-Minimization)
 
 [Massey Ranking Algorithm](https://github.com/drnickmines/MinesLinearAlgebra/wiki/The-Massey-Ranking-Algorithm)
-
-# Geometry of Matrices
-
-[Matrices: Functions and Geometry](https://github.com/drnickmines/MinesLinearAlgebra/wiki/Matrices:-Functions-and-Geometry)
-
-[Matrix Division?](https://github.com/drnickmines/MinesLinearAlgebra/wiki/Matrix-Division%3F)
 
 # Eigenstuff
 
