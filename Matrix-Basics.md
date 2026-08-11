@@ -180,9 +180,9 @@ $$\large \begin{bmatrix}
 -24 \\ 
 \end{bmatrix}$$
 
-# Representing Systems as $\large A\vec{x}=\vec{b}$
+## Representing Systems of Linear Equations as $\large A\vec{x}=\vec{b}$
 
-Linear algebra provides a slick way of representing systems of linear equations. Take the system from above:
+Linear algebra provides a slick way of representing systems of linear equations. Take the following system as an example:
 
 $$\large \begin{split}
 2x_1+x_2+x_3&=-2\\
