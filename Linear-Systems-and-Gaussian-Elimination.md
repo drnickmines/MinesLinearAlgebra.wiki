@@ -16,6 +16,8 @@ a_{n1}x_1+a_{n2}x_2+\dots+a_{nm}x_m&=b_n\\
 \end{split}
 $$
 
+We've already seen that any system of linear equations can be written as $\large  A\vec{x}=\vec{b}$.
+
 # Solutions
 
 We will look at what types of solutions we can get from an linear system of equations.
