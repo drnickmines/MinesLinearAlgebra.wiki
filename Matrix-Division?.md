@@ -160,7 +160,7 @@ $$
 
   * *The third answer is:* There is another process we can use to compute $\large A^{-1}$. We will introduce this process in our next lesson!
 
-* **Why do we care about $\large A^{-1}$?** The matrix inverse is an important concept, even if we never really compute it. It carries structural ideas of solvability. We know $\large A\vec{x}=\vec{b}$ has a solution if $\large A$ has an inverse. In fact, a lot of core ideas are coming together here. Consider the fact listed above: if one row of $\large A$ is a multiple of another, then $\large \text{det}(A)=0$. This sounds exactly like linear dependence of rows! All these ideas are related.
+* **Why do we care about $\large A^{-1}$?** The matrix inverse is an important concept, even if we never really compute it. It carries structural ideas of solvability. We know $\large A\vec{x}=\vec{b}$ has a solution if $\large A$ has an inverse.
 
 ### A "Good" Square Matrix
 
