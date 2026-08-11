@@ -146,8 +146,9 @@ In this way, multiplication by $\large A^{-1}$ acts like matrix division. This t
 We now know how to tell if a square matrix $\large A$ is invertible. But we haven't answered two of the questions from earlier. Here are the answers:
 
 * **How do we compute $\large A^{-1}$?** There are three answers to this question:
-  * *The first (and best) answer is: **WE DON'T**.* We can count on one hand the number of times we've needed to explicitly compute $\large A^{-1}$ by hand. It is a very useful object from a theoretical point of view, but it's almost never important to actually compute it out completely.
-  * *The second answer is: for $\large 2\times 2$ matrices, there is a handy formula:
+
+1. The first (and best) answer is: **WE DON'T**.* We can count on one hand the number of times we've needed to explicitly compute $\large A^{-1}$ by hand. It is a very useful object from a theoretical point of view, but it's almost never important to actually compute it out completely.
+2. The second answer is: for $\large 2\times 2$ matrices, there is a handy formula:
 
 $$\large A = \begin{bmatrix}
 a & b \\
@@ -158,7 +159,7 @@ d & -b \\
 \end{bmatrix}
 $$
 
-  * *The third answer is:* There is another process we can use to compute $\large A^{-1}$. We will introduce this process in our next lesson!
+3. The third answer is:* There is another process we can use to compute $\large A^{-1}$. We will introduce this process in our next lesson!
 
 * **Why do we care about $\large A^{-1}$?** The matrix inverse is an important concept, even if we never really compute it. It carries structural ideas of solvability. We know $\large A\vec{x}=\vec{b}$ has a solution if $\large A$ has an inverse.
 
