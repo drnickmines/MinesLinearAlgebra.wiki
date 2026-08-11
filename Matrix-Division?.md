@@ -152,7 +152,7 @@ We now know how to tell if a square matrix $\large A$ is invertible. But we have
 $$\large A = \begin{bmatrix}
 a & b \\
 c & d \\
-\end{bmatrix} \quad \longrightarrow A^{-1}=\frac{1}{ad-bc}\begin{bmatrix}
+\end{bmatrix} \quad \Longrightarrow A^{-1}=\frac{1}{ad-bc}\begin{bmatrix}
 d & -b \\
 -c & a \\
 \end{bmatrix}
