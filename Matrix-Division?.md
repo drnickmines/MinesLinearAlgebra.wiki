@@ -147,7 +147,7 @@ We now know how to tell if a square matrix $\large A$ is invertible. But we have
 
 * **How do we compute $\large A^{-1}$?** There are three answers to this question:
 
-1. The first (and best) answer is: **WE DON'T**.* We can count on one hand the number of times we've needed to explicitly compute $\large A^{-1}$ by hand. It is a very useful object from a theoretical point of view, but it's almost never important to actually compute it out completely.
+1. The first (and best) answer is: **WE DON'T**. We can count on one hand the number of times we've needed to explicitly compute $\large A^{-1}$ by hand. It is a very useful object from a theoretical point of view, but it's almost never important to actually compute it out completely.
 2. The second answer is: for $\large 2\times 2$ matrices, there is a handy formula:
 
 $$\large A = \begin{bmatrix}
