@@ -90,17 +90,6 @@ $$
 
 * The <ins>diagonal</ins> of a *square* matrix is the line of elements connecting the upper left element to the bottom right element. 
 
-# Determinants
-
-Every *square* matrix is associated with a number called a <ins>determinant</ins>. For larger matrices, computing a determinant can be difficult. But we will only need to compute determinants for $\large 2\times 2$ matrices, and that computation is straightforward:
-
-$$\large \det\begin{bmatrix}
-3 & 8 \\
--1 & 6\\
-\end{bmatrix} = (3)(6)-(-1)(8)=26
-$$
-
-The determinant is the difference of the product of the diagonal elements times the off-diagonal elements of the matrix.
 
 # Matrix Multiplication
 
