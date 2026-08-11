@@ -297,5 +297,6 @@ I can:
 * Use linear algebra terminology and notation.
 * Perform basic matrix computations.
 * Multiply matrices together (or recognize when the matrix product does not exist).
+* Write a system of linear equations as $\large A\vec{x}=\vec{b}$.
 
 
