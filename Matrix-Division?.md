@@ -139,41 +139,44 @@ In this way, multiplication by $\large A^{-1}$ acts like matrix division. This t
 | No Solution if | $a=0$, divide by 0 | $\large \text{det}(A)=0$, $\large A$ is singular, $\large A^{-1}$ does not exist|
 
 >[!IMPORTANT]
->We see that an inverse can help us find solutions to $\large A\vec{x}=\vec{b}$. This is often very useful as a *theoretical tool* (to determine if a system is consistent, to prove things about systems). It is *not* the approach we take to solving systems! We will learn the actual approach in our next lesson! **Finding $\large A^{-1}$ is not how we solve a system of linear equations.**
+>We see that an inverse can help us find solutions to $\large A\vec{x}=\vec{b}$. This is often very useful as a *theoretical tool* (to determine if solution exists and to prove things about systems). It is *not* the approach we take to solving systems! We will learn the actual approach in our next lesson! **Finding $\large A^{-1}$ is not how we solve a system of linear equations.**
 
 # A Final, Important Word on $\large A^{-1}$
 
 We now know how to tell if a square matrix $\large A$ is invertible. But we haven't answered two of the questions from earlier. Here are the answers:
 
-* **How do we compute $\large A^{-1}$?** There are two answers to this question:
-  * *The first (and best) answer is: **WE DON'T**.* I can count on one hand the number of times I've needed to explicitly compute $\large A^{-1}$ by hand. It is a very useful object from a theoretical point of view, but it's almost never important to actually compute it out completely.
-  * *The second answer is:* We can compute $\large A^{-1}$ using...you guessed it...Gaussian elimination! If we augment an $\large n\times n$ identity matrix to $\large A$ (written as $\large [A \mid I]$) and put the augmented matrix into RREF, we'll find $\large A^{-1}$ on the right-hand side of the augmented matrix: $\large [I \mid A^{-1}]$. *We will not ask you to do this on exams, since there are almost no real-world situations where it is an efficient task.*
+* **How do we compute $\large A^{-1}$?** There are three answers to this question:
+  * *The first (and best) answer is: **WE DON'T**.* We can count on one hand the number of times we've needed to explicitly compute $\large A^{-1}$ by hand. It is a very useful object from a theoretical point of view, but it's almost never important to actually compute it out completely.
+  * *The second answer is: for $\large 2\times 2$ matrices, there is a handy formula:
+
+$$\large A = \begin{bmatrix}
+a & b \\
+c & d \\
+\end{bmatrix} \quad \longrightarrow A^{-1}=\frac{1}{ad-bc}\begin{bmatrix}
+d & -b \\
+-c & a \\
+\end{bmatrix}
+$$
+
+  * *The third answer is:* There is another process we can use to compute $\large A^{-1}$. We will introduce this process in our next lesson!
 
 * **Why do we care about $\large A^{-1}$?** The matrix inverse is an important concept, even if we never really compute it. It carries structural ideas of solvability. We know $\large A\vec{x}=\vec{b}$ has a solution if $\large A$ has an inverse. In fact, a lot of core ideas are coming together here. Consider the fact listed above: if one row of $\large A$ is a multiple of another, then $\large \text{det}(A)=0$. This sounds exactly like linear dependence of rows! All these ideas are related.
 
-We saw a list of these related facts before. Here it is again, now complete with the ideas of inverses and determinants:
-
 ### A "Good" Square Matrix
+
+We've now been introduced to a few equivalent facts about square matrices. These are characteristics of "good" square matrices, and we will find other equivalencies during this class. Let's write down what we know so far, and we'll expand on it as we go.
 
 The following are all equivalent facts about a *square* $\large n\times n$ matrix $\large A$. 
 
 1. $\large A$ is invertible.
 2. $\large \text{det}(A)\ne 0$.
-3. $\large A$ is row equivalent to $\large I$, the identity matrix.
-4. The columns of $\large A$ are linearly independent.
-5. $\large A\vec{x}=\vec{0}$ has only the trivial solution.
-6. $\large A\vec{x}=\vec{b}$ has a unique solution for any $\large \vec{b}$.
-7. The columns of $\large A$ form a basis for $\large \mathbb{R}^n$.
-8. $\large \text{Col}(A)=\mathbb{R}^n$.
-9. $\large \text{Null}(A)=\lbrace \vec{0}\rbrace$ (the set containing only the zero vector).
-10. $\large \text{Rank}(A) = n$.
-11. $\large \text{Nullity}(A) = 0$.
 
 # Section Outcomes
 
 I can:
 * Determine whether a square $\large A$ is invertible or singular.
 * Compute determinants of $\large 2\times 2$ or $\large 3 \times 3$ matrices.
+* Compute the inverse of a $\large 2\times 2$ matrix.
 * Use the listed properties of inverses and determinants.
 * Use the list of properties that are equivalent to $\large A$ being invertible.
 
