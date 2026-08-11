@@ -236,6 +236,8 @@ Whenever we see $\large A\vec{x}=\vec{b}$, we should recognize that we are deali
 1. It is compact, so we can still write a large system of many equations and unknowns on a single line.
 2. It will lead to a systematic approach (an algorithm) to find the solution. 
 
+>[!NOTE]
+>We will see soon how linear algebra helps us solve these systems! For now, we just want to point out that matrix multiplication allows us to write systems in this handy way.
 
 <!-- ## Multiplication as Linear Combinations (another way to see it...) -->
 
