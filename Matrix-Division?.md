@@ -113,7 +113,7 @@ The video below shows some examples of using the first few facts from this list:
       </a>
     </div>
 
-# Solutions of Linear Equations
+# Solutions of Systems of Linear Equations $\large A\vec{x}=\vec{b}$
 
 We started this lesson with questions about matrix division. What does the matrix inverse have to do with division? What is division for? It's for solving equations like this:
 
@@ -138,8 +138,8 @@ In this way, multiplication by $\large A^{-1}$ acts like matrix division. This t
 | Solution | Multiply both sides by $\large \frac{1}{a}$ | Multiply both sides by $\large A^{-1}$ | 
 | No Solution if | $a=0$, divide by 0 | $\large \text{det}(A)=0$, $\large A$ is singular, $\large A^{-1}$ does not exist|
 
->[!NOTE]
->We see that an inverse can help us find solutions to $\large \vec{x}=\vec{b}$. This is often very useful as a *theoretical tool* (to determine if a system is consistent, to prove things about systems). It is *not* the approach we take to solving systems! **Gaussian elimination is still the best way to solve a system of linear equations.**
+>[!IMPORTANT]
+>We see that an inverse can help us find solutions to $\large A\vec{x}=\vec{b}$. This is often very useful as a *theoretical tool* (to determine if a system is consistent, to prove things about systems). It is *not* the approach we take to solving systems! We will learn the actual approach in our next lesson! **Finding $\large A^{-1}$ is not how we solve a system of linear equations.**
 
 # A Final, Important Word on $\large A^{-1}$
 
