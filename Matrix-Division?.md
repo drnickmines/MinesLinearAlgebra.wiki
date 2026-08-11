@@ -159,7 +159,7 @@ d & -b \\
 \end{bmatrix}
 $$
 
-3. The third answer is:* There is another process we can use to compute $\large A^{-1}$. We will introduce this process in our next lesson!
+3. The third answer is: The same process we will learn in our next lesson for finding solutions to $\large A\vec{x}=\vec{b}$ can be modified to find $\large  A^{-1}$.
 
 * **Why do we care about $\large A^{-1}$?** The matrix inverse is an important concept, even if we never really compute it. It carries structural ideas of solvability. We know $\large A\vec{x}=\vec{b}$ has a solution if $\large A$ has an inverse.
 
