@@ -96,61 +96,6 @@ Finally, a definition:
 
 > A system is *consistent* if it has 1 or more solution and *inconsistent* if it has no solution.
 
-# Representing Systems as $\large A\vec{x}=\vec{b}$
-
-Linear algebra provides a slick way of representing systems of linear equations. Take the system from above:
-
-$$\large \begin{split}
-2x_1+x_2+x_3&=-2\\
--x_1+4x_2-3x_3&=8\\
-x_1+x_2-x_3&=1\\
-\end{split}
-$$
-
-Now, let's define three matrices/vectors as follows:
-
-$$\large A = \begin{bmatrix}
-2 & 1 & 1 \\
--1 & 4 & -3 \\
-1 & 1 & -1 \\
-\end{bmatrix}, \vec{x} = \begin{bmatrix}
-x_1\\
-x_2\\
-x_3\\
-\end{bmatrix}, \vec{b} = \begin{bmatrix}
--2\\
-8\\
-1\\
-\end{bmatrix}
-$$
-
-Then we see that the matrix-vector product equation $\large A\vec{x}=\vec{b}$ is equivalent to the system of equations we started with! This is the justification for the funny definition of matrix multiplication we promised in lecture 2. The matrix $\large A$ is called the *coefficient matrix* (since it contains the coefficients of the variables in our system), and the vector $\large \vec{b}$ is called the *right hand side vector*.
-
-**Check your understanding:** What system of equations is represented by the following matrix equation?
-
-$$\large \begin{bmatrix} 
-2 & 3 \\
--1 & 4 \\
-\end{bmatrix} \vec{x}=\begin{bmatrix}
- 3\\
-0\\
-\end{bmatrix}
-$$
-
-<details>
-  <summary>Click to see the answer</summary>
-
-<p>&nbsp;</p>
-
->The system consists of the equations $\large 2x+3y=3$ and $\large -x+4y=0$.
-
-<p>&nbsp;</p>
-</details>
-
-Whenever we see $\large A\vec{x}=\vec{b}$, we should recognize that we are dealing with a system of linear equations. This representation is great for two reasons:
-
-1. It is compact, so we can still write a large system of many equations and unknowns on a single line.
-2. It will lead to a systematic approach (an algorithm) to find the solution. 
 
 # Finding Solutions: Gaussian Elimination
 
