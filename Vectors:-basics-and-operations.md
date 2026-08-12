@@ -20,7 +20,7 @@ $$
 \end{bmatrix}
 $$
 
-In this class, we will use the latter two notations from above. 
+In this class, we may use any of the notations from above. 
 
 > **Defnition**: Vectors belong to a set called a *vector space*. The vector space for these vectors is called $\large \mathbb{R}^n$. The $\large n$ here is the dimension of the vector space, and it's just the length of the vector. 
 
