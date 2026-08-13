@@ -304,5 +304,6 @@ I can:
 * Perform basic matrix computations.
 * Multiply matrices together (or recognize when the matrix product does not exist).
 * Write a system of linear equations as $\large A\vec{x}=\vec{b}$.
+* Recognize square, symmetric, diagonal, triangular, and orthogonal matrices.
 
 
