@@ -239,6 +239,20 @@ We've now seen examples covering all the possibilities. Let's summarize what we 
 * If the system is consistent, and if the number of leading ones in the rref of $\large A$ (not the augmented part) is equal to the number of columns in $\large A$, the solution is unique. Otherwise, there are infinitely many solutions.
 * If there are infinitely many solutions, the number of free variables is the number of columns of $\large A$ minus the number of leading ones in the rref of $\large A$.
 
+# A "Good" Square Matrix
+
+With Gaussian elimination, we can now add to our list of equivalencies for square matrices: 
+
+The following are all equivalent facts about a *square* $\large n\times n$ matrix $\large A$. 
+
+1. $\large A$ is invertible.
+2. $\large \text{det}(A)\ne 0$.
+3. $\large A$ is row equivalent to $\large I$, the identity matrix.
+4. $\large A\vec{x}=\vec{0}$ has only the trivial solution.
+5. $\large A\vec{x}=\vec{b}$ has a unique solution for any $\large \vec{b}$.
+
+>**Definition:** A square matrix $\large A$ that meets the above criteria is called *nonsingular*. Otherwise, the matrix is called *singular*.
+
 # Section Outcomes
 
 I can:
