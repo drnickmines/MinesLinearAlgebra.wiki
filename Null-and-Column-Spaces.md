@@ -119,6 +119,24 @@ Is $\large \vec{b}$ in the column space of $\large A$? The video works out the s
 >[!NOTE]
 >We can define the *row space* of $\large A$ as the set of all linear combinations of the rows of $\large A$. The definition works fine, but this is a less useful space than the column space, and we won't do much with it.
 
+
+# A "Good" Square Matrix
+
+With Gaussian elimination, we can now add to our list of equivalencies for square matrices: 
+
+The following are all equivalent facts about a *square* $\large n\times n$ matrix $\large A$. 
+
+1. $\large A$ is invertible.
+2. $\large \text{det}(A)\ne 0$.
+3. $\large A$ is row equivalent to $\large I$, the identity matrix.
+4. $\large A\vec{x}=\vec{0}$ has only the trivial solution.
+5. $\large A\vec{x}=\vec{b}$ has a unique solution for any $\large \vec{b}$.
+6. $\large \text{Col}(A)=\mathbb{R}^n$.
+7. $\large \text{Null}(A)=\lbrace \vec{0}\rbrace$ (the set containing only the zero vector).
+
+>**Definition:** A square matrix $\large A$ that meets the above criteria is called *nonsingular*. Otherwise, the matrix is called *singular*.
+
+
 # Section Outcomes
 
 I can:
