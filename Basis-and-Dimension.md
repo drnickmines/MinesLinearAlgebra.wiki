@@ -227,16 +227,17 @@ We previously learned that the number of free variables is equal to the number o
 # A "Good" Square Matrix
 
 At this point, we've done all kinds of things with a matrix $\large A$ and a system $\large A\vec{x}=\vec{b}$. Many of those things have overlapped.  We can now complete our list of equivalencies: the following are all equivalent facts about a *square* $\large n\times n$ matrix $\large A$. 
-
-1. $\large A$ is row equivalent to $\large I$, the identity matrix.
-2. The columns of $\large A$ are linearly independent.
-3. $\large A\vec{x}=\vec{0}$ has only the trivial solution.
-4. $\large A\vec{x}=\vec{b}$ has a unique solution for any $\large \vec{b}$.
-5. The columns of $\large A$ form a basis for $\large \mathbb{R}^n$.
+1. $\large A$ is invertible.
+2. $\large \text{det}(A)\ne 0$.
+3. $\large A$ is row equivalent to $\large I$, the identity matrix.
+4. $\large A\vec{x}=\vec{0}$ has only the trivial solution.
+5. $\large A\vec{x}=\vec{b}$ has a unique solution for any $\large \vec{b}$.
 6. $\large \text{Col}(A)=\mathbb{R}^n$.
 7. $\large \text{Null}(A)=\lbrace \vec{0}\rbrace$ (the set containing only the zero vector).
-8. $\large \text{Rank}(A) = n$.
-9. $\large \text{Nullity}(A) = 0$.
+8. The columns or rows of $\large A$ are linearly independent.
+9. The columns of $\large A$ form a basis for $\large \mathbb{R}^n$.
+10. $\large \text{Rank}(A) = n$.
+11. $\large \text{Nullity}(A) = 0$.
 
 >**Definition:** A square matrix $\large A$ that meets the above criteria is called *nonsingular*. Otherwise, the matrix is called *singular*.
 
