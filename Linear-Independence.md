@@ -72,7 +72,7 @@ Each image shows two vectors in $\large \mathbb{R}^2$:
 
 # A "Good" Square Matrix
 
-With these subspaces, we can now add to our list of equivalencies for square matrices: 
+With linear independence, we can now add to our list of equivalencies for square matrices: 
 
 The following are all equivalent facts about a *square* $\large n\times n$ matrix $\large A$. 
 
@@ -83,7 +83,7 @@ The following are all equivalent facts about a *square* $\large n\times n$ matri
 5. $\large A\vec{x}=\vec{b}$ has a unique solution for any $\large \vec{b}$.
 6. $\large \text{Col}(A)=\mathbb{R}^n$.
 7. $\large \text{Null}(A)=\lbrace \vec{0}\rbrace$ (the set containing only the zero vector).
-2. The columns or rows of $\large A$ are linearly independent.
+8. The columns or rows of $\large A$ are linearly independent.
 
 >**Definition:** A square matrix $\large A$ that meets the above criteria is called *nonsingular*. Otherwise, the matrix is called *singular*.
 
