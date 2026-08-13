@@ -122,7 +122,7 @@ Is $\large \vec{b}$ in the column space of $\large A$? The video works out the s
 
 # A "Good" Square Matrix
 
-With Gaussian elimination, we can now add to our list of equivalencies for square matrices: 
+With these subspaces, we can now add to our list of equivalencies for square matrices: 
 
 The following are all equivalent facts about a *square* $\large n\times n$ matrix $\large A$. 
 
