@@ -70,6 +70,23 @@ Each image shows two vectors in $\large \mathbb{R}^2$:
 * In the image on the left, the two vectors are linearly dependent (one is just 2 times the other), and the span of the two vectors is just a line.
 * In the image on the right, the two vectors are linearly independent, and the span of the two vectors is all of $\large \mathbb{R}^2$, meaning we can write any vector in $\large \mathbb{R}^2$ as a linear combination of these two vectors.
 
+# A "Good" Square Matrix
+
+With these subspaces, we can now add to our list of equivalencies for square matrices: 
+
+The following are all equivalent facts about a *square* $\large n\times n$ matrix $\large A$. 
+
+1. $\large A$ is invertible.
+2. $\large \text{det}(A)\ne 0$.
+3. $\large A$ is row equivalent to $\large I$, the identity matrix.
+4. $\large A\vec{x}=\vec{0}$ has only the trivial solution.
+5. $\large A\vec{x}=\vec{b}$ has a unique solution for any $\large \vec{b}$.
+6. $\large \text{Col}(A)=\mathbb{R}^n$.
+7. $\large \text{Null}(A)=\lbrace \vec{0}\rbrace$ (the set containing only the zero vector).
+2. The columns or rows of $\large A$ are linearly independent.
+
+>**Definition:** A square matrix $\large A$ that meets the above criteria is called *nonsingular*. Otherwise, the matrix is called *singular*.
+
 # Outcomes
 
 After this this section, I can:
