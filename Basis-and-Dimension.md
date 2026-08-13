@@ -226,7 +226,7 @@ We previously learned that the number of free variables is equal to the number o
 
 # A "Good" Square Matrix
 
-At this point, we've done all kinds of things with a matrix $\large A$ and a system $\large A\vec{x}=\vec{b}$. Many of those things have overlapped, but we haven't always explicitly pointed it out. Turns out, the following are all equivalent facts about a *square* $\large n\times n$ matrix $\large A$. 
+At this point, we've done all kinds of things with a matrix $\large A$ and a system $\large A\vec{x}=\vec{b}$. Many of those things have overlapped.  We can now complete our list of equivalencies: the following are all equivalent facts about a *square* $\large n\times n$ matrix $\large A$. 
 
 1. $\large A$ is row equivalent to $\large I$, the identity matrix.
 2. The columns of $\large A$ are linearly independent.
