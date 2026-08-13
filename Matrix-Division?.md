@@ -172,6 +172,8 @@ The following are all equivalent facts about a *square* $\large n\times n$ matri
 1. $\large A$ is invertible.
 2. $\large \text{det}(A)\ne 0$.
 
+>**Definition:** A square matrix $\large A$ that meets the above criteria is called *nonsingular*. Otherwise, the matrix is called *singular*.
+
 # Section Outcomes
 
 I can:
