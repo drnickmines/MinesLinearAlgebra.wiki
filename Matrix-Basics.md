@@ -36,6 +36,9 @@ $$\large \begin{bmatrix}
 2 & 5 \\
 \end{bmatrix}$$
 
+>[!NOTE]
+>Addition/Subtraction of matrices is only defined if the matrices are the same size!
+
 * Scalar multiplication also works by component:
 
 $$\large 3\begin{bmatrix}
