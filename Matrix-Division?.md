@@ -79,7 +79,7 @@ The technique for finding the determinant of this $\large 3 \times 3$ matrix is 
 >[!NOTE]
 >Determinants of larger matrices can be found in the same way, but it's an awful process. For a $\large 5\times 5$ matrix, we must compute the determinants of five $\large 4\times 4$ matrices, each of which requires the determinant of four $\large 3\times 3$ matrices, and so on. 
 
-Fortunately, there is another way to compute determinants. Turns out, we can track the effect of elementary row operations on the determinant of a matrix, so Gaussian elimination provides another way to compute determinants. This is the preferred approach for any $\large 4\times 4$ matrix or larger. We will not go into the details in this class, primarily because no one should be doing this by hand! We'll use a determinant command in Python for this.
+Fortunately, there is another way to compute determinants. We'll learn soon of an algorithm called Gaussian Elimination, and this provides a faster way to compute determinants of large matrices. We will not go into the details in this class, primarily because no one should be doing this by hand! We'll use a determinant command in Python for this.
 
 >[!NOTE]
 >The actual, technical, mathematical definition of the determinant is pretty awful to work with. It is a sum over products of elements in different columns of the matrix. It looks like this, and we will never speak of it again (the $\large \sigma$ in the following is a random permutation of the integers $\large 1, 2, \dots, n$, and the sum is over all of the $\large n!$ possible permutations):
