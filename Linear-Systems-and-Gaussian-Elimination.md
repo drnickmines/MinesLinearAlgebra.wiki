@@ -74,7 +74,7 @@ These are now equations of planes. We are now looking for points of intersection
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
-<img src="https://github.com/user-attachments/assets/2c56452d-a633-44ec-8c65-46c566b76a0e" alt="Plane Intersect" width="400">
+<img src="https://github.com/user-attachments/assets/f155d0e9-b5fa-45e1-ae24-26c4c9d76672" alt="Plane Intersect" width="400">
 </div>
 
 >[!NOTE]
