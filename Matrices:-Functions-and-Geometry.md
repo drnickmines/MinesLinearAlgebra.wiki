@@ -51,7 +51,7 @@ $$\large T(\vec{u}) = A\vec{u}=\begin{bmatrix}
 The following are true for any linear transformation:
 
 * $\large T(\vec{0})=\vec{0}$
-* $\large T(a\vec{u}+b\vec{v})=aT(\vec{u})+bT(\vec{v})$
+* $\large T(a\vec{u}+b\vec{v})=aT(\vec{u})+bT(\vec{v})$ (this is the defining property of a linear transformation)
 * Any linear transformation from $\large \mathbb{R}^n$ to $\large \mathbb{R}^m$ can be written as $\large T(\vec{x})=A\vec{x}$.
 
 # Linear Transformations and Geometry
