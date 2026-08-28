@@ -286,7 +286,7 @@ $$\large \begin{bmatrix}
 \end{bmatrix}
 $$
 
-* A square matrix $\large A$ is *orthogonal* if $\large A^TA=AA^T=I$, the identity matrix. **This means every row (or column) of $\large A$ has length 1, and the dot product of any row (or column) with any other row (or column) is 0**. Here's an example:
+* A square matrix $\large A$ is *orthogonal* if its columns are all orthogonal to each other (the dot product of any column with any other column is 0) and if every column is a unit vector (has length one). An equivalent definition is that $\large A^TA=AA^T=I$, the identity matrix. Here's an example:
 
 $$\large \begin{bmatrix}
 1/3 & 2/3 & -2/3 \\
