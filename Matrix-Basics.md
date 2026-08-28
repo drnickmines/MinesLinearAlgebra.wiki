@@ -91,7 +91,7 @@ $$\large \vec{y} = \begin{bmatrix}
 \end{bmatrix} \text{, a row vector is a  } 1\times 4 \text{  matrix  }
 $$
 
-* The <ins>diagonal</ins> of a *square* matrix is the line of elements connecting the upper left element to the bottom right element. 
+* The <ins>diagonal</ins> of a *square* matrix is the set of numbers connecting the upper left element to the bottom right element. This is sometimes written as a vector and sometimes just as a list of numbers.
 
 
 # Matrix Multiplication
@@ -286,7 +286,7 @@ $$\large \begin{bmatrix}
 \end{bmatrix}
 $$
 
-* A square matrix $\large A$ is *orthogonal* if $\large A^TA=AA^T=I$, the identity matrix. This means every row (or column) of $\large A$ has length 1, and the dot product of any row (or column) with any other row (or column) is 0. Here's an example:
+* A square matrix $\large A$ is *orthogonal* if $\large A^TA=AA^T=I$, the identity matrix. **This means every row (or column) of $\large A$ has length 1, and the dot product of any row (or column) with any other row (or column) is 0**. Here's an example:
 
 $$\large \begin{bmatrix}
 1/3 & 2/3 & -2/3 \\
