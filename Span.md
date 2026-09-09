@@ -1,6 +1,6 @@
 In our previous lecture, we said that subspaces of $\large \mathbb{R}^n$ play a large role in linear algebra. Today, we'll introduce one of the most important subspaces.
 
-Recall, a weighted sum of vectors  $\large c_1\vec{v_1}+c_2\vec{v_2}+\dots+c_n\vec{v_m}$ is called a *linear combination*. It's natural to wonder what points we can reach through a linear combination of given vectors, a question that leads to the big definition of this section.
+Recall, a weighted sum of vectors  $\large c_1\vec{v_1}+c_2\vec{v_2}+\dots+c_m\vec{v_m}$ is called a *linear combination*. It's natural to wonder what points we can reach through a linear combination of given vectors, a question that leads to the big definition of this section.
 
 # $\large\text{Span}\lbrace \vec{v_1}, \vec{v_2},\dots, \vec{v_n}\rbrace$
 
