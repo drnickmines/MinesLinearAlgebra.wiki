@@ -78,7 +78,7 @@ Here's a helpful way to view $\large \text{Col}(A)$: it is the set of every $\la
 >**Theorem:** If $\large A$ is an $\large m\times n$ matrix, then $\large \text{Col}(A)$ is a subspace of $\large \mathbb{R}^m$.
 
 >[!NOTE]
->You will prove this theorem as part of HW#2.
+>You will prove this theorem as part of HW.
 
 Think through this...why is $\large \text{Col}(A)$ a subspace of $\large \mathbb{R}^m$ instead of $\large \mathbb{R}^n$?
 
