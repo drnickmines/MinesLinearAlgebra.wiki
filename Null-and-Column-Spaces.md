@@ -21,7 +21,7 @@ Is $\large \vec{v}\in\text{Null}(A)$? Simple matrix-vector multiplication shows 
 >**Theorem:** If $\large A$ is an $\large m\times n$ matrix, then $\large \text{Null}(A)$ is a subspace of $\large \mathbb{R}^n$.
 
 >[!NOTE]
->You will prove this theorem as part of HW#2. But note that if $\large A$ is $\large m\times n$, then $\large \vec{x}$ must be $\large n\times 1$, so vectors in $\large \text{Null}(A)$ are in $\large \mathbb{R}^n$.
+>You will prove this theorem as part of HW. But note that if $\large A$ is $\large m\times n$, then $\large \vec{x}$ must be $\large n\times 1$, so vectors in $\large \text{Null}(A)$ are in $\large \mathbb{R}^n$.
 
 Let's ask a few questions to check our understanding of this subspace:
 
