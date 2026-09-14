@@ -69,6 +69,7 @@ Each image shows two vectors in $\large \mathbb{R}^2$:
 
 * In the image on the left, the two vectors are linearly dependent (one is just 2 times the other), and the span of the two vectors is just a line.
 * In the image on the right, the two vectors are linearly independent, and the span of the two vectors is all of $\large \mathbb{R}^2$, meaning we can write any vector in $\large \mathbb{R}^2$ as a linear combination of these two vectors.
+* We see that a set of linearly independent vectors has more "reach" than a set of dependent vectors.
 
 # A "Good" Square Matrix
 
