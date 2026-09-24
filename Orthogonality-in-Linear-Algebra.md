@@ -10,7 +10,7 @@ We'll start with a definition:
 
 >**Definition:** Let $\large W$ be a subspace of $\large \mathbb{R}^n$. The set of all vectors orthogonal to $\large W$ is called the *orthogonal complement* of $\large W$, and we write $\large W^\perp$. 
 
-As an example, let $\large W$ be a plane in $\large \mathbb{R}^3$ (we've seen that a plane is a subspace of $\large \mathbb{R}^3$). What is $\large W^\perp$? What vectors are orthogonal to the plane? The image reminds us that there is a single direction perpendicular to a plane:
+As an example, let $\large W$ be a plane through the origin in $\large \mathbb{R}^3$ (we've seen that a plane is a subspace of $\large \mathbb{R}^3$). What is $\large W^\perp$? What vectors are orthogonal to the plane? The image reminds us that there is a single direction perpendicular to a plane:
 
 <p align="center"
 <div style="display: flex; justify-content: center; gap: 20px;">
