@@ -134,7 +134,7 @@ $$\vdots$$
 
 $$\large \vec{v}_{m}=\vec{x}_m-\text{proj}_{W_{m-1}}\vec{x}_m=\vec{x}_{m}-\frac{\vec{x}_{m}\cdot\vec{v}_{1}}{\|\vec{v}_{1}\|^2}\vec{v}_{1}-\dots-\frac{\vec{x}_{m}\cdot\vec{v}_{m-1}}{\|\vec{v}_{m-1}\|^2}\vec{v}_{m-1}$$
 
-At the end of this process, we have an orthogonal basis $\large \text{Span}\lbrace \vec{v}_1,\vec{v}_2,\dots,\vec{v}_m\rbrace$ of $\large W$.
+At the end of this process, we have an orthogonal basis $\large \lbrace \vec{v}_1,\vec{v}_2,\dots,\vec{v}_m\rbrace$ of $\large W$.
 
 >[!NOTE]
 >This is a process that requires care and patience if we are doing it by hand. As you can imagine, only students do this by hand on HWs and tests! This is usually done via a computer. We will implement this in Python on a HW assignment
