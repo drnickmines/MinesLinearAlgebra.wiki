@@ -130,7 +130,7 @@ $$\large\displaystyle \vec{v}_3=\vec{x}_3-\text{proj}_{W_2}\vec{x}_3=\vec{x}_3-\
 
 $$\vdots$$
 
-* Subtract off of $\large \vec{x}_m$ the component that is in $\large W_{m-1}$, leaving a $\large \vec{v}_m$ that is orthogonal to everything in $\large W_{m-1}$:
+* Subtract off of $\large \vec{x}_m$ the component that is in $\large W$, leaving a $\large \vec{v}_m$ that is orthogonal to everything in $\large W_{m-1}$:
 
 $$\large \vec{v}_{m}=\vec{x}_m-\text{proj}_{W_{m-1}}\vec{x}_m=\vec{x}_{m}-\frac{\vec{x}_{m}\cdot\vec{v}_{1}}{\|\vec{v}_{1}\|^2}\vec{v}_{1}-\dots-\frac{\vec{x}_{m}\cdot\vec{v}_{m-1}}{\|\vec{v}_{m-1}\|^2}\vec{v}_{m-1}$$
 
