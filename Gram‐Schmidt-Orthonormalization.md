@@ -94,7 +94,7 @@ $$\large \vec{v}_3=\begin{bmatrix}
 1\\
 1\\
 1\\
-\end{bmatrix}+\frac{2}{12}\begin{bmatrix}
+\end{bmatrix}-\frac{2}{12}\begin{bmatrix}
 -3\\
 1\\
 1\\
