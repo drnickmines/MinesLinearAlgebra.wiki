@@ -132,7 +132,7 @@ $$\vdots$$
 
 * Subtract off of $\large \vec{x}_m$ the component that is in the $\large (m-1)^{st}$ subspace, leaving a $\large \vec{v}_m$ that is orthogonal to everything in the $\large (m-1)^{st}$ subspace:
 
-$$\large \vec{v}_{m}=\vec{x}_m-\text{proj}_{W_{m-1}}\vec{x}_m=\vec{x}_{m}-\frac{\vec{x}_{m}\cdot\vec{v}_{1}}{\|\vec{v}_{1}\|^2}\vec{v}_{1}-\dots-\frac{\vec{x}_{m}\cdot\vec{v}_{m-1}}{\|\vec{v}_{m-1}\|^2}\vec{v}_{m-1}$$
+$$\large \vec{v}_{m}=\vec{x}_m-\text{proj}_{W_{m-1}}\vec{x}_m=\vec{x}_{m}-\frac{\vec{x}_{m}\cdot\vec{v}_{1}}{\lVert\vec{v}_{1}\rVert ^2}\vec{v}_{1}-\dots-\frac{\vec{x}_{m}\cdot\vec{v}_{m-1}}{\lVert \vec{v}_{m-1}\rVert ^2}\vec{v}_{m-1}$$
 
 At the end of this process, we have an orthogonal basis $\large \lbrace \vec{v}_1,\vec{v}_2,\dots,\vec{v}_m\rbrace$ of $\large W$.
 
