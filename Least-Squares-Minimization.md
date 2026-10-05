@@ -71,7 +71,7 @@ $$\large A^TA\vec{x}=A^T\vec{b}$$
 >As long as the columns of $\large A$ are linearly independent, the normal equations are consistent.
 
 >[!NOTE]
->$\large A^T$ is an $\large n\times m$ matrix, so $\large A^TA$ is $\large n\times n$ and $\large A\vec{b}$ is $\large n\times 1$. 
+>$\large A^T$ is an $\large n\times m$ matrix, so $\large A^TA$ is $\large n\times n$ and $\large A^T\vec{b}$ is $\large n\times 1$. 
 
 ## Back to the Example
 
