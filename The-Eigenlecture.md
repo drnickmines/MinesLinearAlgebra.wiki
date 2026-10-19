@@ -119,8 +119,8 @@ $$\large A\begin{bmatrix}
 18\\
 6\\
 \end{bmatrix}= -2\begin{bmatrix}
-3\\
-1\\
+-9\\
+-3\\
 \end{bmatrix}
 $$
 
