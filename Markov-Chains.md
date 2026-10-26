@@ -63,7 +63,7 @@ $$\large P = \begin{bmatrix}
 \end{bmatrix}
 $$
 
-The first column includes the probability that a vowel is followed by another vowel (0.128) or a consonant (0.872). The second gives the probability that a consonant is followed by another consonant (0.663) or by a vowel (0.337).
+The first column includes the probability that a vowel is followed by another vowel (0.128) or a consonant (0.872). The second gives the probability that a consonant is followed by a vowel (0.663) or by another consonant (0.337).
 
 # Steady State (Equilibrium)
 
