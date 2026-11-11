@@ -46,7 +46,15 @@ If we do this for a vocabulary of 500,000 words, we'll have 500,000 unit basis v
 1. $\large\mathbb{R}^{500,000}$ is HUGE! This is a computational nightmare, and it's also just too much space (too many directions).
 2. Every word is orthogonal and equidistant to every other word, which makes it impossible to compare words. We probably want $\large \vec{v}_{poodle}$ to be closer in some sense to $\large \vec{v}_{pug}$ than to $\large \vec{v}_{banana}$.
 
+So we won't be assigning our words to be the standard unit basis vectors. 
 
+- how to measure closeness?
+
+- what size we aiming at?
+
+- we won't assign them at all...
+
+- how do we make these vectors?
 
 
 
