@@ -32,7 +32,7 @@ $$\large \vec{v}_{poodle}=\begin{bmatrix} 1 \\
 1 \\
 0 \\
 \vdots \\
-0\end{bmatrix},\dots \vec{v}_{the}=\begin{bmatrix} 0 \\ 
+0\end{bmatrix},\dots, \vec{v}_{the}=\begin{bmatrix} 0 \\ 
 0 \\
 0 \\
 \vdots \\
