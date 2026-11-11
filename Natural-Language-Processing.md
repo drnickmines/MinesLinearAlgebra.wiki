@@ -63,16 +63,35 @@ We said we'd like $`\large \vec{v}_{poodle}`$ to be close to $`\vec{v}_{pug}`$. 
 
 Between these two, we use the dot product (cosine similarity). The word meanings, connotations, etc. are encoded in direction and not length of the vectors, so the dot product is perfect.
 
-# The Vectors
+# The Vector Embeddings
 
 Quick recap: we want to turn 500,000 words into vectors of length 500. We can't just assign each word to its own basis vector. We want vectors from similar words to point in similar directions.
 
 >[!IMPORTANT]
 >This is too hard to do by hand! There are too many words, too many connections to consider, too many subtle word connections we'd never consider, and too many dimensions. Instead, **we must learn the vector embeddings from data.** We need to train the vectors, and the training data is actual writing, a lot of actual writing.
 
+How do we train the vectors? We use a large Neural Network, over and over again. This process takes a lot of time and computation. But, once it's done, it's done, and we don't need to revisit it unless we want more training.
+
+The key of the optimization in the NN is the probably that one word will appear near another word in a sentence, given mathematically as:
+
+$$\large P(\vec{v}_{poodle}|\vec{v}_{pug})=\frac{e^{\vec{v}_{poodle}\cdot\vec{v}_{pug}}}{\sum_{word_i} e^{\vec{v}_{poodle}\cdot\vec{v}_{word_i}}}$$
+
+For the training network, the input layer is a word (or, possibly a phrase), which is a vector of length 500. The output layer is 500,000 probabilities, likelihoods of the input word appearing within a few words of each of our 500,000 words in a sentence. 
+
+>[!IMPORTANT]
+>Everything described here is an oversimplification. There are all kinds of tricks and techniques (both mathematical and in programming) that are used to speed up the training.
+
+Here's a simple diagram:
 
 
-- we won't assign them at all...
+
+ Here are the steps, roughly:
+
+1. Start with random vectors of length 500 for each word.
+2. 
+
+
+
 
 - how do we make these vectors?
 
