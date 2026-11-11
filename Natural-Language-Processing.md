@@ -44,17 +44,17 @@ $$\large \vec{v}_{poodle}=\begin{bmatrix} 1 \\
 If we do this for a vocabulary of 500,000 words, we'll have 500,000 unit basis vectors in $\large \mathbb{R}^{500,000}$. There are two problems with this idea:
 
 1. $\large\mathbb{R}^{500,000}$ is HUGE! This is a computational nightmare, and it's also just too much space (too many directions).
-2. Every word is orthogonal and equidistant to every other word, which makes it impossible to compare words. We probably want $\large \vec{v}_{poodle}$ to be closer in some sense to $\large \vec{v}_{pug}$ than to $\large \vec{v}_{banana}$.
+2. Every word is orthogonal and equidistant to every other word, which makes it impossible to compare words. We probably want $\large \vec{v}_{poodle}$ to be closer in some sense to $\large \vec{v}_{\text{pug}}$ than to $\large \vec{v}_{banana}$.
 
 So we won't be assigning our words to be the standard unit basis vectors. 
 
-# Linear Dependence
+## Linear Dependence
 
 If $\large\mathbb{R}^{500,000}$ is too big, then what is the right size? Modern LLMs are using a dimension around 500, so they have vector embeddings in $\large\mathbb{R}^{500}$.
 
 Now, if we have $500,000$ vectors (words) in $\large\mathbb{R}^{500}$, what can we say about the set of vectors? This is a linearly dependent set! Most of our words are able to be written as linear combinations of other words! This is desireable! We want equations such as $\large \vec{v}_{racoon}=\vec{v}_{trash}+\vec{v}_{panda}$!
 
-# Closeness
+## Closeness
 
 We said we'd like $\large \vec{v}_{poodle}$ to be close to $\vec{v}_{pug}$. These two words will often be used similarly or close to each other in sentences. How will we measure closeness? We have two options:
 
