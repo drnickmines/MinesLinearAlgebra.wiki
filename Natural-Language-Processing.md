@@ -48,6 +48,9 @@ If we do this for a vocabulary of 500,000 words, we'll have 500,000 unit basis v
 
 
 
+
+
+
 that problem. But first, let's take a broad look at what happens when we prompt a LLM.
 
 # LLMS
