@@ -24,7 +24,11 @@ We can't do linear algebra on words! We need to convert our set of words to a se
 
 Our first thought is to just assign a standard basis vector to each word:
 
-$$\large \vec{v}_{poodle}=\begin{bmatrix} 1 \\ 0 \\ \vdots \\0\end{bmatrix}$$
+$$\large \vec{v}_{poodle}=\begin{bmatrix} 1 \\ 
+0 \\
+0 \\
+\vdots \\
+0\end{bmatrix}$$
 
 that problem. But first, let's take a broad look at what happens when we prompt a LLM.
 
