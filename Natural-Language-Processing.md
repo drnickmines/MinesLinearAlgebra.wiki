@@ -10,13 +10,21 @@ Each of the processes above involve converting words to vectors. This is a nontr
 
 # Words to Vectors
 
+## Vocabulary
+
 The first thing we need is a list of words, a vocabulary. There are 600,000 words in the Oxford English Dictionary, the average English speaker knows 20,000-30,000 words, and the 3,000 words is sufficient for 85% of everyday conversations. Modern LLMs use basically all of the words, but they break them down in clever ways (like including -ing, re-, anti-, etc. in the vocabularly list with root words) to reduce the total number of words required.
 
 Suppose we wanted to do some form of NLP using the following vocabulary of 10 words:
 
 $$\large \text{Vocabulary }=\lbrace{dog, poodle, pug, apple, banana, computer, Calculus, and, or, the\rbrace}$$ 
 
+## Vectors
 
+We can't do linear algebra on words! We need to convert our set of words to a set of vectors, just like we did with our images of handwritten digits. Words are trickier than 28x28 black and white images, though.
+
+Our first thought is to just assign a standard basis vector to each word:
+
+$$\large \vec{v}_{poodle}=\begin{bmatrix} 1 \\ 0 \\ \vdots \\0\end{bmatrix}$$
 
 that problem. But first, let's take a broad look at what happens when we prompt a LLM.
 
