@@ -59,9 +59,18 @@ Now, if we have $500,000$ vectors (words) in $\large\mathbb{R}^{500}$, what can 
 We said we'd like $`\large \vec{v}_{poodle}`$ to be close to $`\vec{v}_{pug}`$. These two words will often be used similarly or close to each other in sentences. How will we measure closeness? We have two options:
 
 1. Vector norm $`\large \lVert \vec{v}_{poodle}-\vec{v}_{pug} \rVert`$.
-2. Cosine similarity $`\large \frac{\vec{v}_{poodle}\cdot \vec{v}_{poodle}}{\lVert\vec{v}_{poodle}\rVert \lVert \vec{v}_{pug}\rVert}`$. The denominator here is just 1 if we make all our words unit vectors...let's do that.
+2. Cosine similarity $`\large \frac{\vec{v}_{poodle}\cdot \vec{v}_{pug}}{\lVert\vec{v}_{poodle}\rVert \lVert \vec{v}_{pug}\rVert}`$. The denominator here is just 1 if we make all our words unit vectors...let's do that and just look at $`\large \vec{v}_{poodle}\cdot \vec{v}_{pug}`$.
 
-- how to measure closeness?
+Between these two, we use the dot product (cosine similarity). The word meanings, connotations, etc. are encoded in direction and not length of the vectors, so the dot product is perfect.
+
+# The Vectors
+
+Quick recap: we want to turn 500,000 words into vectors of length 500. We can't just assign each word to its own basis vector. We want vectors from similar words to point in similar directions.
+
+>[!IMPORTANT]
+>This is too hard to do by hand! There are too many words, too many connections to consider, too many subtle word connections we'd never consider, and too many dimensions. Instead, **we must learn the vector embeddings from data.** We need to train the vectors, and the training data is actual writing, a lot of actual writing.
+
+
 
 - we won't assign them at all...
 
