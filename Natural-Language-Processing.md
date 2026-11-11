@@ -14,9 +14,9 @@ Each of the processes above involve converting words to vectors. This is a nontr
 
 The first thing we need is a list of words, a vocabulary. There are 600,000 words in the Oxford English Dictionary, the average English speaker knows 20,000-30,000 words, and the 3,000 words is sufficient for 85% of everyday conversations. Modern LLMs use basically all of the words, but they break them down in clever ways (like including -ing, re-, anti-, -s, etc. in the vocabularly list with root words) to reduce the total number of words required.
 
-Suppose we wanted to do some form of NLP using the following vocabulary of 10 words:
+Suppose we wanted to do some form of NLP using the following vocabulary of 17 words:
 
-$$\large \text{Vocabulary }=\lbrace{dog, poodle, pug, apple, banana, horse, book, play, or, the\rbrace}$$ 
+$$\large \text{Vocabulary }=\lbrace{dog, poodle, pug, apple, banana, horse, book, play, house, near, on, and, a, or, the,-s,-ed \rbrace}$$ 
 
 ## Vectors
 
@@ -48,9 +48,20 @@ If we do this for a vocabulary of 500,000 words, we'll have 500,000 unit basis v
 
 So we won't be assigning our words to be the standard unit basis vectors. 
 
-- how to measure closeness?
+# Linear Dependence
 
-- what size we aiming at?
+If $\large\mathbb{R}^{500,000}$ is too big, then what is the right size? Modern LLMs are using a dimension around 500, so they have vector embeddings in $\large\mathbb{R}^{500}$.
+
+Now, if we have $500,000$ vectors (words) in $\large\mathbb{R}^{500}$, what can we say about the set of vectors? This is a linearly dependent set! Most of our words are able to be written as linear combinations of other words! This is desireable! We want equations such as $\large \vec{v}_{racoon}=\vec{v}_{trash}+\vec{v}_{panda}$!
+
+# Closeness
+
+We said we'd like $\large \vec{v}_{poodle}$ to be close to $\vec{v}_{pug}$. These two words will often be used similarly or close to each other in sentences. How will we measure closeness? We have two options:
+
+1. Vector norm $\large \lVert \vec{v}_{poodle}-\vec{v}_{pug} \rVert$.
+2. Cosine similarity $\large \frac{\vec{v}_{poodle}\cdot \vec{v}_{poodle}}{\lVert\vec{v}_{poodle}\rVert \lVert \vec{v}_{pug}\rVert}$. The denominator here is just 1 if we make all our words unit vectors...let's do that.
+
+- how to measure closeness?
 
 - we won't assign them at all...
 
