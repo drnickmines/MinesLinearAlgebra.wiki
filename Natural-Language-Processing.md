@@ -8,13 +8,13 @@ There are various possible goals in NLP. In order from easiest to hardest:
 
 Each of the processes above involve converting words to vectors. This is a nontrivial problem, and we will spend most of our time in this lesson on it.
 
-#Words to Vectors
+# Words to Vectors
 
 The first thing we need is a list of words, a vocabulary. There are 600,000 words in the Oxford English Dictionary, the average English speaker knows 20,000-30,000 words, and the 3,000 words is sufficient for 85% of everyday conversations. Modern LLMs use basically all of the words, but they break them down in clever ways (like including -ing, re-, anti-, etc. in the vocabularly list with root words) to reduce the total number of words required.
 
 Suppose we wanted to do some form of NLP using the following vocabulary of 10 words:
 
-$$\large \text{Vocabulary }=\left\{dog, poodle, pug, apple, banana, computer, Calculus, and, or, the\right\}$$ 
+$$\large \text{Vocabulary }=\lbrace{dog, poodle, pug, apple, banana, computer, Calculus, and, or, the\rbrace}$$ 
 
 
 
