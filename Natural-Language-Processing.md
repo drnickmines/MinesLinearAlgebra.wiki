@@ -16,7 +16,7 @@ The first thing we need is a list of words, a vocabulary. There are 600,000 word
 
 Suppose we wanted to do some form of NLP using the following vocabulary of 10 words:
 
-$$\large \text{Vocabulary }=\lbrace{dog, poodle, pug, apple, banana, computer, Calculus, and, or, the\rbrace}$$ 
+$$\large \text{Vocabulary }=\lbrace{dog, poodle, pug, apple, banana, horse, Calculus, and, or, the\rbrace}$$ 
 
 ## Vectors
 
@@ -28,7 +28,15 @@ $$\large \vec{v}_{poodle}=\begin{bmatrix} 1 \\
 0 \\
 0 \\
 \vdots \\
-0\end{bmatrix}$$
+0\end{bmatrix},\vec{v}_{pug}=\begin{bmatrix} 0 \\ 
+1 \\
+0 \\
+\vdots \\
+0\end{bmatrix},\dots \vec{v}_{the}=\begin{bmatrix} 0 \\ 
+0 \\
+0 \\
+\vdots \\
+1\end{bmatrix}, $$
 
 that problem. But first, let's take a broad look at what happens when we prompt a LLM.
 
