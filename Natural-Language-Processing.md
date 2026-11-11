@@ -38,7 +38,7 @@ $$\large \vec{v}_{poodle}=\begin{bmatrix} 1 \\
 \vdots \\
 1\end{bmatrix}$$
 
-[!NOTE]
+>[!NOTE]
 >We call the vectors for individual words *vector embeddings*.
 
 If we do this for a vocabulary of 500,000 words, we'll have 500,000 unit basis vectors in $\large \mathbb{R}^{500,000}$. There are two problems with this idea:
