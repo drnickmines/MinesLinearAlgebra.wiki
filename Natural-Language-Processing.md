@@ -56,10 +56,10 @@ Now, if we have $500,000$ vectors (words) in $\large\mathbb{R}^{500}$, what can 
 
 ## Closeness
 
-We said we'd like $\large \vec{v}_{poodle}$ to be close to $\vec{v}_{pug}$. These two words will often be used similarly or close to each other in sentences. How will we measure closeness? We have two options:
+We said we'd like $`\large \vec{v}_{poodle}`$ to be close to $`\vec{v}_{pug}`$. These two words will often be used similarly or close to each other in sentences. How will we measure closeness? We have two options:
 
-1. Vector norm $\large \lVert \vec{v}_{poodle}-\vec{v}_{pug} \rVert$.
-2. Cosine similarity $\large \frac{\vec{v}_{poodle}\cdot \vec{v}_{poodle}}{\lVert\vec{v}_{poodle}\rVert \lVert \vec{v}_{pug}\rVert}$. The denominator here is just 1 if we make all our words unit vectors...let's do that.
+1. Vector norm $`\large \lVert \vec{v}_{poodle}-\vec{v}_{pug} \rVert`$.
+2. Cosine similarity $`\large \frac{\vec{v}_{poodle}\cdot \vec{v}_{poodle}}{\lVert\vec{v}_{poodle}\rVert \lVert \vec{v}_{pug}\rVert}`$. The denominator here is just 1 if we make all our words unit vectors...let's do that.
 
 - how to measure closeness?
 
