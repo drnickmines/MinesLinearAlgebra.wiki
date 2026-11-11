@@ -1,0 +1,32 @@
+We've recently seen two things: (1) We can turn images into vectors and (2) Neural networks can find the hidden patterns in large piles of data. Today, we will take these ideas and adapt them to *Natural Language Processing* (NLP). We will see a very abbreviated introduction to Large Language Models (LLMS). In particular, we will see how ideas from linear algebra are inside the Artificial Intelligence (AI) that we now see all around us. 
+
+There are various possible goals in NLP. In order from easiest to hardest:
+
+* Sentiment Classification. *Is the following review negative or positive? If you like overpriced hamburgers, go here.*
+* Translation. *Translate this review into Spanish.*
+* Text generation. *Write a review.*
+
+Each of the processes above involve converting words to vectors. This is a nontrivial problem, and we will spend most of our time in this lesson on it.
+
+#Words to Vectors
+
+The first thing we need is a list of words, a vocabulary. There are 600,000 words in the Oxford English Dictionary, the average English speaker knows 20,000-30,000 words, and the 3,000 words is sufficient for 85% of everyday conversations. Modern LLMs use basically all of the words, but they break them down in clever ways (like including -ing, re-, anti-, etc. in the vocabularly list with root words) to reduce the total number of words required.
+
+Suppose we wanted to do some form of NLP using the following vocabulary of 10 words:
+
+$$\large \text{Vocabulary }=\left\{dog, poodle, pug, apple, banana, computer, Calculus, and, or, the\right\}$$ 
+
+
+
+that problem. But first, let's take a broad look at what happens when we prompt a LLM.
+
+# LLMS
+
+If I enter the prompt "write the first verse of a Bob Dylan song about eigenvectors" into Gemini, I get the following:
+
+Let's look at the flow that led to this amazing result. Here are the steps in order (omitting complicated CS details):
+
+1. The 11 words of my prompt are converted to vectors (more on this to come).
+2. The 
+
+
