@@ -36,7 +36,13 @@ $$\large \vec{v}_{poodle}=\begin{bmatrix} 1 \\
 0 \\
 0 \\
 \vdots \\
-1\end{bmatrix}, $$
+1\end{bmatrix}$$
+
+If we do this for a vocabulary of 500,000 words, we'll have 500,000 unit basis vectors in $\large \mathbb{R}^{500,000}$. There are two problems with this idea:
+
+1. $\large\mathbb{R}^{500,000}$ is HUGE! This is a computational nightmare, and it's also just too much space (too many directions).
+2. 
+
 
 that problem. But first, let's take a broad look at what happens when we prompt a LLM.
 
