@@ -12,11 +12,11 @@ Each of the processes above involve converting words to vectors. This is a nontr
 
 ## Vocabulary
 
-The first thing we need is a list of words, a vocabulary. There are 600,000 words in the Oxford English Dictionary, the average English speaker knows 20,000-30,000 words, and the 3,000 words is sufficient for 85% of everyday conversations. Modern LLMs use basically all of the words, but they break them down in clever ways (like including -ing, re-, anti-, etc. in the vocabularly list with root words) to reduce the total number of words required.
+The first thing we need is a list of words, a vocabulary. There are 600,000 words in the Oxford English Dictionary, the average English speaker knows 20,000-30,000 words, and the 3,000 words is sufficient for 85% of everyday conversations. Modern LLMs use basically all of the words, but they break them down in clever ways (like including -ing, re-, anti-, -s, etc. in the vocabularly list with root words) to reduce the total number of words required.
 
 Suppose we wanted to do some form of NLP using the following vocabulary of 10 words:
 
-$$\large \text{Vocabulary }=\lbrace{dog, poodle, pug, apple, banana, horse, Calculus, and, or, the\rbrace}$$ 
+$$\large \text{Vocabulary }=\lbrace{dog, poodle, pug, apple, banana, horse, book, play, or, the\rbrace}$$ 
 
 ## Vectors
 
@@ -38,10 +38,14 @@ $$\large \vec{v}_{poodle}=\begin{bmatrix} 1 \\
 \vdots \\
 1\end{bmatrix}$$
 
+[!NOTE]
+>We call the vectors for individual words *vector embeddings*.
+
 If we do this for a vocabulary of 500,000 words, we'll have 500,000 unit basis vectors in $\large \mathbb{R}^{500,000}$. There are two problems with this idea:
 
 1. $\large\mathbb{R}^{500,000}$ is HUGE! This is a computational nightmare, and it's also just too much space (too many directions).
-2. 
+2. Every word is orthogonal and equidistant to every other word, which makes it impossible to compare words. We probably want $\large \vec{v}_{poodle}$ to be closer in some sense to $\large \vec{v}_{pug}$ than to $\large \vec{v}_{banana}$.
+
 
 
 that problem. But first, let's take a broad look at what happens when we prompt a LLM.
