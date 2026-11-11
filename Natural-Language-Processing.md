@@ -44,7 +44,7 @@ $$\large \vec{v}_{poodle}=\begin{bmatrix} 1 \\
 If we do this for a vocabulary of 500,000 words, we'll have 500,000 unit basis vectors in $\large \mathbb{R}^{500,000}$. There are two problems with this idea:
 
 1. $\large\mathbb{R}^{500,000}$ is HUGE! This is a computational nightmare, and it's also just too much space (too many directions).
-2. Every word is orthogonal and equidistant to every other word, which makes it impossible to compare words. We probably want $\large \vec{v}_{\text{poodle}}$ to be closer in some sense to $\large \vec{v}_{\text{pug}}$ than to $\large \vec{v}_{banana}$.
+2. Every word is orthogonal and equidistant to every other word, which makes it impossible to compare words. We probably want $\vec{v}_{\text{poodle}}$ to be closer in some sense to $\large \vec{v}_{\text{pug}}$ than to $\large \vec{v}_{banana}$.
 
 So we won't be assigning our words to be the standard unit basis vectors. 
 
