@@ -87,43 +87,37 @@ $$\large P(\vec{v}_{poodle}|\vec{v}_{pug})=\frac{e^{\vec{v}_{poodle}\cdot\vec{v}
 
 * This is the probability that the word *pug* appears near the word *poodle* in a sentence. 
 * The denominator is a sum over all 500,000 words, so the probabilities are all relative to that total.
-* For *poodle*, there are 500,000 of these probabiilties, one for each word in our vocabulary. We believe $'\large P(\vec)_{poodle}|\vec_{pug}'$ will be greater than $'\large P(\vec)_{poodle}|\vec_{diagonalization}'$.
+* For *poodle*, there are 500,000 of these probabiilties, one for each word in our vocabulary. We believe $`\large P(\vec)_{poodle}|\vec_{pug}`$ will be greater than $`\large P(\vec)_{poodle}|\vec_{diagonalization}`$.
 * The exponential function in this definition serves the purpose of making all the probabilities positive (since dot products can be negative or positive).
-
-
-
 
 ## Training
 
+To train the network, we need actual values for $`\large P(\vec{v}_{word i}|\vec{v}_{word j})`$. These are found by counting! We take mountains of actual text, and we count how many times the word *hypothermia* appears within 3 words of the word *orangatan* (probably not that many times!). 
+
+We initially pick all word vector embeddings to be random. Each word is a length 500 vector consisting of randomly generated numbers. There is no correlation between *poodle* and *pug* until after the training.
+
+The NN is trained as we compare output probabilities to actual probabilities. The optimization process works as it did in our NN handwriting recognition lab - parameters are adjusted to minimize differences between actual probabilities (from the data) and predicted probabilities (from the NN). 
+
+>[!IMPORTANT]
+>There is a very important difference between the optimization of these NLP neural networks and the handwriting recognition neural network of our lab. In the NLP optimization process, the nodes of the input layer (the ebedded word vectors) themselves are allowed to be adjusted. During the optimization process, the words go from random to structured! Similar words are slightly nudged to point in similar directions. Dissimilar words are slightly nudged to point in orthogonal directions.
 
 ## Implementation
 
+For a big LLM, the training/optimization takes a very large amount of computation and time. Once the NN is trained, though, we can use it relatively efficiently. Enter a prompt "Tell me a story", and the model will put those four words in order into the input layer of the NN as a $\large 500\times 4$ vector. That input will churn through the NN machine, and the output will be a vector of 500,000 probabilities for the next word.
+
+>[!IMPORTANT]
+>At this point in the process, the model will select the next word *at random* based on the likelihoods in the output vector. Maybe there's a 5% chance the next word is "Once" and a 3% chance the next word is "In" and a $0.00001% chance the next word is "Quadratic". It will select the next word based on these probabilities. This is why LLMs produce different texts even with the same inputs. They are *stochastic* rather than *deterministic*. 
+
+##Summary and Example
+
+# Bias
 
 
-
-
-, over and over again. This process takes a lot of time and computation. But, once it's done, it's done, and we don't need to revisit it unless we want more training.
-
-
-
-For the training network, the input layer is a word (or, possibly a phrase), which is a vector of length 500. The output layer is 500,000 probabilities, likelihoods of the input word appearing within a few words of each of our 500,000 words in a sentence. 
 
 >[!IMPORTANT]
 >Everything described here is an oversimplification. There are all kinds of tricks and techniques (both mathematical and in programming) that are used to speed up the training.
 
-Here's a simple diagram:
 
-
-
- Here are the steps, roughly:
-
-1. Start with random vectors of length 500 for each word.
-2. 
-
-
-
-
-- how do we make these vectors?
 
 
 
