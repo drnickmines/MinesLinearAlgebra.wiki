@@ -110,7 +110,58 @@ For a big LLM, the training/optimization takes a very large amount of computatio
 
 ##Summary and Example
 
-# Bias
+If I enter the prompt "write the first verse of a Bob Dylan song about eigenvectors" into Gemini, I get the following:
+
+>Well, the matrix man comes knocking with a heavy iron wheel,
+Twisting up the highway, changing how the spaces feel,
+He’s rotating all the fences, he’s stretching out the plain,
+Making every crooked shadow dance inside the pouring rain.
+But there’s one lonesome arrow standing stubborn on the floor—
+You can scale it up or down, man, it just points where it pointed before.
+
+Let's look at the (greatly simplified!) flow that led to this amazing result. Here are the steps in order (omitting complicated CS details):
+
+1. The 11 words of my prompt each correspond to a vector of length 500. This prompt can be converted to a $\large 500\times 11$ matrix.
+2. The matrix goes into the NN, and the output of many matrix multiplications (and the nonlinear transformations as well) is a vector of length 500,000 with probabilities for the next word.
+3. The model generates a random number and selects a first word based on all the probabilities of all the 500,000 options.
+4. Repeat with phrases until the entire verse is complete.
+
+# Consequences, or, What Do We Get?
+
+We've outlined a high level view of an LLM. What happens to words as we optimize the embeddings? Here are some of the neat results:
+
+* Embedding vectors are hierarchically clustered: a cluster of dog breeds within a cluster of mammals within a cluster of animals..
+* Analogies become linear algebra: "Berlin is to German as Paris is to France" looks like this in terms of embedding vectors:
+
+$$\large \vec{v}_{France}\approx \vec{v}_{Germany}-\vec{v}_{Berlin}+\vec{v}_{Paris}$$
+
+A latent vector $`\large \vec{v}_{A is the capital city of B}'$, a hidden direction within the vector space, emerges. We didn't set out to learn this, but forcing the embedding vectors to be good at predicting word co-occurance forces this to occur. There is structure among the word embeddings such that:
+
+$$\large \vec{v}_{Peru}-\vec{v}_{Lima}\approx\vec{v}_{A is the capital city of B}$$
+
+## Bias
+
+One consequence of the training process is that the embedding vectors inherit whatever biases are present in the training data. A study on trained words from 2016 showed relationships between trained vectors like the following:
+
+$$\large \vec{v}_{queen}\approx \vec{v}_{king}-\vec{v}_{man}+\vec{v}_{woman}$$
+
+$$\large \vec{v}_{homemaker}\approx \vec{v}_{computer-programmer}-\vec{v}_{man}+\vec{v}_{woman}$$
+
+The word embeddings have learned an outdated and undesirable stereotype!
+
+## Debiasing
+
+How do we correct biases in trained words? One group suggests the following approach:
+
+1. Identify pairs of words that ought to have a gender difference (man, woman), (father, mother), (brother, sister).
+2. Create a "gender direction" by averaging over many pairs of words:
+
+$$\vec{v}_{gender} = \frac{1}{m}\sum_{i=1}^m\left(\vec{v}_{male-word-i}-\vec{v}_{female-word-i}\right)$$
+
+3. Words that ought to be gender neutral (computer programmer, nurse) *should be* orthogonal to $`\large\text{Span}\lbrace \vec{v}_{gender}\rbrace`$.
+
+
+
 
 
 
@@ -126,11 +177,6 @@ that problem. But first, let's take a broad look at what happens when we prompt 
 
 # LLMS
 
-If I enter the prompt "write the first verse of a Bob Dylan song about eigenvectors" into Gemini, I get the following:
 
-Let's look at the flow that led to this amazing result. Here are the steps in order (omitting complicated CS details):
-
-1. The 11 words of my prompt are converted to vectors (more on this to come).
-2. The 
 
 
