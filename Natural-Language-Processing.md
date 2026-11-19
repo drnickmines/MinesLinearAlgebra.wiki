@@ -156,7 +156,7 @@ How do we correct biases in trained words? One group suggests the following appr
 1. Identify pairs of words that ought to have a gender difference (man, woman), (father, mother), (brother, sister).
 2. Create a "gender direction" by averaging over many pairs of words:
 
-$$\vec{v}_{gender} = \frac{1}{m}\sum_{i=1}^m\left(\vec{v}_{male-word-i}-\vec{v}_{female-word-i}\right)$$
+$$\vec{v}_{gender} = \frac{1}{m}\sum_{i=1}^m\left(\vec{v}_{male.word.i}-\vec{v}_{female.word.i}\right)$$
 
 3. Words that ought to be gender neutral (computer programmer, nurse) *should be* orthogonal to $`\large\text{Span}\lbrace \vec{v}_{gender}\rbrace`$. We know how to make this happen using projections!
 
