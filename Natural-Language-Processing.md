@@ -158,24 +158,13 @@ How do we correct biases in trained words? One group suggests the following appr
 
 $$\vec{v}_{gender} = \frac{1}{m}\sum_{i=1}^m\left(\vec{v}_{male-word-i}-\vec{v}_{female-word-i}\right)$$
 
-3. Words that ought to be gender neutral (computer programmer, nurse) *should be* orthogonal to $`\large\text{Span}\lbrace \vec{v}_{gender}\rbrace`$.
+3. Words that ought to be gender neutral (computer programmer, nurse) *should be* orthogonal to $`\large\text{Span}\lbrace \vec{v}_{gender}\rbrace`$. We know how to make this happen using projections!
 
+$$\large \text{Replace }\quad \vec{v}_{computer.programmer} \quad\text{ with }\quad \vec{v}_{computer.programmer}-\text{proj}_{\vec{v}_{gender}}\vec{v}_{computer.programmer}$$
 
+We remove from $`\vec{v}_{computer.programmer}`$ the part of that vector that lies in the direction of $`\vec{v}_{gender}`$! Very clever! 
 
-
-
-
->[!IMPORTANT]
->Everything described here is an oversimplification. There are all kinds of tricks and techniques (both mathematical and in programming) that are used to speed up the training.
-
-
-
-
-
-
-that problem. But first, let's take a broad look at what happens when we prompt a LLM.
-
-# LLMS
+Things like this can help NLP models, but they are not cure-alls. This is very much an open question in NLP. 
 
 
 
