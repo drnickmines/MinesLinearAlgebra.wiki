@@ -68,7 +68,7 @@ Between these two, we use the dot product (cosine similarity). The word meanings
 Quick recap: we want to turn 500,000 words into vectors of length 500. We can't just assign each word to its own basis vector. We want vectors from similar words to point in similar directions.
 
 >[!IMPORTANT]
->This is too hard to do by hand! There are too many words, too many connections to consider, too many subtle word connections we'd never consider, and too many dimensions. Instead, **we must learn the vector embeddings from data.** We need to train the vectors, and the training data is actual writing, a lot of actual writing.
+>This is too hard to do by hand! There are too many words, too many connections to consider, too many subtle word connections we'd never consider, and too many dimensions. Instead, **we must learn the vector embeddings from data.** We need to train the vectors, and the training data is actual writing...a lot of actual writing.
 
 How do we train the vectors? We use a large Neural Network, over and over again. This process takes a lot of time and computation. But, once it's done, it's done, and we don't need to revisit it unless we want more training.
 
