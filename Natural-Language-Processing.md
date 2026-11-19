@@ -2,7 +2,7 @@ We've recently seen two things: (1) We can turn images into vectors and (2) Neur
 
 There are various possible goals in NLP. In order from easiest to hardest:
 
-* Sentiment Classification. *Is the following review negative or positive? If you like overpriced hamburgers, go here.*
+* Sentiment Classification. *Is the review - "If you like overpriced hamburgers, go here." - negative or positive?*
 * Translation. *Translate this review into Spanish.*
 * Text generation. *Write a review.*
 
