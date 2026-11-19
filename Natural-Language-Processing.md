@@ -52,7 +52,7 @@ So we won't be assigning our words to be the standard unit basis vectors.
 
 If $\large\mathbb{R}^{500,000}$ is too big, then what is the right size? Modern LLMs are using a dimension around 500, so they have vector embeddings in $\large\mathbb{R}^{500}$.
 
-Now, if we have $500,000$ vectors (words) in $\large\mathbb{R}^{500}$, what can we say about the set of vectors? This is a linearly dependent set! Most of our words are able to be written as linear combinations of other words! This is desireable! We want equations such as $`\large \vec{v}_{racoon}=\vec{v}_{trash}+\vec{v}_{panda}`$.
+Now, if we have $500,000$ vectors (words) in $\large\mathbb{R}^{500}$, what can we say about the set of vectors? This is a linearly dependent set! Most of our words are able to be written as linear combinations of other words! This is desireable! We want linear combinations such as $`\large \vec{v}_{racoon}=\vec{v}_{trash}+\vec{v}_{panda}`$.
 
 ## Closeness
 
