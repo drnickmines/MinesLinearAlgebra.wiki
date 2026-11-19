@@ -87,7 +87,7 @@ $$\large P(\vec{v}_{poodle}|\vec{v}_{pug})=\frac{e^{\vec{v}_{poodle}\cdot\vec{v}
 
 * This is the probability that the word *pug* appears near the word *poodle* in a sentence. 
 * The denominator is a sum over all 500,000 words, so the probabilities are all relative to that total.
-* For *poodle*, there are 500,000 of these probabiilties, one for each word in our vocabulary. We believe $`\large P(\vec)_{poodle}|\vec_{pug}`$ will be greater than $`\large P(\vec)_{poodle}|\vec_{diagonalization}`$.
+* For *poodle*, there are 500,000 of these probabiilties, one for each word in our vocabulary. We believe $`\large P(\vec_{poodle}|\vec_{pug})`$ will be greater than $`\large P(\vec_{poodle}|\vec_{diagonalization})`$.
 * The exponential function in this definition serves the purpose of making all the probabilities positive (since dot products can be negative or positive).
 
 ## Training
