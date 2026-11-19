@@ -108,7 +108,7 @@ For a big LLM, the training/optimization takes a very large amount of computatio
 >[!IMPORTANT]
 >At this point in the process, the model will select the next word *at random* based on the likelihoods in the output vector. Maybe there's a 5% chance the next word is "Once" and a 3% chance the next word is "In" and a $0.00001% chance the next word is "Quadratic". It will select the next word based on these probabilities. This is why LLMs produce different texts even with the same inputs. They are *stochastic* rather than *deterministic*. 
 
-##Summary and Example
+## Summary and Example
 
 If I enter the prompt "write the first verse of a Bob Dylan song about eigenvectors" into Gemini, I get the following:
 
@@ -135,9 +135,9 @@ We've outlined a high level view of an LLM. What happens to words as we optimize
 
 $$\large \vec{v}_{France}\approx \vec{v}_{Germany}-\vec{v}_{Berlin}+\vec{v}_{Paris}$$
 
-A latent vector $`\large \vec{v}_{A is the capital city of B}'$, a hidden direction within the vector space, emerges. We didn't set out to learn this, but forcing the embedding vectors to be good at predicting word co-occurance forces this to occur. There is structure among the word embeddings such that:
+A latent vector $`\large \vec{v}_{A.is.the.capital.city.of.B}`$, a hidden direction within the vector space, emerges. We didn't set out to learn this, but forcing the embedding vectors to be good at predicting word co-occurance forces this to occur. There is structure among the word embeddings such that:
 
-$$\large \vec{v}_{Peru}-\vec{v}_{Lima}\approx\vec{v}_{A is the capital city of B}$$
+$$\large \vec{v}_{Peru}-\vec{v}_{Lima}\approx\vec{v}_{A.is.the.capital.city.of.B}$$
 
 ## Bias
 
@@ -145,7 +145,7 @@ One consequence of the training process is that the embedding vectors inherit wh
 
 $$\large \vec{v}_{queen}\approx \vec{v}_{king}-\vec{v}_{man}+\vec{v}_{woman}$$
 
-$$\large \vec{v}_{homemaker}\approx \vec{v}_{computer-programmer}-\vec{v}_{man}+\vec{v}_{woman}$$
+$$\large \vec{v}_{homemaker}\approx \vec{v}_{computer.programmer}-\vec{v}_{man}+\vec{v}_{woman}$$
 
 The word embeddings have learned an outdated and undesirable stereotype!
 
