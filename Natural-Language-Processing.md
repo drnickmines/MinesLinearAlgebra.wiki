@@ -70,11 +70,41 @@ Quick recap: we want to turn 500,000 words into vectors of length 500. We can't 
 >[!IMPORTANT]
 >This is too hard to do by hand! There are too many words, too many connections to consider, too many subtle word connections we'd never consider, and too many dimensions. Instead, **we must learn the vector embeddings from data.** We need to train the vectors, and the training data is actual writing...a lot of actual writing.
 
-How do we train the vectors? We use a large Neural Network, over and over again. This process takes a lot of time and computation. But, once it's done, it's done, and we don't need to revisit it unless we want more training.
+## The Neural Network
 
-The key of the optimization in the NN is the probably that one word will appear near another word in a sentence, given mathematically as:
+>[!NOTE]
+>Just like other sections of these notes, this section presents a simplified idea of reality. The reality includes many little details and exceptions that can't be discussed in this introduction.
+
+How do we train the vectors? We use a large neural network. How large? For some models, there are over *400 billion* parameters! There can be as many as 100 intermediate layers! That creates the type of immensely complex network which is required to handle NLP.
+
+What goes into the NN? The input layer is a word (a vector of length 500), or possibly a phrase (a $500\times 4$ matrix).
+
+What comes out on the other end of all the matrix multiplications involving billions of parameters? A vector of length 500,000, containing probabilities for all 500,000 words!
+
+The output of the NN is a probability that one word will appear near another word in a sentence, given mathematically as:
 
 $$\large P(\vec{v}_{poodle}|\vec{v}_{pug})=\frac{e^{\vec{v}_{poodle}\cdot\vec{v}_{pug}}}{\sum_{word_i} e^{\vec{v}_{poodle}\cdot\vec{v}_{word_i}}}$$
+
+* This is the probability that the word *pug* appears near the word *poodle* in a sentence. 
+* The denominator is a sum over all 500,000 words, so the probabilities are all relative to that total.
+* For *poodle*, there are 500,000 of these probabiilties, one for each word in our vocabulary. We believe $'\large P(\vec)_{poodle}|\vec_{pug}'$ will be greater than $'\large P(\vec)_{poodle}|\vec_{diagonalization}'$.
+* The exponential function in this definition serves the purpose of making all the probabilities positive (since dot products can be negative or positive).
+
+
+
+
+## Training
+
+
+## Implementation
+
+
+
+
+
+, over and over again. This process takes a lot of time and computation. But, once it's done, it's done, and we don't need to revisit it unless we want more training.
+
+
 
 For the training network, the input layer is a word (or, possibly a phrase), which is a vector of length 500. The output layer is 500,000 probabilities, likelihoods of the input word appearing within a few words of each of our 500,000 words in a sentence. 
 
