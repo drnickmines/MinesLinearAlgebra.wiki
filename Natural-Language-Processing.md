@@ -1,4 +1,4 @@
-We've recently seen two things: (1) We can turn images into vectors and (2) Neural networks can find the hidden patterns in large piles of data. Today, we will take these ideas and adapt them to *Natural Language Processing* (NLP). We will see a very abbreviated introduction to Large Language Models (LLMS). In particular, we will see how ideas from linear algebra are inside the Artificial Intelligence (AI) that we now see all around us. 
+We've recently seen two things: (1) We can turn images into vectors and (2) Neural networks can find the hidden patterns in large piles of data. Today, we will take these ideas and adapt them to *Natural Language Processing* (NLP). We will see a very abbreviated introduction to Large Language Models (LLMs). In particular, we will see how ideas from linear algebra are inside the Artificial Intelligence (AI) that we now see all around us. 
 
 There are various possible goals in NLP. In order from easiest to hardest:
 
@@ -6,13 +6,15 @@ There are various possible goals in NLP. In order from easiest to hardest:
 * Translation. *Translate this review into Spanish.*
 * Text generation. *Write a review.*
 
-Each of the processes above involve converting words to vectors. This is a nontrivial problem, and we will spend most of our time in this lesson on it.
+Each of the processes above involves converting words to vectors. This is a nontrivial problem, and we will spend most of our time in this lesson on it.
 
 # Words to Vectors
 
+We will outline the major ideas of Word2Vec, which is what early LLMs used (our techiniques in this area are evolving rapidly!).
+
 ## Vocabulary
 
-The first thing we need is a list of words, a vocabulary. There are 600,000 words in the Oxford English Dictionary, the average English speaker knows 20,000-30,000 words, and 3,000 words is sufficient for 85% of everyday conversations. Modern LLMs essentially include all of the words, but they break them down in clever ways (like including -ing, re-, anti-, -s, etc. in the vocabularly list with root words, an idea called "tokenization") to reduce the total number of words required.
+The first thing we need is a list of words, a vocabulary. There are 600,000 words in the Oxford English Dictionary, the average English speaker knows 20,000-30,000 words, and 3,000 words is sufficient for 85% of everyday conversations. Modern LLMs essentially include all of the words, but they break them down in clever ways (like including -ing, re-, anti-, -s, etc. in the vocabulary list with root words, an idea called "tokenization") to reduce the total number of words required.
 
 Suppose we wanted to do some form of NLP using the following vocabulary of 17 words:
 
@@ -44,7 +46,7 @@ $$\large \vec{v}_{poodle}=\begin{bmatrix} 1 \\
 If we do this for a vocabulary of 500,000 words, we'll have 500,000 unit basis vectors in $\large \mathbb{R}^{500,000}$. There are two problems with this idea:
 
 1. $\large\mathbb{R}^{500,000}$ is HUGE! This is a computational nightmare, and it's also just too much space (too many directions).
-2. In this system, every very word is orthogonal and equidistant to every other word, which makes it impossible to compare words. We probably want $`\large \vec{v}_{poodle}`$ to be closer in some sense to $`\large \vec{v}_{pug}`$ than to $`\large \vec{v}_{banana}`$.
+2. In this system, every word is orthogonal and equidistant from every other word, which makes it impossible to compare words. We probably want $`\large \vec{v}_{poodle}`$ to be closer in some sense to $`\large \vec{v}_{pug}`$ than to $`\large \vec{v}_{banana}`$.
 
 So we won't be assigning our words to be the standard unit basis vectors. 
 
@@ -52,14 +54,14 @@ So we won't be assigning our words to be the standard unit basis vectors.
 
 If $\large\mathbb{R}^{500,000}$ is too big, then what is the right size? Modern LLMs are using a dimension around 500, so they have vector embeddings in $\large\mathbb{R}^{500}$.
 
-Now, if we have $500,000$ vectors (words) in $\large\mathbb{R}^{500}$, what can we say about the set of vectors? This is a linearly dependent set! Most of our words are able to be written as linear combinations of other words! This is desireable! We want linear combinations such as $`\large \vec{v}_{racoon}=\vec{v}_{trash}+\vec{v}_{panda}`$.
+Now, if we have $500,000$ vectors (words) in $\large\mathbb{R}^{500}$, what can we say about the set of vectors? This is a linearly dependent set! Most of our words are able to be written as linear combinations of other words! This is desirable! We want linear combinations such as $`\large \vec{v}_{raccoon}=\vec{v}_{trash}+\vec{v}_{panda}`$.
 
 ## Closeness
 
 We said we'd like $`\large \vec{v}_{poodle}`$ to be close to $`\vec{v}_{pug}`$. These two words will often be used similarly or close to each other in sentences. How will we measure closeness? We have two options:
 
 1. Vector norm $`\large \lVert \vec{v}_{poodle}-\vec{v}_{pug} \rVert`$.
-2. Cosine similarity $`\large\displaystyle \frac{\vec{v}_{poodle}\cdot \vec{v}_{pug}}{\lVert\vec{v}_{poodle}\rVert \lVert \vec{v}_{pug}\rVert}`$. The denominator here is just 1 if we make all our words unit vectors...let's do that and just look at $`\large \vec{v}_{poodle}\cdot \vec{v}_{pug}`$.
+2. Cosine similarity $`\large\displaystyle \frac{\vec{v}_{poodle}\cdot \vec{v}_{pug}}{\lVert\vec{v}_{poodle}\rVert \lVert \vec{v}_{pug}\rVert}`$.
 
 Between these two, we use the dot product (cosine similarity). The word meanings, connotations, etc. are encoded in direction and not length of the vectors, so the dot product is perfect.
 
@@ -83,30 +85,30 @@ What comes out on the other end of all the matrix multiplications involving bill
 
 The output of the NN is a probability that one word will appear near another word in a sentence, given mathematically as:
 
-$$\large P(\vec{v}_{poodle}|\vec{v}_{pug})=\frac{e^{\vec{v}_{poodle}\cdot\vec{v}_{pug}}}{\sum_{word_i} e^{\vec{v}_{poodle}\cdot\vec{v}_{word_i}}}$$
+$$\large P(\vec{v}_{poodle}|\vec{v}_{pug})=\frac{e^{\vec{v}_{poodle}\cdot\vec{v}_{pug}}}{\sum_{word_i} e^{\vec{v}_{pug}\cdot\vec{v}_{word_i}}}$$
 
-* This is the probability that the word *pug* appears near the word *poodle* in a sentence. 
+* This is the probability that the word *poodle* appears near the word *pug* in a sentence. 
 * The denominator is a sum over all 500,000 words, so the probabilities are all relative to that total.
-* For *poodle*, there are 500,000 of these probabiilties, one for each word in our vocabulary. We believe $`P(\vec{v}_{poodle}|\vec{v}_{pug})`$ will be greater than $`\large P(\vec{v}_{poodle}|\vec{v}_{diagonalization})`$.
+* For *poodle*, there are 500,000 of these probabilties, one for each word in our vocabulary. We believe $`P(\vec{v}_{poodle}|\vec{v}_{pug})`$ will be greater than $`\large P(\vec{v}_{poodle}|\vec{v}_{diagonalization})`$.
 * The exponential function in this definition serves the purpose of making all the probabilities positive (since dot products can be negative or positive).
 
 ## Training
 
-To train the network, we need actual values for $`\large P(\vec{v}_{word i}|\vec{v}_{word j})`$. These are found by counting! We take mountains of actual text, and we count how many times the word *hypothermia* appears within 3 words of the word *orangatan* (probably not that many times!). 
+To train the network, we need actual values for $`\large P(\vec{v}_{word.i}|\vec{v}_{word.j})`$. These are found by counting! We take mountains of actual text, and we count how many times the word *hypothermia* appears within 3 words of the word *orangutan* (probably not that many times!). 
 
 We initially pick all word vector embeddings to be random. Each word is a length 500 vector consisting of randomly generated numbers. There is no correlation between *poodle* and *pug* until after the training.
 
 The NN is trained as we compare output probabilities to actual probabilities. The optimization process works as it did in our NN handwriting recognition lab - parameters are adjusted to minimize differences between actual probabilities (from the data) and predicted probabilities (from the NN). 
 
 >[!IMPORTANT]
->There is a very important difference between the optimization of these NLP neural networks and the handwriting recognition neural network of our lab. In the NLP optimization process, the nodes of the input layer (the ebedded word vectors) themselves are allowed to be adjusted. During the optimization process, the words go from random to structured! Similar words are slightly nudged to point in similar directions. Dissimilar words are slightly nudged to point in orthogonal directions.
+>There is a very important difference between the optimization of these NLP neural networks and the handwriting recognition neural network of our lab. In the NLP optimization process, the nodes of the input layer (the embedded word vectors) themselves are allowed to be adjusted. During the optimization process, the words go from random to structured! Similar words are slightly nudged to point in similar directions. Dissimilar words are slightly nudged to point in orthogonal directions.
 
 ## Implementation
 
-For a big LLM, the training/optimization takes a very large amount of computation and time. Once the NN is trained, though, we can use it relatively efficiently. Enter a prompt "Tell me a story", and the model will put those four words in order into the input layer of the NN as a $\large 500\times 4$ vector. That input will churn through the NN machine, and the output will be a vector of 500,000 probabilities for the next word.
+For a big LLM, the training/optimization takes a very large amount of computation and time. Once the NN is trained, though, we can use it relatively efficiently. Enter a prompt "Tell me a story", and the model will put those four words in order into the input layer of the NN as a $\large 500\times 4$ matrix. That input will churn through the NN machine, and the output will be a vector of 500,000 probabilities for the next word.
 
 >[!IMPORTANT]
->At this point in the process, the model will select the next word *at random* based on the likelihoods in the output vector. Maybe there's a 5% chance the next word is "Once" and a 3% chance the next word is "In" and a $0.00001% chance the next word is "Quadratic". It will select the next word based on these probabilities. This is why LLMs produce different texts even with the same inputs. They are *stochastic* rather than *deterministic*. 
+>At this point in the process, the model will select the next word *at random* based on the likelihoods in the output vector. Maybe there's a 5% chance the next word is "Once" and a 3% chance the next word is "In" and a $0.00001\%$ chance the next word is "Quadratic". It will select the next word based on these probabilities. This is why LLMs produce different texts even with the same inputs. They are *stochastic* rather than *deterministic*. 
 
 ## Summary and Example
 
@@ -130,12 +132,12 @@ Let's look at the (greatly simplified!) flow that led to this amazing result. He
 
 We've outlined a high level view of an LLM. What happens to words as we optimize the embeddings? Here are some of the neat results:
 
-* Embedding vectors are hierarchically clustered: a cluster of dog breeds within a cluster of mammals within a cluster of animals..
-* Analogies become linear algebra: "Berlin is to German as Paris is to France" looks like this in terms of embedding vectors:
+* Embedding vectors are hierarchically clustered: a cluster of dog breeds within a cluster of mammals within a cluster of animals...
+* Analogies become linear algebra: "Berlin is to Germany as Paris is to France" looks like this in terms of embedding vectors:
 
 $$\large \vec{v}_{France}\approx \vec{v}_{Germany}-\vec{v}_{Berlin}+\vec{v}_{Paris}$$
 
-A latent vector $`\large \vec{v}_{A.is.the.capital.city.of.B}`$, a hidden direction within the vector space, emerges. We didn't set out to learn this, but forcing the embedding vectors to be good at predicting word co-occurance forces this to occur. There is structure among the word embeddings such that:
+A latent vector $`\large \vec{v}_{A.is.the.capital.city.of.B}`$, a hidden direction within the vector space, emerges. We didn't set out to learn this, but forcing the embedding vectors to be good at predicting word co-occurrance forces this to occur. There is structure among the word embeddings such that:
 
 $$\large \vec{v}_{Peru}-\vec{v}_{Lima}\approx\vec{v}_{A.is.the.capital.city.of.B}$$
 
@@ -162,10 +164,14 @@ $$\vec{v}_{gender} = \frac{1}{m}\sum_{i=1}^m\left(\vec{v}_{male.word.i}-\vec{v}_
 
 $$\large \text{Replace }\quad \vec{v}_{computer.programmer} \quad\text{ with }\quad \vec{v}_{computer.programmer}-\text{proj}_{\vec{v}_{gender}}\vec{v}_{computer.programmer}$$
 
-We remove from $`\vec{v}_{computer.programmer}`$ the part of that vector that lies in the direction of $`\vec{v}_{gender}`$! Very clever! 
+We remove from $`\vec{v}_{computer.programmer}`$ the part of that vector that lies in the subspace $`\large\text{Span}\lbrace \vec{v}_{gender}\rbrace`$! Very clever! 
 
 Things like this can help NLP models, but they are not cure-alls. This is very much an open question in NLP. 
 
+# Conclusion
 
+We've given a broad (and simplified) introduction to NLP and LLMs. These rely on ideas from MATH332: vectors, matrices, matrix multiplication, vector spaces, directions, projections, linear combinations, and neural networks.
+
+Disclaimer: LLMs were not used in the creation of these notes, but Gemini was used to proofread them! 
 
 
