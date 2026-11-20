@@ -58,3 +58,5 @@
 [The Singular Value Decomposition](https://github.com/drnickmines/MinesLinearAlgebra/wiki/Singular-Value-Decomposition)
 
 [SVD Applications](https://github.com/drnickmines/MinesLinearAlgebra/wiki/Applications-of-the-SVD)
+
+[Natural Language Processing](https://github.com/drnickmines/MinesLinearAlgebra/wiki/Natural-Language-Processing)
