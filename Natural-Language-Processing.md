@@ -155,10 +155,10 @@ We count the probabilities for $`\large P(\vec{v}_{word.i}|\vec{v}_{poodle})`$. 
 
 That means that, for the word *poodle*, the probabilities for an associated word are:
 
-* $`\large P(\vec{v}_{small}|\vec{v}_{poodle})`=0.5$
-* $`\large P(\vec{v}_{eats}|\vec{v}_{poodle})`=0.25$
-* $`\large P(\vec{v}_{likes}|\vec{v}_{poodle})`=0.25$
-* $`\large P(\vec{v}_{red}|\vec{v}_{poodle})`=0$
+* $`\large P(\vec{v}_{small}|\vec{v}_{poodle})=0.5`$
+* $`\large P(\vec{v}_{eats}|\vec{v}_{poodle})=0.25`$
+* $`\large P(\vec{v}_{likes}|\vec{v}_{poodle})=0.25`$
+* $`\large P(\vec{v}_{red}|\vec{v}_{poodle})=0`$
 
 Looking at our untrained model:
 
