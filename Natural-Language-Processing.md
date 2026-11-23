@@ -65,7 +65,7 @@ $$\large \vec{v}_{poodle}=\begin{bmatrix}
 0.15
 \end{bmatrix}\quad\vec{v}_{dog}=\begin{bmatrix}
 0.7\\
-0.3\end{bmatrix}\dots\vec{v}_{small}=\begin{bmatrix}
+0.3\end{bmatrix}\quad\dots\quad\vec{v}_{small}=\begin{bmatrix}
 0.2\\
 0.8\end{bmatrix}$$ 
 
@@ -109,12 +109,91 @@ $$\large P(\vec{v}_{poodle}|\vec{v}_{pug})=\frac{e^{\vec{v}_{poodle}\cdot\vec{v}
 
 To train the network, we need actual values for $`\large P(\vec{v}_{word.i}|\vec{v}_{word.j})`$. These are found by counting! We take mountains of actual text, and we count how many times the word *hypothermia* appears within 3 words of the word *orangutan* (probably not that many times!). 
 
-We initially pick all word vector embeddings to be random. Each word is a length 500 vector consisting of randomly generated numbers. There is no correlation between *poodle* and *pug* until after the training.
+We initially pick all word vector embeddings to be random. Each word is a length 500 vector consisting of randomly generated numbers. There is no correlation between *poodle* and *pug* until after the training. 
 
 The NN is trained as we compare output probabilities to actual probabilities. The optimization process works as it did in our NN handwriting recognition lab - parameters are adjusted to minimize differences between actual probabilities (from the data) and predicted probabilities (from the NN). 
 
 >[!IMPORTANT]
 >There is a very important difference between the optimization of these NLP neural networks and the handwriting recognition neural network of our lab. In the NLP optimization process, the nodes of the input layer (the embedded word vectors) themselves are allowed to be adjusted. During the optimization process, the words go from random to structured! Similar words are slightly nudged to point in similar directions. Dissimilar words are slightly nudged to point in orthogonal directions.
+
+### The Toy Example
+
+In our toy example, perhaps the initial embeddings look like this:
+
+$$\large \vec{v}_{poodle}=\begin{bmatrix}
+0.33\\
+0.94\end{bmatrix}\quad\vec{v}_{pug}=\begin{bmatrix}
+0.50\\
+0.87
+\end{bmatrix}\quad\dots\quad\vec{v}_{red}=\begin{bmatrix}
+0.99\\
+0.16\end{bmatrix}\quad\vec{v}_{small}=\begin{bmatrix}
+0.70\\
+0.71\end{bmatrix}$$ 
+
+Our training text consists of two-word phrases:
+
+### Pet Phrases
+* `dog eats`, `poodle eats`, `pug eats`
+* `dog likes`, `poodle likes`, `pug likes`
+* `dog small`, `poodle small`, `pug small`
+* `dog small`, `poodle small`, `pug small`
+
+### Fruit Phrases
+* `eats apple`, `eats banana`, `eats cherry`
+* `likes apple`, `likes banana`, `likes cherry`
+* `small apple`, `small banana`, `small cherry`
+* `red apple`, `red apple`, `red cherry`
+
+We count the probabilities for $`\large P(\vec{v}_{word.i}|\vec{v}_{poodle})`$. We get word counts for words associated with *poodle*, a word which appears 4 times in our training text:
+
+* poodle eats (1 time)
+* poodle likes (1 time)
+* poodle small (2 times)
+* poodle red (0 times)
+* poodle banana (0 times)
+
+That means that, for the word *poodle*, the probabilities for an associated word are:
+
+* $`\large P(\vec{v}_{small}|\vec{v}_{poodle})`=0.5$
+* $`\large P(\vec{v}_{eats}|\vec{v}_{poodle})`=0.25$
+* $`\large P(\vec{v}_{likes}|\vec{v}_{poodle})`=0.25$
+* $`\large P(\vec{v}_{red}|\vec{v}_{poodle})`=0$
+
+Looking at our untrained model:
+
+* $`\large \vec{v}_{poodle}\cdot\vec{v}_{red}='$. Because this is positive, the model predicts a high probability for "red poodle" even though the actual probability from the training data is small.
+* $`\large \vec{v}_{poodle}\cdot\vec{v}_{small}='$. This is close to 0, so the model predicts a low probability for "small poodle" even though the actual probability from the training data is large.
+
+As a result, the optimization algorithm will nudge $`\large \vec{v}_{poodle}`$ and $`\large \vec{v}_{small}`$ closer together to increase $`\large P(\vec_{small}|\vec{v}_{poodle})`$. It will push $`\large \vec{v}_{poodle}`$ and $`\large \vec{v}_{red}`$ further apart.
+
+Now, after full optimization, our vectors may look more like this:
+
+$$\large \vec{v}_{poodle}=\begin{bmatrix}
+0.9\\
+0.4\end{bmatrix}
+\quad\vec{v}_{pug}=\begin{bmatrix}
+0.85\\
+0.5
+\end{bmatrix}
+\quad\vec{v}_{small}=\begin{bmatrix}
+0.8\\
+0.6
+\end{bmatrix}
+\quad\quad\vec{v}_{red}=\begin{bmatrix}
+-0.8\\
+0.6\end{bmatrix}
+\quad\vec{v}_{apple}=\begin{bmatrix}
+-0.9\\
+0.4\end{bmatrix}$$
+
+We can compute the cosine similarity $\large \displaystyle \frac{\vec{x}\cdot\vec{y}}{\lVert \vec{x}\rVert\lVert \vec{y}\rVert}$ for words:
+
+* $`\large\vec{v}_{poodle}\vec{v}_{pug}=0.993`$
+* $`\large\vec{v}_{poodle}\vec{v}_{apple}=-0.67`$
+
+>[!IMPORTANT]
+>We see that *poodle* and *pug* end up close together, even though they never appear in the same phrase in the training data! They both get nudged toward similar words and away from similar words! This is how embeddings capture word meanings.
 
 ## Implementation
 
