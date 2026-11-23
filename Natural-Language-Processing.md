@@ -16,9 +16,9 @@ We will outline the major ideas of Word2Vec, which is what early LLMs used (our 
 
 The first thing we need is a list of words, a vocabulary. There are 600,000 words in the Oxford English Dictionary, the average English speaker knows 20,000-30,000 words, and 3,000 words is sufficient for 85% of everyday conversations. Modern LLMs essentially include all of the words, but they break them down in clever ways (like including -ing, re-, anti-, -s, etc. in the vocabulary list with root words, an idea called "tokenization") to reduce the total number of words required.
 
-Suppose we wanted to do some form of NLP using the following vocabulary of 17 words:
+We'll use a small sample vocabulary to illustrate some of the ideas in this lesson. Suppose we wanted to do some form of NLP using the following vocabulary of 10 words:
 
-$$\large \text{Vocabulary }=\lbrace{dog, poodle, pug, apple, banana, horse, book, play, house, near, on, and, a, or, the,-s,-ed \rbrace}$$ 
+$$\large \text{Vocabulary }=\lbrace{dog, poodle, pug, apple, banana, cherry, eats, likes, red, small \rbrace}$$ 
 
 ## Vectors
 
@@ -34,7 +34,7 @@ $$\large \vec{v}_{poodle}=\begin{bmatrix} 1 \\
 1 \\
 0 \\
 \vdots \\
-0\end{bmatrix},\dots, \vec{v}_{the}=\begin{bmatrix} 0 \\ 
+0\end{bmatrix},\dots, \vec{v}_{small}=\begin{bmatrix} 0 \\ 
 0 \\
 0 \\
 \vdots \\
@@ -55,6 +55,10 @@ So we won't be assigning our words to be the standard unit basis vectors.
 If $\large\mathbb{R}^{500,000}$ is too big, then what is the right size? Modern LLMs are using a dimension around 500, so they have vector embeddings in $\large\mathbb{R}^{500}$.
 
 Now, if we have $500,000$ vectors (words) in $\large\mathbb{R}^{500}$, what can we say about the set of vectors? This is a linearly dependent set! Most of our words are able to be written as linear combinations of other words! This is desirable! We want linear combinations such as $`\large \vec{v}_{raccoon}=\vec{v}_{trash}+\vec{v}_{panda}`$.
+
+In our small example, we'll use $\large R^2$ for our 10 words, maybe having words as follows:
+
+$$\large \vec{v}_{poodle}=\begin{bmatrix}0.9\\0.1\end{bmatrix}\quad\vec{v}_{pug}=\begin{bmatrix}0.85\\0.15\end{bmatrix}\quad\vec{v}_{dog}=\begin{bmatrix}0.7\\0.3\end{bmatrix}\dots\vec{v}_{small}=\begin{bmatrix}0.2\\0.8\end{bmatrix}$$ 
 
 ## Closeness
 
