@@ -162,8 +162,8 @@ That means that, for the word *poodle*, the probabilities for an associated word
 
 Looking at our untrained model:
 
-* $`\large \vec{v}_{poodle}\cdot\vec{v}_{red}='$. Because this is positive, the model predicts a high probability for "red poodle" even though the actual probability from the training data is small.
-* $`\large \vec{v}_{poodle}\cdot\vec{v}_{small}='$. This is close to 0, so the model predicts a low probability for "small poodle" even though the actual probability from the training data is large.
+* $`\large \vec{v}_{poodle}\cdot\vec{v}_{red}=`$. Because this is positive, the model predicts a high probability for "red poodle" even though the actual probability from the training data is small.
+* $`\large \vec{v}_{poodle}\cdot\vec{v}_{small}=`$. This is close to 0, so the model predicts a low probability for "small poodle" even though the actual probability from the training data is large.
 
 As a result, the optimization algorithm will nudge $`\large \vec{v}_{poodle}`$ and $`\large \vec{v}_{small}`$ closer together to increase $`\large P(\vec_{small}|\vec{v}_{poodle})`$. It will push $`\large \vec{v}_{poodle}`$ and $`\large \vec{v}_{red}`$ further apart.
 
