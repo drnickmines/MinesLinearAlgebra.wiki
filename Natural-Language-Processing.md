@@ -58,7 +58,16 @@ Now, if we have $500,000$ vectors (words) in $\large\mathbb{R}^{500}$, what can 
 
 In our small example, we'll use $\large R^2$ for our 10 words, maybe having words as follows:
 
-$$\large \vec{v}_{poodle}=\begin{bmatrix}0.9\\0.1\end{bmatrix}\quad\vec{v}_{pug}=\begin{bmatrix}0.85\\0.15\end{bmatrix}\quad\vec{v}_{dog}=\begin{bmatrix}0.7\\0.3\end{bmatrix}\dots\vec{v}_{small}=\begin{bmatrix}0.2\\0.8\end{bmatrix}$$ 
+$$\large \vec{v}_{poodle}=\begin{bmatrix}
+0.9\\
+0.1\end{bmatrix}\quad\vec{v}_{pug}=\begin{bmatrix}
+0.85\\
+0.15
+\end{bmatrix}\quad\vec{v}_{dog}=\begin{bmatrix}
+0.7\\
+0.3\end{bmatrix}\dots\vec{v}_{small}=\begin{bmatrix}
+0.2\\
+0.8\end{bmatrix}$$ 
 
 ## Closeness
 
