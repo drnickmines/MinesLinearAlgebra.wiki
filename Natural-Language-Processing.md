@@ -121,15 +121,15 @@ The NN is trained as we compare output probabilities to actual probabilities. Th
 In our toy example, perhaps the initial embeddings look like this:
 
 $$\large \vec{v}_{poodle}=\begin{bmatrix}
-0.33\\
+0.34\\
 0.94\end{bmatrix}\quad\vec{v}_{pug}=\begin{bmatrix}
-0.50\\
-0.87
+-0.82\\
+0.57
 \end{bmatrix}\quad\dots\quad\vec{v}_{red}=\begin{bmatrix}
-0.99\\
-0.16\end{bmatrix}\quad\vec{v}_{small}=\begin{bmatrix}
-0.70\\
-0.71\end{bmatrix}$$ 
+0.45\\
+0.89\end{bmatrix}\quad\vec{v}_{small}=\begin{bmatrix}
+0.93\\
+-0.37\end{bmatrix}$$ 
 
 Our training text consists of two-word phrases:
 
@@ -162,8 +162,8 @@ That means that, for the word *poodle*, the probabilities for an associated word
 
 Looking at our untrained model:
 
-* $`\large \vec{v}_{poodle}\cdot\vec{v}_{red}=`$. Because this is positive, the model predicts a high probability for "red poodle" even though the actual probability from the training data is small.
-* $`\large \vec{v}_{poodle}\cdot\vec{v}_{small}=`$. This is close to 0, so the model predicts a low probability for "small poodle" even though the actual probability from the training data is large.
+* $`\large \vec{v}_{poodle}\cdot\vec{v}_{red}=0.99`$. Because this is positive, the model predicts a high probability for "red poodle" even though the actual probability from the training data is small.
+* $`\large \vec{v}_{poodle}\cdot\vec{v}_{small}=-0.03`$. This is close to 0, so the model predicts a low probability for "small poodle" even though the actual probability from the training data is large.
 
 As a result, the optimization algorithm will nudge $`\large \vec{v}_{poodle}`$ and $`\large \vec{v}_{small}`$ closer together to increase $`\large P(\vec{v}_{small}|\vec{v}_{poodle})`$. It will push $`\large \vec{v}_{poodle}`$ and $`\large \vec{v}_{red}`$ further apart.
 
