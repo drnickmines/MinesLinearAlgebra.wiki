@@ -189,11 +189,11 @@ $$\large \vec{v}_{poodle}=\begin{bmatrix}
 
 We can compute the cosine similarity $\large \displaystyle \frac{\vec{x}\cdot\vec{y}}{\lVert \vec{x}\rVert\lVert \vec{y}\rVert}$ for words:
 
-* $`\large\vec{v}_{poodle}\vec{v}_{pug}=0.993`$
-* $`\large\vec{v}_{poodle}\vec{v}_{apple}=-0.67`$
+* The cosine similarity for *poodle* and *pug* is 0.993.
+* The cosine similarity for *poodle* and *apple* is -0.67.
 
 >[!IMPORTANT]
->We see that *poodle* and *pug* end up close together, even though they never appear in the same phrase in the training data! They both get nudged toward similar words and away from similar words! This is how embeddings capture word meanings.
+>We see that *poodle* and *pug* end up close together, even though they never appear in the same phrase in the training data. They both get nudged toward similar words and away from similar words! This is how embeddings capture word meanings.
 
 ## Implementation
 
