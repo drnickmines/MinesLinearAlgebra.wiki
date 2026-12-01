@@ -92,6 +92,9 @@ Quick recap: we want to turn 500,000 words into vectors of length 500. We can't 
 
 How do we train the vectors? We use a large neural network. How large? For some models, there are over *400 billion* parameters! There can be as many as 100 intermediate layers! That creates the type of immensely complex network which is required to handle NLP.
 
+>[!IMPORTANT]
+>The neural network we studied in this class for handwriting recognition was a simple, forward directed NN. The neural networks in LLMs are more complicated; they are neural networks for sequential data because order and context matter with words (as opposed to pixels). The NN's used in LLMs are called *transformers*
+
 What goes into the NN? The input layer is a word (a vector of length 500), or possibly a phrase (a $500\times 4$ matrix).
 
 What comes out on the other end of all the matrix multiplications involving billions of parameters? A vector of length 500,000, containing probabilities for all 500,000 words!
@@ -107,14 +110,12 @@ $$\large P(\vec{v}_{poodle}|\vec{v}_{pug})=\frac{e^{\vec{v}_{poodle}\cdot\vec{v}
 
 ## Training
 
-To train the network, we need actual values for $`\large P(\vec{v}_{word.i}|\vec{v}_{word.j})`$. These are found by counting! We take mountains of actual text, and we count how many times the word *hypothermia* appears within 3 words of the word *orangutan* (probably not that many times!). 
+To train the network, we need actual values for $`\large P(\vec{v}_{word.i}|\vec{v}_{word.j})`$. These are found by reading! We take mountains of actual text, and we read it. As we read, if the words *mountain* and *glacier* appear within a few words of each other, nudge those vectors closer to each other (which naturally nudges other words away). If the word *hypothermia* rarely appears within 3 words of the word *orangutan*, those vector will naturally not end up pointing in the same direction.
 
 We initially pick all word vector embeddings to be random. Each word is a length 500 vector consisting of randomly generated numbers. There is no correlation between *poodle* and *pug* until after the training. 
 
-The NN is trained as we compare output probabilities to actual probabilities. The optimization process works as it did in our NN handwriting recognition lab - parameters are adjusted to minimize differences between actual probabilities (from the data) and predicted probabilities (from the NN). 
-
 >[!IMPORTANT]
->There is a very important difference between the optimization of these NLP neural networks and the handwriting recognition neural network of our lab. In the NLP optimization process, the nodes of the input layer (the embedded word vectors) themselves are allowed to be adjusted. During the optimization process, the words go from random to structured! Similar words are slightly nudged to point in similar directions. Dissimilar words are slightly nudged to point in orthogonal directions.
+>There is a very important difference between the optimization of these NLP neural networks and the handwriting recognition neural network of our lab. In the NLP optimization process, the inputs (the embedded word vectors) themselves are allowed to be adjusted. During the optimization process, the words go from random to structured! Similar words are slightly nudged to point in similar directions. Dissimilar words are slightly nudged to point in orthogonal directions.
 
 ### The Toy Example
 
