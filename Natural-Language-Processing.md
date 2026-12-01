@@ -110,7 +110,7 @@ $$\large P(\vec{v}_{poodle}|\vec{v}_{pug})=\frac{e^{\vec{v}_{poodle}\cdot\vec{v}
 
 ## Training
 
-To train the network, we need actual values for $`\large P(\vec{v}_{word.i}|\vec{v}_{word.j})`$. These are found by reading! We take mountains of actual text, and we read it. As we read, if the words *mountain* and *glacier* appear within a few words of each other, nudge those vectors closer to each other (which naturally nudges other words away). If the word *hypothermia* rarely appears within 3 words of the word *orangutan*, those vector will naturally not end up pointing in the same direction.
+To train the network, we need actual values for $`\large P(\vec{v}_{word.i}|\vec{v}_{word.j})`$. These are found by reading! We take mountains of actual text, and we read it. As we read, if the words *mountain* and *glacier* appear within a few words of each other, nudge those vectors closer to each other (which naturally nudges other words away). If the word *hypothermia* rarely appears within 3 words of the word *orangutan*, those vectors will naturally not end up pointing in the same direction.
 
 We initially pick all word vector embeddings to be random. Each word is a length 500 vector consisting of randomly generated numbers. There is no correlation between *poodle* and *pug* until after the training. 
 
